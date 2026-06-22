@@ -1,0 +1,26 @@
+docker/agent-runtime-base/Dockerfile
+  s_a83b33eeaf145f::t_98e758b21d2363 183-188,193-195
+  s_a83b33eeaf145f::t_4dc7f7b36ea9b5 43-47
+  s_a83b33eeaf145f::t_dabe3bc6116b6e 189-192
+docker/agent-runtime-base/docker-bake.hcl
+  s_a83b33eeaf145f::t_042717111bc10a 34-40
+docker/agent-runtime-base/README.md
+  s_a83b33eeaf145f::t_18db2e4246912a 25
+  s_a83b33eeaf145f::t_f5ec94699f06b5 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "75c6bc714cbdee1335ce0c2e3940a632cd9a1dfa",
+  "prompts": {},
+  "sessions": {
+    "s_a83b33eeaf145f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b09df3b-4324-401e-ac17-505bf2e62c68",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": null
+    }
+  }
+}
