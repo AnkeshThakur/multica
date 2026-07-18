@@ -1,0 +1,24 @@
+docker/devenv-runtime/docker-bake.hcl
+  s_7434516dfc65ac::t_5754d8e827b36d 30-32
+  s_7434516dfc65ac::t_c7c2522479cc23 14-17
+docker/devenv-runtime/Dockerfile
+  s_7434516dfc65ac::t_ab45b50ee458d6 14-16,18-27
+docker/devenv-runtime/README.md
+  s_7434516dfc65ac::t_f53e6753a3fb0f 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.1",
+  "base_commit_sha": "da0c1981949e0ea4c2912b3b34696b0f0ea2ece4",
+  "prompts": {},
+  "sessions": {
+    "s_7434516dfc65ac": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d82e8b42-42c3-4f5c-9676-c6a21f058843",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": null
+    }
+  }
+}
