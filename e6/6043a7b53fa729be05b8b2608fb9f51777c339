@@ -1,0 +1,22 @@
+server/internal/handler/skill.go
+  s_dd5df738264e57::t_a26ac095d1b034 1724-1729
+  s_dd5df738264e57::t_0d20e9de58ecce 1419-1437
+server/internal/handler/skill_test.go
+  s_dd5df738264e57::t_3fd72e8e824bd1 1200-1247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.9",
+  "base_commit_sha": "e66043a7b53fa729be05b8b2608fb9f51777c339",
+  "prompts": {},
+  "sessions": {
+    "s_dd5df738264e57": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86fe1e40-5724-4be6-b5c8-6e94d64238d0",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
