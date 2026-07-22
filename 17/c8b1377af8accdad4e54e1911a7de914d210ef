@@ -1,0 +1,19 @@
+README.md
+  s_5a7d915801aca2::t_fff3d65b8f6f69 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.9",
+  "base_commit_sha": "17c8b1377af8accdad4e54e1911a7de914d210ef",
+  "prompts": {},
+  "sessions": {
+    "s_5a7d915801aca2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d92d4c83-0210-4f4c-91b2-cf2534d6c841",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Ankesh <athakur@g2.com>"
+    }
+  }
+}
