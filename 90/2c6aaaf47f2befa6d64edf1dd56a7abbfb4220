@@ -1,0 +1,19 @@
+gitops/environments/development/agent-runtime-devserver/external-secret.yaml
+  s_506eb383248144::t_88fa6c58c416e6 1-2,5-10,27-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "902c6aaaf47f2befa6d64edf1dd56a7abbfb4220",
+  "prompts": {},
+  "sessions": {
+    "s_506eb383248144": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9cf211e-6b90-42f6-be5c-9ad40c2ebb91",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
