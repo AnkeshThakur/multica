@@ -1,0 +1,19 @@
+gitops/environments/development/agentrunner-generator/kustomization.yaml
+  s_506eb383248144::t_f2d0d6e54205ec 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "bf53b7186990979e610d9615952de5301f487ffb",
+  "prompts": {},
+  "sessions": {
+    "s_506eb383248144": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9cf211e-6b90-42f6-be5c-9ad40c2ebb91",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
