@@ -1,0 +1,361 @@
+.github/workflows/ci.yml
+  s_949cfa3d96b88e::t_e3ba6e2d4161f5 78-90,93-95,116-140,155,162-239
+apps/desktop/src/main/index.ts
+  s_949cfa3d96b88e::t_c069599b4c3ba0 445-447,449,531-533,535
+apps/desktop/src/renderer/src/App.tsx
+  s_949cfa3d96b88e::t_c832012c817a31 25-26,386-389,452
+apps/desktop/src/renderer/src/freeze-flush.test.ts
+  s_949cfa3d96b88e::t_742eedf863e481 1-107
+apps/desktop/src/renderer/src/freeze-flush.ts
+  s_949cfa3d96b88e::t_c097a01b25950e 1-55
+apps/desktop/src/renderer/src/platform/diagnostic-route-reporter.test.tsx
+  s_949cfa3d96b88e::t_6dd75554dce646 1-133
+apps/desktop/src/renderer/src/platform/diagnostic-route-reporter.tsx
+  s_949cfa3d96b88e::t_eaf6ebf84f4fe4 1-107
+apps/desktop/src/renderer/src/platform/issue-window-navigation.tsx
+  s_949cfa3d96b88e::t_580c628f49aab0 3-6,66-72,75,77
+apps/desktop/src/shared/renderer-route-context.test.ts
+  s_949cfa3d96b88e::t_a189264c571116 1-69
+apps/desktop/src/shared/renderer-route-context.ts
+  s_949cfa3d96b88e::t_bf7131dd490fa4 5-9,12,34-35
+apps/mobile/components/inbox/detail-label.tsx
+  s_949cfa3d96b88e::t_9574b8d0a321c0 67,149-155
+apps/mobile/lib/inbox-display.ts
+  s_949cfa3d96b88e::t_f1f7f761c76298 44-47
+apps/web/features/landing/i18n/en.ts
+  s_949cfa3d96b88e::t_b8b3f364083dcd 296-322
+apps/web/features/landing/i18n/ja.ts
+  s_949cfa3d96b88e::t_41245d8b1b3b17 272-298
+apps/web/features/landing/i18n/ko.ts
+  s_949cfa3d96b88e::t_8415111336c422 271-297
+apps/web/features/landing/i18n/zh.ts
+  s_949cfa3d96b88e::t_08cd707ede4cb4 296-322
+apps/web/package.json
+  s_949cfa3d96b88e::t_340726f1f6f1d2 3
+packages/core/diagnostics/diagnostic-context.test.ts
+  s_949cfa3d96b88e::t_56886a7b146bc6 1-163
+packages/core/diagnostics/diagnostic-context.ts
+  s_949cfa3d96b88e::t_feacf3e1806b19 1-167
+packages/core/diagnostics/freeze-watchdog.test.ts
+  s_949cfa3d96b88e::t_68d5d20caf65b7 29,33,68-96
+packages/core/diagnostics/freeze-watchdog.ts
+  s_949cfa3d96b88e::t_e4f544cf0add1d 21,63,74-87
+packages/core/diagnostics/index.ts
+  s_949cfa3d96b88e::t_51ba57ba8207ab 1-7
+packages/core/issues/queries.test.ts
+  s_949cfa3d96b88e::t_accc3b467101a7 8-9,26,119-310
+packages/core/issues/queries.ts
+  s_949cfa3d96b88e::t_20c595cc02f7e9 459-472
+packages/core/package.json
+  s_949cfa3d96b88e::t_11973013e10287 118
+packages/core/types/inbox.ts
+  s_949cfa3d96b88e::t_ef2444ddb48a1e 23-27
+packages/ui/components/ui/kbd.tsx
+  s_949cfa3d96b88e::t_c4c59bb8830f93 8-11
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  s_949cfa3d96b88e::t_20cf636082628b 3,52-56,242-321,399-423,463-466,469,918-944
+packages/views/common/task-transcript/transcript-follow.test.ts
+  s_949cfa3d96b88e::t_4e6d8da776c264 1-122
+packages/views/common/task-transcript/transcript-follow.ts
+  s_949cfa3d96b88e::t_09ca44fa0460be 1-117
+packages/views/editor/attachment-preview-modal.test.tsx
+  s_949cfa3d96b88e::t_e5d808a5fecb11 103-112,717-995
+packages/views/editor/attachment-preview-modal.tsx
+  s_949cfa3d96b88e::t_dafb1dbf4b4d6b 8-11,51,68-70,276-282,330-408,412-414,416,418-436,438-529,539-540,547
+packages/views/editor/extensions/mention-suggestion.test.tsx
+  s_949cfa3d96b88e::t_955345d0a2f4da 139-157
+packages/views/editor/extensions/mention-suggestion.tsx
+  s_949cfa3d96b88e::t_629a2d9727b54f 619
+packages/views/editor/hooks/use-zoom-canvas.ts
+  s_949cfa3d96b88e::t_222d61aa4cd5ce 4-5,7-11,13,25,33,35,44-45,47-48,52,61,81-82,85,92,95,103,120-126,128-129,131,133,147,155,165,222,366-385,392-394,405,409-410
+packages/views/editor/mermaid-diagram.test.tsx
+  s_949cfa3d96b88e::t_bd0f340c155a1c 74,208-211,215-219,223-227
+packages/views/editor/mermaid-diagram.tsx
+  s_949cfa3d96b88e::t_a26f8e1dfa7a77 36
+packages/views/editor/mermaid-viewer.test.tsx
+  s_949cfa3d96b88e::t_ffc851dea581b5 33-36,40-41,81,236,245
+packages/views/editor/mermaid-viewer.tsx
+  s_949cfa3d96b88e::t_9ccab80dafc130 38-39,46,71-72,150,209,270-275,278-284,286
+packages/views/editor/readonly-content.test.tsx
+  s_949cfa3d96b88e::t_8d5e5b26f26f5a 464,482
+packages/views/editor/styles/mermaid.css
+  s_949cfa3d96b88e::t_a9e1939e62f93a 167-168
+packages/views/editor/styles/zoom-canvas.css
+  s_949cfa3d96b88e::t_03b5a5ff5763ce 1-73
+packages/views/editor/utils/zoom-transform.test.ts
+  s_949cfa3d96b88e::t_82ee742b98337e 10,17-18,47-54,101,111,139,147,208-238
+packages/views/editor/utils/zoom-transform.ts
+  s_949cfa3d96b88e::t_a5f281eb652e0b 2-3,5-10,28,34-35,39,51,53,67-73,78-79,84-96,102,111,116-117,121,124,127,152,157-158,176,181,187,191,202,207
+packages/views/editor/zoom-canvas.tsx
+  s_949cfa3d96b88e::t_1a6aa4675d869e 1-199
+packages/views/inbox/components/inbox-detail-label.test.tsx
+  s_949cfa3d96b88e::t_5a456ded8f804d 1-87
+packages/views/inbox/components/inbox-detail-label.tsx
+  s_949cfa3d96b88e::t_77d1ab18847ffd 8,35,111,115-121
+packages/views/inbox/components/inbox-display.test.ts
+  s_949cfa3d96b88e::t_80ee7afc691086 5-6,77,81-103
+packages/views/inbox/components/inbox-display.ts
+  s_949cfa3d96b88e::t_84656685e872b6 38,46-55
+packages/views/inbox/components/inbox-page.tsx
+  s_949cfa3d96b88e::t_437c6aed973409 64,465,474
+packages/views/issues/components/issue-detail.tsx
+  s_949cfa3d96b88e::t_0552adcff30835 2203-2205,2207-2210,2712-2721,2727
+packages/views/issues/components/pickers/property-picker.tsx
+  s_949cfa3d96b88e::t_fc53dece630efc 107-120,167
+packages/views/issues/components/thread-minimap.test.tsx
+  s_949cfa3d96b88e::t_12c67cf8514412 131-157
+packages/views/issues/components/thread-minimap.tsx
+  s_949cfa3d96b88e::t_669013a5f84521 11-23,119,203-209,213-217,445-447,453
+packages/views/issues/surface/use-issue-status-branches.test.tsx
+  s_949cfa3d96b88e::t_462ed7d37ffbb9 83-85,87
+packages/views/locales/en/editor.json
+  s_949cfa3d96b88e::t_b1ef76ab623dd2 37-44
+packages/views/locales/en/inbox.json
+  s_949cfa3d96b88e::t_79322093d5cacd 52-53
+packages/views/locales/en/projects.json
+  s_949cfa3d96b88e::t_4a19902e385cfa 130-131
+packages/views/locales/ja/editor.json
+  s_949cfa3d96b88e::t_4502d702e9b0b2 37-44
+packages/views/locales/ja/inbox.json
+  s_949cfa3d96b88e::t_671d44386996f9 52-53
+packages/views/locales/ja/projects.json
+  s_949cfa3d96b88e::t_2bcac137c73c59 129-130
+packages/views/locales/ko/editor.json
+  s_949cfa3d96b88e::t_5211d760dde668 37-44
+packages/views/locales/ko/inbox.json
+  s_949cfa3d96b88e::t_8bb3e3022dd0c4 52-53
+packages/views/locales/ko/projects.json
+  s_949cfa3d96b88e::t_fe1907acb39852 129-130
+packages/views/locales/zh-Hans/editor.json
+  s_949cfa3d96b88e::t_41cd8197e72105 37-44
+packages/views/locales/zh-Hans/inbox.json
+  s_949cfa3d96b88e::t_c3770a02039ba2 52-53
+packages/views/locales/zh-Hans/projects.json
+  s_949cfa3d96b88e::t_b2b48d01dde8e9 129-130
+packages/views/projects/components/project-picker.open-state.test.tsx
+  s_949cfa3d96b88e::t_c34de6a211ab2b 1-8,15,24,41-48,53-64,68-76,84,86,91,100-101,105-170
+packages/views/projects/components/project-picker.test.tsx
+  s_949cfa3d96b88e::t_8f943cf63b0812 6,28-48,55-57,76-78,97-99
+packages/views/projects/components/project-picker.tsx
+  s_949cfa3d96b88e::t_ba2793cc9706ba 4,11-17,51,53-56,62-79,81-96,98-110,112,115-117,119-129,131,133,137-155
+server/cmd/server/autopilot_listeners_test.go
+  s_949cfa3d96b88e::t_d56743d2758fc7 40,50,233,261,290
+server/cmd/server/channel_media_invariant_test.go
+  s_949cfa3d96b88e::t_f2ead8a8d05b9a 1-28
+server/cmd/server/main.go
+  s_949cfa3d96b88e::t_9254e26173ddd2 341,369,448-455,554-558
+server/cmd/server/quick_create_subscriber_test.go
+  s_949cfa3d96b88e::t_127d4570a4839b 5-7,10,88,145,163-524
+server/cmd/server/rerun_session_test.go
+  s_949cfa3d96b88e::t_4024f594c2d665 109-294,857-1062
+server/cmd/server/router.go
+  s_949cfa3d96b88e::t_a7d00d226ecbf0 271-285,410,412
+server/internal/daemon/client.go
+  s_949cfa3d96b88e::t_681d551f7fba10 373,384-386,399,410-412
+server/internal/daemon/client_test.go
+  s_949cfa3d96b88e::t_2b8e3a01b86965 273-300
+server/internal/daemon/daemon.go
+  s_949cfa3d96b88e::t_4cd350e3e5b4bf 136-139,3561-3567,3598-3604,3629-3635,3653,3655,3849-3916,4216-4227,4816,4822,4824,4826-4841,4843-4846,4848-4851,4853-4870,4904-4925,5141-5179,5218,5366-5377,5382-5386
+server/internal/daemon/daemon_test.go
+  s_949cfa3d96b88e::t_0e99c879d83094 639-763,1399-1628,1813,1825,1914,1938,1946,2000,2033,2070,2305-2336,2448,2503,2542,2572,2598,2631,2658,2684,2710,2783,2811,2849,2885
+server/internal/daemon/poisoned.go
+  s_949cfa3d96b88e::t_84d1fbc843384f 109-122
+server/internal/daemon/poisoned_test.go
+  s_949cfa3d96b88e::t_d4d5564391f6da 158-183
+server/internal/daemon/prompt.go
+  s_949cfa3d96b88e::t_b7af4a77499e3d 10-23
+server/internal/daemon/types.go
+  s_949cfa3d96b88e::t_ebb3613f671aeb 69-107,254-267
+server/internal/handler/agent.go
+  s_949cfa3d96b88e::t_e5bdeff251fc29 308-314,1809-1823
+server/internal/handler/agent_test.go
+  s_949cfa3d96b88e::t_7ffcf5da0789bb 590-624
+server/internal/handler/chat_attachment_reply_test.go
+  s_949cfa3d96b88e::t_086bcba515b771 280,301,320,343,381,394
+server/internal/handler/chat_input_ownership_test.go
+  s_949cfa3d96b88e::t_63b46e20a1e813 97,155,184,211,215,236,352-385,395,404,415-476
+server/internal/handler/comment.go
+  s_949cfa3d96b88e::t_81a8886c633e00 1537-1613,1615,1617,1619-1662,1666-1675,1677-1686,1859,1897,1924-2030,2043,2046,2057,2059,2064,2066,2078,2081
+server/internal/handler/comment_duplicate_enqueue_race_test.go
+  s_949cfa3d96b88e::t_b46dbd33fe61d0 1-832
+server/internal/handler/comment_merge_failclosed_test.go
+  s_949cfa3d96b88e::t_7db65b3cd0c222 7,99,125
+server/internal/handler/daemon.go
+  s_949cfa3d96b88e::t_b3799d7c70fe52 2015-2020,2039-2050,2185-2191,2194-2206,2739-2741,2750-2758,2919-2922,2941-2945,3186-3207,3574-3577,3595-3600,3602-3608,3610
+server/internal/handler/daemon_chat_prompt_test.go
+  s_949cfa3d96b88e::t_c626c29812a775 5,7,15-22,89-105
+server/internal/handler/daemon_claim_continuity_gap_test.go
+  s_949cfa3d96b88e::t_5ce149cda3c4d4 1-146
+server/internal/handler/file_test.go
+  s_949cfa3d96b88e::t_929e6e4cfd5b90 77-80,82-84
+server/internal/handler/handler.go
+  s_949cfa3d96b88e::t_81f622e031a72b 223-227
+server/internal/handler/issue_child_done_test.go
+  s_949cfa3d96b88e::t_bc87ba2cb70829 628
+server/internal/integrations/channel/engine/provenance.go
+  s_949cfa3d96b88e::t_8b73e34791be3c 1-34
+server/internal/integrations/channel/engine/resolvers.go
+  s_949cfa3d96b88e::t_43e32d4bfa1400 7,93-95,97-102,107-110,118-128,184-257,297,314
+server/internal/integrations/channel/engine/router.go
+  s_949cfa3d96b88e::t_ec69bab8424278 24-26,43-46,48-52,66-77,88-93,97,104-107,110,114-122,142-165,322-338,340-345,392-394,398-523
+server/internal/integrations/channel/engine/router_test.go
+  s_949cfa3d96b88e::t_04e096f6c1e8ac 71,76-77,80,88-89,91-112,170-235,252-253,259-265,270,277-287,338,347-356,360,374,412-414,426-428,445-447,462-464,486-488,503-521,535,541-741,795,816-820,822-823,828,839,849,866,878,889-965,976,980-1087
+server/internal/integrations/channel/engine/session.go
+  s_949cfa3d96b88e::t_1dfe2c0819a4ca 7,9,47-50,80-91,262-281,286-289,314-324,364-518
+server/internal/integrations/channel/engine/session_db_test.go
+  s_949cfa3d96b88e::t_62cf5a9e49feb7 1-525
+server/internal/integrations/channel/engine/session_test.go
+  s_949cfa3d96b88e::t_22cef324a3f338 38-51,60,98-127,324-382
+server/internal/integrations/channel/message.go
+  s_949cfa3d96b88e::t_62ba53c126cfa2 89-92,136-140
+server/internal/integrations/lark/client.go
+  s_949cfa3d96b88e::t_c7bc9c6e5d516c 6,106-111,161-180,429-433
+server/internal/integrations/lark/content_flatten.go
+  s_949cfa3d96b88e::t_52c99f1e2267ce 24-30,43,84-88
+server/internal/integrations/lark/content_flatten_test.go
+  s_949cfa3d96b88e::t_5666f33ae19ffe 86
+server/internal/integrations/lark/feishu_channel.go
+  s_949cfa3d96b88e::t_df73f0e2460803 101-105,108,113,115,117-118
+server/internal/integrations/lark/feishu_channel_test.go
+  s_949cfa3d96b88e::t_20df051ad1e12b 4,8-10,21-27,35-130,135-143,250-689
+server/internal/integrations/lark/feishu_resolvers.go
+  s_949cfa3d96b88e::t_0cfda0cb9adbb1 47,62-64,163,214-232
+server/internal/integrations/lark/feishu_resolvers_test.go
+  s_949cfa3d96b88e::t_ade63271f8a417 26,39-43,159-177
+server/internal/integrations/lark/feishu_types.go
+  s_949cfa3d96b88e::t_6ef9d33cb9c5d6 25-29
+server/internal/integrations/lark/http_client.go
+  s_949cfa3d96b88e::t_7d8cf5cd350a15 11,37-41,62-73,101-109,129-134,703-891
+server/internal/integrations/lark/http_client_test.go
+  s_949cfa3d96b88e::t_bbe3bf7b2cc33e 10,244-438,1308-1309
+server/internal/integrations/lark/inbound_enricher_test.go
+  s_949cfa3d96b88e::t_d2061569c4ea4c 83-85
+server/internal/integrations/lark/media_dedup_test.go
+  s_949cfa3d96b88e::t_4f9aede450be79 1-57
+server/internal/integrations/lark/media_ingest.go
+  s_949cfa3d96b88e::t_3a3a36a133df28 1-421
+server/internal/integrations/lark/outbound.go
+  s_949cfa3d96b88e::t_66250a8f0b57ca 14,146,304-306,311-315
+server/internal/integrations/lark/outbound_test.go
+  s_949cfa3d96b88e::t_eacbae8ca624d5 20-34,40-42,158-160,203-230,387-389
+server/internal/integrations/lark/outcome_replier_test.go
+  s_949cfa3d96b88e::t_902e132230fe4c 93-95
+server/internal/integrations/lark/typing_indicator_test.go
+  s_949cfa3d96b88e::t_63e4d97b47416c 59-61
+server/internal/integrations/lark/ws_endpoint.go
+  s_949cfa3d96b88e::t_5b0105d0c5c6ca 14
+server/internal/integrations/lark/ws_frame_decoder.go
+  s_949cfa3d96b88e::t_30ce55ee0f2175 76,95-100,105-106
+server/internal/integrations/lark/ws_frame_decoder_test.go
+  s_949cfa3d96b88e::t_7cd5b1fdefc2e2 432,446-450
+server/internal/integrations/slack/outbound.go
+  s_949cfa3d96b88e::t_bdf983d6c4a004 17,27,106-109,118-122
+server/internal/integrations/slack/outbound_test.go
+  s_949cfa3d96b88e::t_2335d4059234d8 26-32,39-42,110-132
+server/internal/integrations/slack/resolvers.go
+  s_949cfa3d96b88e::t_e70a86823b94c7 343-357
+server/internal/metrics/channel_media.go
+  s_949cfa3d96b88e::t_a94ef094e1451f 1-66
+server/internal/metrics/registry.go
+  s_949cfa3d96b88e::t_1911c03cab5570 30-33,58-60,77-81
+server/internal/service/attribution_stamp_test.go
+  s_949cfa3d96b88e::t_da98079eac38c0 1269-1353
+server/internal/service/channel_media_reconciler.go
+  s_949cfa3d96b88e::t_e4f6be23b43304 1-372
+server/internal/service/channel_media_reconciler_test.go
+  s_949cfa3d96b88e::t_e7be6068ef237a 1-718
+server/internal/service/duplicate_pending_task_test.go
+  s_949cfa3d96b88e::t_737ae8d0c937cd 1-92
+server/internal/service/quick_create_failure_detail_test.go
+  s_949cfa3d96b88e::t_35a49a8e3fe194 1-81
+server/internal/service/retry_deferred_test.go
+  s_949cfa3d96b88e::t_d38cae3a8e5351 135
+server/internal/service/task.go
+  s_949cfa3d96b88e::t_da8ff372e17914 16,558-575,1176-1184,1430-1433,1485-1500,1506,1523-1568,1577-1597,1896-1906,1917-1935,1955,2062-2074,2757,2765-2769,2900,2935-2940,2942-2950,2986-3000,3098,3155-3160,4453-4486,4494,4511-4535,4540,4542,4623-4633,4637-4639,4641-4678,4687-4695,4706,4709
+server/internal/service/task_cancel_finalize_test.go
+  s_949cfa3d96b88e::t_3dabcb52c392e6 584-684
+server/internal/service/task_channel_media_race_test.go
+  s_949cfa3d96b88e::t_658a35b5d48870 1-137
+server/internal/service/task_complete_race_test.go
+  s_949cfa3d96b88e::t_b9d95b4359efd4 112,154
+server/internal/storage/local.go
+  s_949cfa3d96b88e::t_e0adee448ef04a 4,29-33,99-100,114-125,127,130-132,135-143,145,156-157,178-261,267-272
+server/internal/storage/local_atomic_test.go
+  s_949cfa3d96b88e::t_b5d561696c8f59 1-196
+server/internal/storage/s3.go
+  s_949cfa3d96b88e::t_94167ff5e417f5 15,243-250,252,258-265,291-318
+server/internal/storage/s3_test.go
+  s_949cfa3d96b88e::t_d3dbfeaf1074dd 5-7,18-78
+server/internal/storage/storage.go
+  s_949cfa3d96b88e::t_a197608fda3287 12-14,17-20
+server/migrations/224_agent_task_session_rollout_missing.down.sql
+  s_949cfa3d96b88e::t_a491766dd557bd 1
+server/migrations/224_agent_task_session_rollout_missing.up.sql
+  s_949cfa3d96b88e::t_dfb07ab4ecedb8 1-10
+server/migrations/225_chat_message_channel_media_pending.down.sql
+  s_949cfa3d96b88e::t_7cc12d0d1b022e 1-2
+server/migrations/225_chat_message_channel_media_pending.up.sql
+  s_949cfa3d96b88e::t_dd02437c4372ab 1-2
+server/migrations/226_chat_message_channel_ingested.down.sql
+  s_949cfa3d96b88e::t_4248827360db19 1-2
+server/migrations/226_chat_message_channel_ingested.up.sql
+  s_949cfa3d96b88e::t_00bf0f0a038db7 1-7
+server/migrations/227_channel_media_pending_object.down.sql
+  s_949cfa3d96b88e::t_3fafc372927f7c 1
+server/migrations/227_channel_media_pending_object.up.sql
+  s_949cfa3d96b88e::t_6824ca11b8b11e 1-52
+server/migrations/228_channel_media_pending_object_key_index.down.sql
+  s_949cfa3d96b88e::t_a9c73d3ace80e7 1
+server/migrations/228_channel_media_pending_object_key_index.up.sql
+  s_949cfa3d96b88e::t_e4f9bdbb6eb61a 1-6
+server/migrations/229_channel_media_pending_object_primary_key.down.sql
+  s_949cfa3d96b88e::t_814f932498ff26 1-2
+server/migrations/229_channel_media_pending_object_primary_key.up.sql
+  s_949cfa3d96b88e::t_fe33b03c009fb6 1-2
+server/migrations/230_channel_media_pending_object_claim_index.down.sql
+  s_949cfa3d96b88e::t_e705f18df7e16c 1
+server/migrations/230_channel_media_pending_object_claim_index.up.sql
+  s_949cfa3d96b88e::t_4d5bfb9eef2026 1-6
+server/pkg/agent/agent.go
+  s_949cfa3d96b88e::t_44ff3d42e3823d 169-177
+server/pkg/agent/kiro.go
+  s_949cfa3d96b88e::t_31a3ae4f0aa778 400-417,501-530
+server/pkg/agent/kiro_test.go
+  s_949cfa3d96b88e::t_a64b7d487664b7 1106-1280
+server/pkg/db/generated/agent.sql.go
+  s_949cfa3d96b88e::t_6d42c889fe8d28 199,253,262,327,343,408,424,489,505,574,591,655,676,678,734,794,811,871,912,980,989,1045,1231-1235,1237,1241-1245,1248-1252,1259,1310,1527,1636,1663,1760,1781,1867,1903,2023,2060,2148,2167,2231,2242-2244,2247,2251-2256,2268-2273,2279,2332,2357,2460,2646,2701,2707,2775,2781-2792,2798,2801,2855-2878,2911-2930,2959-2985,3358,3425,3438,3500,3623,3695,3708,3770,3783,3853,3866,3938,3951,4013,4026,4033-4034,4118,4297,4366,4375,4431,4466-4474,4495,4561,4574,4634,4652,4714,4815,4880,4900,4979,5000,5066,5125-5193,5205,5270,5371,5431
+server/pkg/db/generated/autopilot.sql.go
+  s_949cfa3d96b88e::t_664239042c5ede 291,386,748,807
+server/pkg/db/generated/channel.sql.go
+  s_949cfa3d96b88e::t_8b8d527e5b58f3 76-103,143-258,286-307,619-643,1419-1463,1489-1523,1544-1578,1614-1662
+server/pkg/db/generated/chat.sql.go
+  s_949cfa3d96b88e::t_51c5d31168468c 34-49,108-125,129-137,152-153,166-167,222-223,226-228,230-231,235-237,239,243-256,269,328-406,504,520-521,526-544,546,563-564,670,694-695,776-803,943,974-975,988,990,1012-1013,1026,1067-1068,1425-1514,1601,1607-1610,1662,1667-1691
+server/pkg/db/generated/models.go
+  s_949cfa3d96b88e::t_fe2ed76490a09f 152-153,323-338,372-382
+server/pkg/db/generated/runtime.sql.go
+  s_949cfa3d96b88e::t_5042aa44f770ef 19,98,230,293
+server/pkg/db/queries/agent.sql
+  s_949cfa3d96b88e::t_54c1f5bf57f428 668-672,674-678,722-757,763,766-791,817-822,828,830,1125-1177
+server/pkg/db/queries/channel.sql
+  s_949cfa3d96b88e::t_d708c0ec83c0f6 635-788
+server/pkg/db/queries/chat.sql
+  s_949cfa3d96b88e::t_0be99a234db5b1 191-207,210-242,248-285,294,329-330,333-335,343-344,348-367,372-375
+turbo.json
+  s_949cfa3d96b88e::t_44915aee26f908 3-7,26-32,46-61,63,65-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "e70239091aeafc1902a325aedd37a5d999cf9ae4",
+  "prompts": {},
+  "sessions": {
+    "s_949cfa3d96b88e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "63a5666d-0c51-4c09-8371-10885a5f95a4",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
