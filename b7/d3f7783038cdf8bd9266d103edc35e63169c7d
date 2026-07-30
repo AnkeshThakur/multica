@@ -1,0 +1,19 @@
+gitops/base/secret-store.yaml
+  s_4b06aa164d21b7::t_661e94af2bcf4f 16,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "b7d3f7783038cdf8bd9266d103edc35e63169c7d",
+  "prompts": {},
+  "sessions": {
+    "s_4b06aa164d21b7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cf5e28a2-5ec1-4717-af0f-d6c8c1e40dcb",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
