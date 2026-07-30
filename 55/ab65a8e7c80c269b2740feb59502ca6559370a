@@ -1,0 +1,25 @@
+docker/agentrunner-runtime/README.md
+  s_740327b7ee76af::t_bee92075633502 30
+  s_740327b7ee76af::t_cc10476657b3ef 31-33
+docker/agentrunner-runtime/skill-templates/acli/SKILL.md
+  s_740327b7ee76af::t_2da8129159f175 22-33
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_740327b7ee76af::t_103770af854d43 10-15
+  s_740327b7ee76af::t_e81225c2bf93df 108-116,124-126,132-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "55ab65a8e7c80c269b2740feb59502ca6559370a",
+  "prompts": {},
+  "sessions": {
+    "s_740327b7ee76af": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c61c7956-7f4e-4239-ad32-18d092088464",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
