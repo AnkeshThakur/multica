@@ -1,0 +1,27 @@
+gitops/base/agent-runtime/external-secret.yaml
+  s_f6f38230384a4b::t_917307e82edeba 22-30
+docker/agentrunner-runtime/entrypoint.sh
+  s_f6f38230384a4b::t_a5c49b459686b1 11-35,39-42
+docker/agentrunner-runtime/Dockerfile
+  s_f6f38230384a4b::t_2333ecd1e4a46f 19,24,28-30
+gitops/base/agent-runtime/deployment.yaml
+  s_f6f38230384a4b::t_b27f20abe39db9 33-40
+docker/agentrunner-runtime/git-credential-platform-bot.sh
+  s_f6f38230384a4b::t_6f7dba0a6f5298 1-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "9ca60ac2cc72644b05ac42723f43c57c93c4b462",
+  "prompts": {},
+  "sessions": {
+    "s_f6f38230384a4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afab849f-fe32-427b-8a8c-42a3ef5c6c29",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
