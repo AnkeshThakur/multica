@@ -1,0 +1,23 @@
+docker/agentrunner-runtime/Dockerfile
+  s_f6f38230384a4b::t_cf91f709bcf62e 31-32
+docker/agentrunner-runtime/entrypoint.sh
+  s_f6f38230384a4b::t_2732aa5a17d5f4 22-24
+docker/agentrunner-runtime/gh-platform-bot-wrapper.sh
+  s_f6f38230384a4b::t_231faf52805721 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "e1906547e85922fd93fe90585b93752a56ab51ca",
+  "prompts": {},
+  "sessions": {
+    "s_f6f38230384a4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afab849f-fe32-427b-8a8c-42a3ef5c6c29",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
