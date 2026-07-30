@@ -1,0 +1,36 @@
+server/internal/daemon/health.go
+  s_010d7eef3e6f44::t_3df9ddee8c19d6 74,76,186-207
+  s_010d7eef3e6f44::t_40d546f885857e 46-52,62-73
+  s_010d7eef3e6f44::t_dd09560b8f4f17 133-136,138
+  s_010d7eef3e6f44::t_25d0241d2f80e9 75
+  s_010d7eef3e6f44::t_d65ed0233c555a 77
+server/internal/daemon/config.go
+  s_010d7eef3e6f44::t_de8abffb337f66 509-510
+  s_010d7eef3e6f44::t_f3487bd40d1715 511
+  s_010d7eef3e6f44::t_cc1e2387fc21d4 98-105
+  s_010d7eef3e6f44::t_1eecec8a04b557 591
+gitops/base/agent-runtime/deployment.yaml
+  s_010d7eef3e6f44::t_97540510d20bbe 59-66,70-72,83-90
+server/internal/daemon/health_test.go
+  s_010d7eef3e6f44::t_b45ec4b7c4fe4b 85-87,98,105,108-109,114-115
+  s_010d7eef3e6f44::t_8e8fc97d9aae7c 201
+server/internal/daemon/daemon.go
+  s_010d7eef3e6f44::t_34c0ece8fb8c59 945-952
+  s_010d7eef3e6f44::t_bd3738f1f02aac 1003-1005
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "724e8506197dfd36c721bc46cb85d8f0a043c995",
+  "prompts": {},
+  "sessions": {
+    "s_010d7eef3e6f44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67669f40-aa49-42f3-befa-adc075e21008",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}
