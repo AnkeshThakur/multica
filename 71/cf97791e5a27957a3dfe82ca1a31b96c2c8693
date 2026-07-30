@@ -1,0 +1,20 @@
+scripts/smoke-test-agentrunner.sh
+  s_66cf86a9c257b6::t_6ac30f5f02c5af 32-39,61-63,68-70,97-99,117-119,163-176,220-223
+  s_66cf86a9c257b6::t_508bfa5c19fa6b 18,27-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.17",
+  "base_commit_sha": "71cf97791e5a27957a3dfe82ca1a31b96c2c8693",
+  "prompts": {},
+  "sessions": {
+    "s_66cf86a9c257b6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "411a91ae-b908-4297-8e3c-290fa4a23815",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
