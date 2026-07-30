@@ -1,0 +1,24 @@
+server/pkg/db/generated/runtime.sql.go
+  s_a3a37c990ecdc0::t_04fcdc658275f6 215-265
+server/internal/handler/daemon.go
+  s_a3a37c990ecdc0::t_4a843218ac0df3 406-411
+  s_a3a37c990ecdc0::t_907903734cb5cf 514-570
+server/pkg/db/queries/runtime.sql
+  s_a3a37c990ecdc0::t_b4ea56b5af3043 224-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "9112f330df455fde4beaf8ea6c3be67284b7e4f2",
+  "prompts": {},
+  "sessions": {
+    "s_a3a37c990ecdc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9122383e-f2c7-4ab5-8cb5-b673d68a6652",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
