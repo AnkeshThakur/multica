@@ -1,0 +1,23 @@
+docker/agent-runtime-base/Dockerfile
+  s_1334a174e3bad5::t_6d9935f37df57a 92,98-99
+docker/agent-runtime-base/docker-bake.hcl
+  s_1334a174e3bad5::t_b2e02e80286ba0 51-52
+docker/agent-runtime-base/README.md
+  s_1334a174e3bad5::t_9fe22a6c1b28eb 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "ff2329b0790cd7f72cbbc7de6da837348cc8f7a9",
+  "prompts": {},
+  "sessions": {
+    "s_1334a174e3bad5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "712af797-b6ae-49c8-951f-b5ee637c1d31",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}
