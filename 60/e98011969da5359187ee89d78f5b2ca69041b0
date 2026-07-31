@@ -1,0 +1,35 @@
+gitops/base/agent-runtime/storage.yaml
+  s_8107e8583ac17f::t_b8b33164fa6cf1 1-37
+gitops/base/agent-runtime/kustomization.yaml
+  s_8107e8583ac17f::t_ca53c9f54eacb9 8
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_7a7e47cb8d422b::t_99a6a6f9db5e9a 64
+  s_7a7e47cb8d422b::t_f6b520372be063 84
+gitops/base/agent-runtime/deployment.yaml
+  s_7a7e47cb8d422b::t_7e5a0f08007213 44-70,106-114,155-157
+  s_7a7e47cb8d422b::t_cc524076165b7a 72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "60e98011969da5359187ee89d78f5b2ca69041b0",
+  "prompts": {},
+  "sessions": {
+    "s_7a7e47cb8d422b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "df266b98-1c7b-4caf-b12d-34e2574e92d4",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": null
+    },
+    "s_8107e8583ac17f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a1201ff-519a-4369-b5cb-a199fa446363",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
