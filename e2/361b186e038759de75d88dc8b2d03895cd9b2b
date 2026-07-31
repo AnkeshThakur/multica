@@ -1,0 +1,34 @@
+docker/agentrunner-runtime/skill-templates/smoke/SKILL.md
+  s_c828e8c4a7eff3::t_e347cb8039e0fd 27-33
+scripts/smoke-test-agentrunner.sh
+  s_c828e8c4a7eff3::t_df254deeabd960 128-130,141-143,151-172,174-195,197-198,200,202-228,230-231,321
+  s_c828e8c4a7eff3::t_27fa857b7f3a94 131-140
+  s_c828e8c4a7eff3::t_f59c47f5ca1ac3 318-320
+  s_c828e8c4a7eff3::t_7d3c5cb83cb943 322
+  s_c828e8c4a7eff3::t_3c34f93bbf51a4 25-36,43-67,86-95,315-317,325
+scripts/sync-tick.sh
+  s_c828e8c4a7eff3::t_2bc16aafb1a71f 1-83,98-236,240-247,249-318,322-337,346-349,352-847
+  s_c828e8c4a7eff3::t_285e2c6b21ddeb 84-97
+  s_c828e8c4a7eff3::t_d7818e0663f0e9 237-239
+  s_c828e8c4a7eff3::t_0ce75999ebfab3 248
+  s_c828e8c4a7eff3::t_45b32210a62c84 319-321
+  s_c828e8c4a7eff3::t_3c48f4f6d00111 338-340,343-345
+  s_c828e8c4a7eff3::t_1ab855cf0fb8ca 350-351
+  s_c828e8c4a7eff3::t_314e8da401e827 341-342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "e2361b186e038759de75d88dc8b2d03895cd9b2b",
+  "prompts": {},
+  "sessions": {
+    "s_c828e8c4a7eff3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "064fff86-35ea-4e2a-92b2-f2943e3f9c18",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
