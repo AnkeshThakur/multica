@@ -1,0 +1,20 @@
+.github/workflows/dev.yml
+  s_9ea176714c41ce::t_bf9e2308a2a0ee 114-158
+  s_9ea176714c41ce::t_97bc893af4a9b7 159-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "d785df6eba2dd5b54056c7af9ed39feb4cfac0e1",
+  "prompts": {},
+  "sessions": {
+    "s_9ea176714c41ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36c90a4e-f8a9-4064-824d-722b24e63efe",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
