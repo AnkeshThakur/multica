@@ -1,0 +1,29 @@
+gitops/base/agent-runtime/pdb.yaml
+  s_010d7eef3e6f44::t_44827cdfd0edf4 1-15
+gitops/base/agent-runtime/kustomization.yaml
+  s_010d7eef3e6f44::t_14c0242c72db04 9
+gitops/base/agent-runtime/deployment.yaml
+  s_010d7eef3e6f44::t_78d04dbac04756 20-27
+  s_010d7eef3e6f44::t_4e90c067d444f5 75,84-87,89-90,95
+  s_010d7eef3e6f44::t_d1f39000a9f397 76-88
+  s_010d7eef3e6f44::t_75c4e5ac7bd3dc 9-12
+  s_010d7eef3e6f44::t_ed93379c385b45 91-94
+server/internal/daemon/health_test.go
+  s_010d7eef3e6f44::t_9a1cb3e3574ec5 95,102,105-106,111-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "cd22929af15a66532362ed3f5e8830a065493c8b",
+  "prompts": {},
+  "sessions": {
+    "s_010d7eef3e6f44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67669f40-aa49-42f3-befa-adc075e21008",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

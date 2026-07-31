@@ -1,0 +1,20 @@
+docker/agent-runtime-base/docker-bake.hcl
+  s_6c92c6eab6df82::t_170125fcfd1ac7 37
+  s_6c92c6eab6df82::t_f537a6bc8e55fc 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "304bfafd52033e4e565a1b2322f7b3f77295c7c1",
+  "prompts": {},
+  "sessions": {
+    "s_6c92c6eab6df82": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7d941f94-211f-4702-8de4-badb047d4d67",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
