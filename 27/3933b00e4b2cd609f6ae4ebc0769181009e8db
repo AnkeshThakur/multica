@@ -1,0 +1,19 @@
+packages/core/chat/store.ts
+  s_b8dfce22dd6083::t_dcaa31d8b2e216 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "273933b00e4b2cd609f6ae4ebc0769181009e8db",
+  "prompts": {},
+  "sessions": {
+    "s_b8dfce22dd6083": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "60ff9b2f-bde5-441a-81f8-25c36d14e08a",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "SDE Agent <sde-agent@multica.ai>"
+    }
+  }
+}
