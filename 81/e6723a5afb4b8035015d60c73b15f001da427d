@@ -1,0 +1,23 @@
+.github/workflows/release.yml
+  s_8ba50c9d033338::t_2bd0672d6c49b3 60-76
+.upstream-sync-cursor
+  s_8ba50c9d033338::t_d94fdcfe1ba7fd 1
+UPSTREAM_README.md
+  s_8ba50c9d033338::t_d94fdcfe1ba7fd 22,24,34,118,128,168-169,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "81e6723a5afb4b8035015d60c73b15f001da427d",
+  "prompts": {},
+  "sessions": {
+    "s_8ba50c9d033338": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a914142a-67a4-4dd4-ac5a-e25ea29afeda",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
