@@ -1,0 +1,19 @@
+gitops/base/deployment-web.yaml
+  s_e5e85582ea126b::t_a19551422205e2 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "364ae4b9b312ae4ae3140dfb14d7b613bfceca92",
+  "prompts": {},
+  "sessions": {
+    "s_e5e85582ea126b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1c4d3331-f71f-48b2-863e-e9c0298c08b6",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
