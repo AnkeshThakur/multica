@@ -1,0 +1,19 @@
+gitops/base/oauth-relay-configmap.yaml
+  s_91b4065c6e167c::t_0327c557bdc137 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "28684bd734b31e381d710a90ce2ce67d9a4bf9d7",
+  "prompts": {},
+  "sessions": {
+    "s_91b4065c6e167c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef974d30-a418-4e77-983e-ff19aaa1b505",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
