@@ -1,0 +1,19 @@
+Dockerfile.web
+  s_97822ed4c6d0c3::t_80b6760842ba0d 58-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "693ca77da01ab4bc8ea7a772c31d88622b97663a",
+  "prompts": {},
+  "sessions": {
+    "s_97822ed4c6d0c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8357ada5-c348-4a98-9df4-5274e9165d56",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
