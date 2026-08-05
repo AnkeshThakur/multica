@@ -1,0 +1,42 @@
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_7080aedf1b4276::t_3d26c02027575a 14-15,20-23
+  s_98851e67494d83::t_dd1f0f62a3d58d 28,48,93
+  s_4b06aa164d21b7::t_2ae6848879fd24 165-222
+  s_98851e67494d83::t_13ea622148d3aa 8
+  s_4b06aa164d21b7::t_fe772c1040b680 12
+  s_98851e67494d83::t_cd683fae75fbc4 102-104,113,115
+  s_4b06aa164d21b7::t_336fb072b7f11a 87,90-92,94-99
+  s_98851e67494d83::t_fd9ee7328101a5 29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "6f44cb3d00d76d96b1b6b24c0d4a9d40d0f98a61",
+  "prompts": {},
+  "sessions": {
+    "s_4b06aa164d21b7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cf5e28a2-5ec1-4717-af0f-d6c8c1e40dcb",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    },
+    "s_7080aedf1b4276": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2191637b-814b-4ea5-b93e-9ffc95fe62aa",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    },
+    "s_98851e67494d83": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3c811342-d724-4b2b-a252-e468fc8eb1f4",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
