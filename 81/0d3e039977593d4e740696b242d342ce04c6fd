@@ -1,0 +1,19 @@
+docs/onepassword-vault-setup.md
+  s_847954cb191e5c::t_06eacabd77c2be 7,12,14-19,21,23,25-26,28-29,31-33,35-40,42,44-60,64,67,69-70,81-83,85,95-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "810d3e039977593d4e740696b242d342ce04c6fd",
+  "prompts": {},
+  "sessions": {
+    "s_847954cb191e5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "877ec678-4165-4844-81c3-0c13ceb23520",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}
