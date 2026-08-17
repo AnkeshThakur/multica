@@ -1,0 +1,19 @@
+gitops/base/agent-runtime/iam-agentrunner.yaml
+  s_1a18983a13b47f::t_69e181dedafde2 129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "047ac8a7c21e83789b2ab86c950ddd47d17f9b36",
+  "prompts": {},
+  "sessions": {
+    "s_1a18983a13b47f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a617f61-eaa8-4d27-9ef7-9226ff1d3a44",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}
