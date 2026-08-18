@@ -1,0 +1,29 @@
+scripts/smoke-test-agentrunner.sh
+  s_fee2f286e5177a::t_ab78fd8c2535f6 166-171
+  s_fee2f286e5177a::t_93c66266112376 283,286-292,298,303-311,313,315,325,333-343,349
+  s_599f8bc6880762::t_b4bc8f3ece5234 241-248,251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3ee9b1a5ece9d7d7472b0101cff6892a93d4bf50",
+  "prompts": {},
+  "sessions": {
+    "s_599f8bc6880762": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9753e9a7-1de1-4235-adee-ba1e5a397aef",
+        "model": "unknown"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    },
+    "s_fee2f286e5177a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5eb98d88-97e2-4e0d-9a94-097046d1efde",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
