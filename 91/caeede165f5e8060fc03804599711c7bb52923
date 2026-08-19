@@ -1,0 +1,19 @@
+.github/workflows/dev.yml
+  s_da7fac19f869ed::t_fe0fc18d115e41 186-193,196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "91caeede165f5e8060fc03804599711c7bb52923",
+  "prompts": {},
+  "sessions": {
+    "s_da7fac19f869ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ea6d527c-c186-4a34-9f9c-a48f13ebe721",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

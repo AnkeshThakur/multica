@@ -1,0 +1,532 @@
+.env.example
+  h_992c9fae752f28 124-130
+.github/workflows/ci.yml
+  h_992c9fae752f28 54-56,155-158
+.upstream-sync-cursor
+  h_992c9fae752f28 2-3
+CLI_AND_DAEMON.md
+  h_992c9fae752f28 227,334-335
+CONTRIBUTING.md
+  h_992c9fae752f28 194-212,666-678
+Makefile
+  h_992c9fae752f28 1,196-201,255-257
+README.zh.md
+  h_992c9fae752f28 157
+SELF_HOSTING.md
+  h_992c9fae752f28 132
+UPSTREAM_README.md
+  h_992c9fae752f28 164
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  h_992c9fae752f28 241-246
+apps/desktop/src/renderer/src/components/tab-bar.test.tsx
+  h_992c9fae752f28 10,251,265-270,278-309
+apps/desktop/src/renderer/src/components/tab-bar.tsx
+  h_992c9fae752f28 37,50-56,58-76,78-82,84-96,379-380,384-385,388-389
+apps/docs/content/docs/assigning-issues.ja.mdx
+  h_992c9fae752f28 70-71,77-78
+apps/docs/content/docs/assigning-issues.ko.mdx
+  h_992c9fae752f28 70-71,77-78
+apps/docs/content/docs/assigning-issues.mdx
+  h_992c9fae752f28 74-75,81-82
+apps/docs/content/docs/assigning-issues.zh.mdx
+  h_992c9fae752f28 74-75,81-82
+apps/docs/content/docs/cli.ja.mdx
+  h_992c9fae752f28 230-232,249,278
+apps/docs/content/docs/cli.ko.mdx
+  h_992c9fae752f28 230-232,249,278
+apps/docs/content/docs/cli.mdx
+  h_992c9fae752f28 85-97,251-253,270,299
+apps/docs/content/docs/cli.zh.mdx
+  h_992c9fae752f28 230-232,249,278
+apps/docs/content/docs/daemon-runtimes.ja.mdx
+  h_992c9fae752f28 47-48,78,80
+apps/docs/content/docs/daemon-runtimes.ko.mdx
+  h_992c9fae752f28 47-48,78,80
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_992c9fae752f28 47-48,78,80
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_992c9fae752f28 47-48,78,80
+apps/docs/content/docs/developers/meta.json
+  h_992c9fae752f28 3
+apps/docs/content/docs/developers/private-plugins.mdx
+  h_992c9fae752f28 1-83
+apps/docs/content/docs/environment-variables.ja.mdx
+  h_992c9fae752f28 205,214,241,257
+apps/docs/content/docs/environment-variables.ko.mdx
+  h_992c9fae752f28 205,214,241,257
+apps/docs/content/docs/environment-variables.mdx
+  h_992c9fae752f28 205,214,241,257
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_992c9fae752f28 205,214,241,257
+apps/docs/content/docs/install-agent-runtime.ja.mdx
+  h_992c9fae752f28 24,51-52
+apps/docs/content/docs/install-agent-runtime.ko.mdx
+  h_992c9fae752f28 24,51-52
+apps/docs/content/docs/install-agent-runtime.mdx
+  h_992c9fae752f28 24,51-52
+apps/docs/content/docs/install-agent-runtime.zh.mdx
+  h_992c9fae752f28 24,51-52
+apps/docs/content/docs/project-resources.ja.mdx
+  h_992c9fae752f28 47,49-51,63,65,71,75,87
+apps/docs/content/docs/project-resources.ko.mdx
+  h_992c9fae752f28 47,49-51,63,65,71,75,87
+apps/docs/content/docs/project-resources.mdx
+  h_992c9fae752f28 47,49-51,63,65,71,75,87
+apps/docs/content/docs/project-resources.zh.mdx
+  h_992c9fae752f28 47,49-51,63,65,71,75,87
+apps/docs/content/docs/providers.ja.mdx
+  h_992c9fae752f28 29,56-57
+apps/docs/content/docs/providers.ko.mdx
+  h_992c9fae752f28 29,56-57
+apps/docs/content/docs/providers.mdx
+  h_992c9fae752f28 29,56-57
+apps/docs/content/docs/providers.zh.mdx
+  h_992c9fae752f28 29,56-57
+apps/docs/content/docs/troubleshooting.ja.mdx
+  h_992c9fae752f28 84-86
+apps/docs/content/docs/troubleshooting.ko.mdx
+  h_992c9fae752f28 84-86
+apps/docs/content/docs/troubleshooting.mdx
+  h_992c9fae752f28 84-86
+apps/docs/content/docs/troubleshooting.zh.mdx
+  h_992c9fae752f28 84-86
+apps/web/app/billing/return/page.tsx
+  h_992c9fae752f28 1-18
+apps/web/features/landing/i18n/en.ts
+  h_992c9fae752f28 104,119,139,195,296-322
+apps/web/features/landing/i18n/ja.ts
+  h_992c9fae752f28 121,142,196,272-298
+apps/web/features/landing/i18n/ko.ts
+  h_992c9fae752f28 121,196,271-296
+apps/web/features/landing/i18n/zh.ts
+  h_992c9fae752f28 104,119,139,195,296-321
+apps/web/package.json
+  h_992c9fae752f28 3
+docker/agent-runtime-base/docker-bake.hcl
+  h_992c9fae752f28 39
+examples/plugins/incident-triage/multica.plugin.json
+  h_992c9fae752f28 1-26
+examples/plugins/incident-triage/skills/incident-triage/SKILL.md
+  h_992c9fae752f28 1-16
+packages/core/agents/mcp-support.test.ts
+  h_992c9fae752f28 14
+packages/core/agents/mcp-support.ts
+  h_992c9fae752f28 17
+packages/core/api/client.ts
+  h_992c9fae752f28 188-194,297-302,1572-1675,2335-2340
+packages/core/api/schema.test.ts
+  h_992c9fae752f28 679-804,833-990
+packages/core/api/schemas.test.ts
+  h_992c9fae752f28 1386-1388
+packages/core/api/schemas.ts
+  h_992c9fae752f28 24-30,96-108,110-117,130-140,142,2167-2330
+packages/core/billing/index.ts
+  h_992c9fae752f28 3-4
+packages/core/billing/workspace-subscription-mutations.ts
+  h_992c9fae752f28 1-42
+packages/core/billing/workspace-subscription-queries.test.ts
+  h_992c9fae752f28 1-43
+packages/core/billing/workspace-subscription-queries.ts
+  h_992c9fae752f28 1-85
+packages/core/feature-flags/index.ts
+  h_992c9fae752f28 20-25
+packages/core/feature-flags/keys.ts
+  h_992c9fae752f28 3-5
+packages/core/plugins/mutations.ts
+  h_992c9fae752f28 48-55
+packages/core/runtimes/access.test.ts
+  h_992c9fae752f28 1-66
+packages/core/runtimes/access.ts
+  h_992c9fae752f28 7-19,25-28
+packages/core/runtimes/display.test.ts
+  h_992c9fae752f28 66,68-74
+packages/core/runtimes/display.ts
+  h_992c9fae752f28 40,44
+packages/core/shortcuts/definitions.test.ts
+  h_992c9fae752f28 96-101
+packages/core/shortcuts/definitions.ts
+  h_992c9fae752f28 15,106-111,282-296
+packages/core/shortcuts/index.ts
+  h_992c9fae752f28 11
+packages/core/types/agent.ts
+  h_992c9fae752f28 52-56,122
+packages/core/types/billing.ts
+  h_992c9fae752f28 183-270
+packages/core/types/index.ts
+  h_992c9fae752f28 283-291
+packages/core/types/plugin.ts
+  h_992c9fae752f28 20-32,34
+packages/ui/components/ui/sidebar.tsx
+  h_992c9fae752f28 41-56,237-244,934
+packages/views/agents/components/agent-detail-page.tsx
+  h_992c9fae752f28 573-580
+packages/views/agents/components/agent-list-toolbar.tsx
+  h_992c9fae752f28 56-57,207
+packages/views/agents/components/inspector/runtime-picker.tsx
+  h_992c9fae752f28 12,73-77
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_992c9fae752f28 72,668,672
+packages/views/autopilots/components/autopilot-list-toolbar.tsx
+  h_992c9fae752f28 46,195
+packages/views/billing/billing-return-page.test.tsx
+  h_992c9fae752f28 1-332
+packages/views/billing/billing-return-page.tsx
+  h_992c9fae752f28 1-200
+packages/views/billing/index.ts
+  h_992c9fae752f28 2
+packages/views/chat/chat-page.tsx
+  h_992c9fae752f28 219-220
+packages/views/chat/components/chat-message-list.test.tsx
+  h_992c9fae752f28 194-222
+packages/views/chat/components/chat-message-list.tsx
+  h_992c9fae752f28 156-162
+packages/views/dashboard/components/dashboard-page.tsx
+  h_992c9fae752f28 29-30,70,465-494,500
+packages/views/inbox/components/inbox-page.test.tsx
+  h_992c9fae752f28 3,7-10,42-45,47,66-67,74-75,200-204,426-626
+packages/views/inbox/components/inbox-page.tsx
+  h_992c9fae752f28 9-15,68-69,331,335,348,358-381,434-435,562-564,679,735
+packages/views/issues/components/board-card.tsx
+  h_992c9fae752f28 350
+packages/views/issues/components/board-view.tsx
+  h_992c9fae752f28 46,397-400,564-572
+packages/views/issues/components/issue-detail.tsx
+  h_992c9fae752f28 120,988,1018
+packages/views/issues/components/issues-header.tsx
+  h_992c9fae752f28 115-116,999
+packages/views/issues/components/issues-page.tsx
+  h_992c9fae752f28 55
+packages/views/issues/components/use-board-drag-pan.test.tsx
+  h_992c9fae752f28 1-346
+packages/views/issues/components/use-board-drag-pan.ts
+  h_992c9fae752f28 1-219
+packages/views/layout/breadcrumb-header.tsx
+  h_992c9fae752f28 48
+packages/views/layout/collection-page.tsx
+  h_992c9fae752f28 44-45
+packages/views/layout/page-header.test.tsx
+  h_992c9fae752f28 1-106
+packages/views/layout/page-header.tsx
+  h_992c9fae752f28 6-27,40,58-75,78-84
+packages/views/layout/sidebar-wrapper-fill.test.tsx
+  h_992c9fae752f28 1-57
+packages/views/locales/en/agents.json
+  h_992c9fae752f28 404
+packages/views/locales/en/billing.json
+  h_992c9fae752f28 69-184,190-198
+packages/views/locales/en/chat.json
+  h_992c9fae752f28 67
+packages/views/locales/en/inbox.json
+  h_992c9fae752f28 76-79
+packages/views/locales/en/runtimes.json
+  h_992c9fae752f28 136,139-142
+packages/views/locales/en/settings.json
+  h_992c9fae752f28 118,187-188,205-206,218,230-234
+packages/views/locales/ja/agents.json
+  h_992c9fae752f28 288
+packages/views/locales/ja/billing.json
+  h_992c9fae752f28 69-182,188-196
+packages/views/locales/ja/chat.json
+  h_992c9fae752f28 65
+packages/views/locales/ja/inbox.json
+  h_992c9fae752f28 76-79
+packages/views/locales/ja/runtimes.json
+  h_992c9fae752f28 131,134-137
+packages/views/locales/ja/settings.json
+  h_992c9fae752f28 118,187-188,205-206,218,230-234
+packages/views/locales/ko/agents.json
+  h_992c9fae752f28 296
+packages/views/locales/ko/billing.json
+  h_992c9fae752f28 69-182,188-196
+packages/views/locales/ko/chat.json
+  h_992c9fae752f28 65
+packages/views/locales/ko/inbox.json
+  h_992c9fae752f28 76-79
+packages/views/locales/ko/runtimes.json
+  h_992c9fae752f28 131,134-137
+packages/views/locales/ko/settings.json
+  h_992c9fae752f28 118,187-188,205-206,218,230-234
+packages/views/locales/zh-Hans/agents.json
+  h_992c9fae752f28 395
+packages/views/locales/zh-Hans/billing.json
+  h_992c9fae752f28 69-182,188-196
+packages/views/locales/zh-Hans/chat.json
+  h_992c9fae752f28 65
+packages/views/locales/zh-Hans/inbox.json
+  h_992c9fae752f28 76-79
+packages/views/locales/zh-Hans/runtimes.json
+  h_992c9fae752f28 131,134-137
+packages/views/locales/zh-Hans/settings.json
+  h_992c9fae752f28 118,187-188,205-206,218,230-234
+packages/views/members/member-detail-page.tsx
+  h_992c9fae752f28 122
+packages/views/my-issues/components/my-issues-header.tsx
+  h_992c9fae752f28 27-28,103
+packages/views/my-issues/components/my-issues-page.tsx
+  h_992c9fae752f28 23
+packages/views/platform/open-external.ts
+  h_992c9fae752f28 10-12,16-19,30-37
+packages/views/projects/components/projects-page.tsx
+  h_992c9fae752f28 112-113,968,1269,1301,1311
+packages/views/runtimes/components/provider-logo.test.tsx
+  h_992c9fae752f28 38-53
+packages/views/runtimes/components/provider-logo.tsx
+  h_992c9fae752f28 314-328,378-379
+packages/views/runtimes/components/runtime-detail-visibility.test.tsx
+  h_992c9fae752f28 270-284
+packages/views/runtimes/components/runtime-detail.tsx
+  h_992c9fae752f28 208,477,482-488,503,533-539,557,563-565
+packages/views/runtimes/components/runtimes-page.tsx
+  h_992c9fae752f28 575
+packages/views/settings/components/billing-tab.test.tsx
+  h_992c9fae752f28 1-537
+packages/views/settings/components/billing-tab.tsx
+  h_992c9fae752f28 1-901
+packages/views/settings/components/index.ts
+  h_992c9fae752f28 5
+packages/views/settings/components/plugins-tab.test.tsx
+  h_992c9fae752f28 13,50,59,72,77,107,169-215
+packages/views/settings/components/plugins-tab.tsx
+  h_992c9fae752f28 5,7,16,54,59,77-80,83-84,86-88,150,161,387-395,404-568
+packages/views/settings/components/settings-page.test.tsx
+  h_992c9fae752f28 6-9,34,140-165
+packages/views/settings/components/settings-page.tsx
+  h_992c9fae752f28 20,27-30,49,71,84,97,136-139,142-148,166-168,273-275
+packages/views/skills/components/skill-list-toolbar.tsx
+  h_992c9fae752f28 51,180
+packages/views/squads/components/squad-detail-page.tsx
+  h_992c9fae752f28 303
+packages/views/squads/components/squads-page.tsx
+  h_992c9fae752f28 93,503
+scripts/agent-cli-command-names.txt
+  h_992c9fae752f28 8
+scripts/drop-database.sh
+  h_992c9fae752f28 1-81
+scripts/remove-worktree.sh
+  h_992c9fae752f28 1-95
+scripts/worktree-db.test.sh
+  h_992c9fae752f28 1-198
+server/cmd/migrate/main.go
+  h_992c9fae752f28 106,124
+server/cmd/multica/cmd_agent.go
+  h_992c9fae752f28 262-265,409-416,426-427,429-439
+server/cmd/multica/cmd_agent_test.go
+  h_992c9fae752f28 44-49
+server/cmd/multica/cmd_config.go
+  h_992c9fae752f28 6,37,54,58,102,135-139,165-175
+server/cmd/multica/cmd_config_test.go
+  h_992c9fae752f28 23,39-41,48,71,203,207,224,237-256
+server/cmd/multica/cmd_daemon.go
+  h_992c9fae752f28 100,122,866-868,970-973,976-982,1620-1621,1645-1658,1856,1990,2010-2011,2024-2032,2186,2214
+server/cmd/multica/cmd_daemon_diskusage_status_test.go
+  h_992c9fae752f28 498-594
+server/cmd/multica/cmd_daemon_precedence_test.go
+  h_992c9fae752f28 4,10-11,22-26,50-99,107-112
+server/cmd/multica/cmd_daemon_test.go
+  h_992c9fae752f28 108-121,152-161,720-743
+server/cmd/multica/cmd_issue.go
+  h_992c9fae752f28 506,510,520,1245,1356-1358,1384,1394-1396,1426-1428,1452,1472-1474
+server/cmd/multica/cmd_issue_test.go
+  h_992c9fae752f28 2820,2822,2827-2843,2902-3013
+server/cmd/multica/cmd_plugin.go
+  h_992c9fae752f28 1-327
+server/cmd/multica/cmd_plugin_test.go
+  h_992c9fae752f28 1-80
+server/cmd/multica/main.go
+  h_992c9fae752f28 57,84
+server/cmd/multica/stale_marker.go
+  h_992c9fae752f28 1-91
+server/cmd/multica/stale_marker_test.go
+  h_992c9fae752f28 1-182
+server/cmd/server/cors_headers_test.go
+  h_992c9fae752f28 26-34
+server/cmd/server/integration_test.go
+  h_992c9fae752f28 129-132,136,138,140
+server/cmd/server/router.go
+  h_992c9fae752f28 62,1164-1165,1186,1191,1355-1358,1363-1368
+server/internal/cli/client.go
+  h_992c9fae752f28 672-709
+server/internal/cli/client_test.go
+  h_992c9fae752f28 417-452
+server/internal/cli/config.go
+  h_992c9fae752f28 50-57
+server/internal/daemon/agents_probe.go
+  h_992c9fae752f28 4-5,7,200-205,263-285
+server/internal/daemon/agents_probe_dsh_test.go
+  h_992c9fae752f28 1-68
+server/internal/daemon/canonical_path.go
+  h_992c9fae752f28 5-8,14-24,26-50
+server/internal/daemon/canonical_path_test.go
+  h_992c9fae752f28 1-32
+server/internal/daemon/config.go
+  h_992c9fae752f28 97,120-134,240,303-332,512-551,682-684,832,886-887,988-989
+server/internal/daemon/config_test.go
+  h_992c9fae752f28 4,6,20-93,568-660,1190
+server/internal/daemon/daemon.go
+  h_992c9fae752f28 5377,6601-6608,6736-6744,7338-7342,8249-8274
+server/internal/daemon/daemon_test.go
+  h_992c9fae752f28 210-231,711-712,2989
+server/internal/daemon/execenv/context.go
+  h_992c9fae752f28 134,397-400
+server/internal/daemon/execenv/execenv.go
+  h_992c9fae752f28 436-466,565-574
+server/internal/daemon/execenv/execenv_test.go
+  h_992c9fae752f28 1083-1084,1088
+server/internal/daemon/execenv/prepare_rollback_test.go
+  h_992c9fae752f28 1-159
+server/internal/daemon/execenv/runtime_config.go
+  h_992c9fae752f28 174,217
+server/internal/daemon/execenv/runtime_config_sections.go
+  h_992c9fae752f28 263-268,572
+server/internal/daemon/execenv/runtime_config_test.go
+  h_992c9fae752f28 943,1320
+server/internal/daemon/execenv/sidecar_manifest.go
+  h_992c9fae752f28 212-219,291-304,355-358,364-381
+server/internal/daemon/execenv/sidecar_manifest_test.go
+  h_992c9fae752f28 158,639
+server/internal/daemon/local_skills.go
+  h_992c9fae752f28 177-182
+server/internal/daemon/local_skills_test.go
+  h_992c9fae752f28 287-292,332-334
+server/internal/daemon/prompt.go
+  h_992c9fae752f28 79,88-121
+server/internal/daemon/prompt_test.go
+  h_992c9fae752f28 995-1043
+server/internal/daemon/types.go
+  h_992c9fae752f28 57-69,84
+server/internal/featureflags/keys.go
+  h_992c9fae752f28 26-28,50,65-68
+server/internal/featureflags/keys_test.go
+  h_992c9fae752f28 6-7,49-74
+server/internal/handler/agent.go
+  h_992c9fae752f28 296-309,322-347,1145,1656
+server/internal/handler/agent_builder.go
+  h_992c9fae752f28 358
+server/internal/handler/agent_builder_test.go
+  h_992c9fae752f28 1214-1215
+server/internal/handler/cloud_billing.go
+  h_992c9fae752f28 160-191
+server/internal/handler/cloud_billing_test.go
+  h_992c9fae752f28 259-262,264-279,304-321
+server/internal/handler/config_test.go
+  h_992c9fae752f28 421-423,463-481
+server/internal/handler/daemon.go
+  h_992c9fae752f28 2713-2743
+server/internal/handler/daemon_batch_claim_test.go
+  h_992c9fae752f28 16-24,96-153
+server/internal/handler/featureflag_test.go
+  h_992c9fae752f28 18-28
+server/internal/handler/handler_test.go
+  h_992c9fae752f28 3401-3565
+server/internal/handler/issue.go
+  h_992c9fae752f28 3162,3721
+server/internal/handler/issue_trigger.go
+  h_992c9fae752f28 6,25,31-40,57-74,76-77
+server/internal/handler/onboarding_shim.go
+  h_992c9fae752f28 192
+server/internal/handler/plugin.go
+  h_992c9fae752f28 7,19,34-45,53-61,63-89,93-96,105-108,118-130,132,135-146,153-160,201-259,268-277,285-286,297-317,342,345,354,459-498,511-513,560-562,608-610,631-664
+server/internal/handler/plugin_test.go
+  h_992c9fae752f28 8,11,19,74,143,201-213,223,228-239,253-381
+server/internal/handler/runtime.go
+  h_992c9fae752f28 39-41,492-494,515-516,557-561,563-566,681-695,697-698,703-713
+server/internal/handler/runtime_visibility_test.go
+  h_992c9fae752f28 15-22,35-36,45-48,52,55,58-62,146-149,173-175,178-179,291-406,499-502,533-542,555-589
+server/internal/integrations/wecom/inbound_media_bind_db_test.go
+  h_992c9fae752f28 275,280,358-365
+server/internal/metrics/labels.go
+  h_992c9fae752f28 131
+server/internal/metrics/labels_test.go
+  h_992c9fae752f28 25
+server/internal/pluginbundled/catalog.go
+  h_992c9fae752f28 202,272-274
+server/internal/service/builtin_skills/multica-working-on-issues/SKILL.md
+  h_992c9fae752f28 205-224
+server/internal/service/builtin_skills/multica-working-on-issues/references/working-on-issues-source-map.md
+  h_992c9fae752f28 148-162
+server/internal/service/issue_trigger.go
+  h_992c9fae752f28 35-41,43-45,133-136,148-153
+server/internal/service/plugin.go
+  h_992c9fae752f28 26-32,99-121,141-143,155,202,206,209-246,273-277,284,293-301,305-314,316-319,321-326,336,341-357,369,416-421,427-452,475-482,525-533,555-557,575-579,586-627
+server/internal/service/plugin_integration_test.go
+  h_992c9fae752f28 4-5,7-8,10,12,17,22,25-60,78,108-127,225-227,231-428
+server/migrations/310_workspace_private_plugin_identity.down.sql
+  h_992c9fae752f28 1-3
+server/migrations/310_workspace_private_plugin_identity.up.sql
+  h_992c9fae752f28 1-9
+server/migrations/311_plugin_identity_scoped_key_index.down.sql
+  h_992c9fae752f28 1
+server/migrations/311_plugin_identity_scoped_key_index.up.sql
+  h_992c9fae752f28 1-2
+server/migrations/312_drop_global_plugin_identity_key_index.down.sql
+  h_992c9fae752f28 1-2
+server/migrations/312_drop_global_plugin_identity_key_index.up.sql
+  h_992c9fae752f28 1
+server/migrations/313_runtime_profile_add_dsh.down.sql
+  h_992c9fae752f28 1-27
+server/migrations/313_runtime_profile_add_dsh.up.sql
+  h_992c9fae752f28 1-29
+server/pkg/agent/agent.go
+  h_992c9fae752f28 41-50,96,245,266,274,297,377-378,394,420
+server/pkg/agent/agent_supported_types_test.go
+  h_992c9fae752f28 42,50
+server/pkg/agent/claude.go
+  h_992c9fae752f28 1123-1127
+server/pkg/agent/codex.go
+  h_992c9fae752f28 1484,1933-1956
+server/pkg/agent/codex_test.go
+  h_992c9fae752f28 762-800,3024-3080
+server/pkg/agent/dsh.go
+  h_992c9fae752f28 1-474
+server/pkg/agent/dsh_integration_test.go
+  h_992c9fae752f28 1-71
+server/pkg/agent/dsh_test.go
+  h_992c9fae752f28 1-161
+server/pkg/agent/exec_format.go
+  h_992c9fae752f28 1-144
+server/pkg/agent/exec_format_test.go
+  h_992c9fae752f28 1-181
+server/pkg/agent/models.go
+  h_992c9fae752f28 194-197
+server/pkg/agent/thinking.go
+  h_992c9fae752f28 772
+server/pkg/agent/thinking_test.go
+  h_992c9fae752f28 553
+server/pkg/db/generated/agent.sql.go
+  h_992c9fae752f28 4174-4251
+server/pkg/db/generated/models.go
+  h_992c9fae752f28 984-992
+server/pkg/db/generated/plugin.sql.go
+  h_992c9fae752f28 457-458,460-461,463,467-472,482,494,699-720,797,813,883,921,973-1038,1074-1164,1468-1511,1594-1690,1704,1719,1834-1888
+server/pkg/db/generated/workspace_delete.sql.go
+  h_992c9fae752f28 464-473,497-508,510,515-516
+server/pkg/db/queries/agent.sql
+  h_992c9fae752f28 280-310
+server/pkg/db/queries/plugin.sql
+  h_992c9fae752f28 6-7,9-10,18,20-24,59-62,97-101,139-177,209-231,355,506-511
+server/pkg/db/queries/workspace_delete.sql
+  h_992c9fae752f28 573-574,580-589,613-624,626
+server/pkg/plugincontract/artifact.go
+  h_992c9fae752f28 68-70,168-182
+server/pkg/plugincontract/artifact_test.go
+  h_992c9fae752f28 132-146
+server/pkg/plugincontract/pack.go
+  h_992c9fae752f28 1-101
+server/pkg/plugincontract/pack_test.go
+  h_992c9fae752f28 1-73
+server/pkg/taskfailure/classify.go
+  h_992c9fae752f28 238-246
+server/pkg/taskfailure/classify_test.go
+  h_992c9fae752f28 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "afa2cebc6407cc067219624eb8f711f4e4ebc908",
+  "prompts": {},
+  "humans": {
+    "h_992c9fae752f28": {
+      "author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
