@@ -1,0 +1,19 @@
+docs/scratch/dummy-pr-verification.md
+  s_45b8b9bfa0c99d::t_4f198a7e8471f2 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "f11dbc2a4c091954f71bbfff525f52958072ea1a",
+  "prompts": {},
+  "sessions": {
+    "s_45b8b9bfa0c99d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d746249d-74bd-4559-8fac-0752fc3246e3",
+        "model": "unknown"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
