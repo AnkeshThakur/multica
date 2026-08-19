@@ -1,0 +1,33 @@
+docker/agent-runtime-base/docker-bake.hcl
+  s_da46756fe43c3c::t_9e129f844af25a 96
+  s_da46756fe43c3c::t_3a11a12078b057 56-60
+docker/agent-runtime-base/Dockerfile
+  s_da46756fe43c3c::t_0d12efd1a2a583 18-19,30
+  s_da46756fe43c3c::t_7e733bd791ec2f 186
+  s_da46756fe43c3c::t_e071173618988b 231-233
+  s_da46756fe43c3c::t_c38d4edb7bc3fc 242
+  s_da46756fe43c3c::t_1f04eb1197a840 61-72
+docker/agent-runtime-base/README.md
+  s_da46756fe43c3c::t_92ec37b580e8d1 188-200
+  s_da46756fe43c3c::t_82f26b10bcf57f 201,205
+  s_da46756fe43c3c::t_79c5bd93562019 46
+  s_da46756fe43c3c::t_72ba7aea5b0ad8 67
+  s_da46756fe43c3c::t_44fe3a700083be 33-34
+  s_da46756fe43c3c::t_f4bcb8bd00ff40 77-78,80-86,101-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "71442f471459b58a0b8102c450c8af9dfedadfcd",
+  "prompts": {},
+  "sessions": {
+    "s_da46756fe43c3c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a3321401-a6ca-4b0b-9b1e-467111ba79f4",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
