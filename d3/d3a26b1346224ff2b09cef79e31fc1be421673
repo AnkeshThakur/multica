@@ -1,0 +1,20 @@
+gitops/base/metabase-ro-init-job.yaml
+  s_17dc81f43b4c7b::t_e1f6d9d2cab67c 82-88
+  s_17dc81f43b4c7b::t_c6eb7e701264ff 81,89-90,93-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "d3d3a26b1346224ff2b09cef79e31fc1be421673",
+  "prompts": {},
+  "sessions": {
+    "s_17dc81f43b4c7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb4bac65-0d0b-49c6-8cda-1bb2ec00c4b2",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Tomas Caraccia <tcaraccia@g2.com>"
+    }
+  }
+}
