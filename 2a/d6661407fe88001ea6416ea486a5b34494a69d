@@ -1,0 +1,26 @@
+gitops/environments/development/agent-runtime-devserver/secret-store.yaml
+  s_506eb383248144::t_5f397c91ab3771 1-21
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_506eb383248144::t_930bc64e5cabe1 10-13,16-17
+  s_506eb383248144::t_8c5e2d01ad0a79 68-89
+gitops/base/agentrunner-generator/deployment.yaml
+  s_506eb383248144::t_9ff28b50ca010c 32
+gitops/environments/development/agent-runtime-devserver/external-secret.yaml
+  s_506eb383248144::t_a4f128a4a37c77 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "2ad6661407fe88001ea6416ea486a5b34494a69d",
+  "prompts": {},
+  "sessions": {
+    "s_506eb383248144": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9cf211e-6b90-42f6-be5c-9ad40c2ebb91",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
