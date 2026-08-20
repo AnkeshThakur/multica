@@ -1,0 +1,1477 @@
+packages/views/rich-content/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-12
+packages/views/skills/components/skills-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 32,334
+server/pkg/db/queries/task_usage.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6-10,17,31-35,67-71,103-107
+apps/web/next.config.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4-9,12-14,17-25,55-86
+packages/views/locales/ko/chat.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24-29
+packages/views/locales/ko/onboarding.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 48,54-56
+packages/views/onboarding/source-backfill-modal.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,11-20,43-64,107-116,127-129,131-135,157-158,161,175-222,291-293,329-332,341-344,358,376
+packages/views/issues/utils/drag-utils.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11,16-20,97-107,157
+packages/views/rich-content/app-url-link-routing.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-133
+server/internal/metrics/business_events.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 39,95-98,224,299-300
+server/migrations/215_chat_session_project_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/handler/file.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 574-595
+server/pkg/agent/agent_supported_types_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 43
+packages/views/runtimes/utils.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 212-233,486-752
+  s_97822ed4c6d0c3::t_289d6e434fb8ad 753
+apps/web/package.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3
+server/internal/service/builtin_skills/multica-runtimes-and-repos/references/runtimes-and-repos-source-map.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11
+server/pkg/agent/cursor_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24,30,50,68-69,81,99,449-450,715-843
+packages/views/projects/components/project-picker.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,61-65,70-134
+packages/views/rich-content/scroll-root.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-42
+server/internal/daemon/types.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 74,169-180,188-198,244-248
+server/internal/handler/vcs.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-336
+packages/views/rich-content/cdn-config-reactivity.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-129
+docs/feature-flags.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 184-185,194-206
+server/internal/service/task.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 671-673,678,1504-1505,1525-1543,1546
+server/internal/handler/chat.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 34-36,63-69,114-126,133,196,226,305-306,309-313,327-330,339-408,415,419-424,1469-1475,1548
+server/pkg/db/queries/workspace.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 161-197
+scripts/helm-config.test.sh
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-33
+packages/views/issues/components/issue-agent-activity-indicator.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-144
+packages/views/chat/components/use-chat-controller.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14,32,38,92-136,246,249,260-262,312-328,333,373-374,439,449-457,711-714,717-723,736,740-746,750,766-806,844,847-850,879
+SELF_HOSTING.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-22,31-44,125,176
+packages/core/issues/ws-updaters.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9,18-25,50-98,125,215-217,273,280-281,300-306,310,341,346-353,369-372,379,381-387,403,407
+server/pkg/agent/codex.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 34-38,67,90-122,135-141,172-197,201-205,209-262,281-283,739,743,749-764,766-772,777,781-789,793-796,798-813,816,910,958,970-972,974-980,1078-1087,1105-1118,1124,1145,1196-1203,1206-1218,1220,1235-1242,1245-1267,1295,1316,1448,1451-1470,1490,1507-1513,1565,1597-1608,1617-1627,1684-1693,1779-1780,1855-1859,1865-1872,1885-1950,2306-2318,2422-2426,2518-2522,2665-2671,2673,2677-2697,2699-2704,2707-2708,2710-2732,2735-2740,2744-2755,2757-2798,2828-2835,2838-2840,2843-2845,2853-2862,2870-2873,2890-2893,2903-2914,2916-2925,2930,2933-2938,2942-2979
+  s_97822ed4c6d0c3::t_f1de7535714f9f 2980
+packages/core/package.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 92-93,118
+packages/views/locales/ko/issues.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 69,116,129-133,137,254-267
+packages/views/layout/route-icon-components.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-39
+packages/core/paths/route-icons.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-135
+packages/views/layout/route-icon-components.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-72
+packages/views/chat/components/use-chat-controller.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,17,24-26,66,71,87-89,108-111,143,195,198,204,209-419
+  s_97822ed4c6d0c3::t_82bc2e395140cc 420
+packages/views/editor/title-editor.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 42-43,140-159
+packages/views/modals/run-confirm.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 21,57-71,95-102,106,108-118,123,126-127,137-142,148,151-154,167-178,185,188-209,211-216
+packages/views/onboarding/onboarding-flow.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 19,107,116-119,261,282,284,287-289,318
+packages/views/modals/create-issue.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 46,247,283-287,294-298,300-305,308,316-318,323-336,389-398,523,540,1032-1046,1256-1259,1270-1284,1301-1440
+  s_97822ed4c6d0c3::t_b352c0c8d710b1 1441
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22-24,253,259-260,267,269-270
+apps/web/proxy.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7,51-57,109-119
+packages/views/layout/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7-12
+server/internal/handler/issue_table_rows.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-485
+packages/ui/markdown/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,11
+packages/views/issues/surface/use-issue-status-branches.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-148
+docs/analytics.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 723-832
+server/migrations/206_agent_disabled_runtime_skills.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-2
+server/pkg/db/generated/comment.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 158-162,164-165,176-177,180-195,204-205
+e2e/onboarding-smoke.spec.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-93
+packages/views/onboarding/components/icon-option-card.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9-31,34
+packages/views/locales/en/settings.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 73,450-490
+packages/core/issues/stores/sub-issue-display-store.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-81
+apps/docs/content/docs/chat.ja.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,8,12,25,32,36-38
+packages/core/types/vcs.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-52
+packages/views/inbox/components/inbox-list-item.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4-6,59,70,116-131
+apps/mobile/app/(app)/[workspace]/(tabs)/my-issues.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,64,194
+packages/views/issues/surface/use-issue-group-branches.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-491
+packages/views/my-issues/components/my-issues-header.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 13-21,36-37,45-46,50,126,131-132
+server/migrations/216_vcs_integration.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+apps/desktop/src/shared/daemon-types.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 42-51
+packages/views/common/actor-issues-panel.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,6-10,36-38,46-48,91-97,132,141-143,146-147
+packages/views/issues/components/use-drag-settle.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-53
+packages/views/agents/components/agent-list-toolbar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17,158
+packages/views/locales/ko/runtimes.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 403-404
+server/internal/integrations/slack/outbound_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30-35,78-101
+server/pkg/db/queries/github.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 133-142,144,151,153-154,156,159-169,177-178,183-184,201-220
+server/migrations/204_issue_workspace_parent_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+packages/views/issues/components/pickers/custom-property-picker.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 45-46,51-52,65-66
+server/internal/handler/client_usage.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-227
+server/migrations/210_client_usage_daily_query_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/core/runtimes/display.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 38-40,45
+packages/views/agents/components/create-agent-dialog.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 425-430
+server/internal/daemon/daemon.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22,52-57,63-68,108-147,285-288,349-355,398,405,1204-1239,1241-1278,1284-1285,1289-1295,2475-2479,2481-2486,2510-2516,3342-3347,3394-3400,3425-3430,3441-3446,3528-3533,3556-3563,3592-3599,3622-3629,3635-3653,3693,3709,3990-4020,4052,4062-4076,4113,4119,4122,4152,4255-4267,4307-4308,4322,4324-4327,4346,4352,4384,4389-4390,4551,4610,4613-4636,4685-4692,4702-4703,4711-4715,4741,4782,4937-5033,5458,5667-5685,5824-5838,5842-5843,5846,5853-5854,5871-5872
+apps/docs/content/docs/meta.ko.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 35
+apps/web/platform/navigation.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-64
+packages/views/locales/zh-Hans/onboarding.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 48,54-56
+packages/views/runtimes/components/delete-runtime-dialog.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9,288,363
+server/internal/handler/onboarding_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 12-15,669-786
+apps/docs/content/docs/github-integration.ja.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,22-33,82,88,109-110,112,115-122,140-142,147,152,200-215,221
+packages/views/rich-content/mounted-block-registry.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-56
+apps/docs/content/docs/squads.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 65-68,76-78
+server/migrations/215_chat_session_project_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-7
+packages/views/locales/zh-Hans/modals.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 54-56,60
+server/internal/handler/issue_children_for_parents_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 339-401
+packages/views/editor/attachment-preview-modal.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 41,50-53,170,172-175,183,187-198,211-212,215,264,267-318,357-368
+packages/core/types/api.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 53-70,240-424
+  s_97822ed4c6d0c3::t_81594b75cdfe73 425
+apps/docs/content/docs/project-resources.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6-7,44-49,73,75-77,79-85,89-92
+packages/views/runtimes/components/provider-logo.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,287-297,338-339
+packages/core/issues/mutations.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 406,434-435,482-514
+server/internal/daemon/execenv/sidecar_manifest_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 158,237,302,631
+server/internal/daemon/repocache/cache.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 647-654,742-748,755-766,803-834
+  s_97822ed4c6d0c3::t_792004a6361438 835
+server/internal/handler/client_usage_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-91
+server/internal/handler/squad_parent_status_contract_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-135
+packages/views/locales/zh-Hans/settings.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 73,449-489
+server/internal/handler/issue_table_group.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-816
+server/internal/daemon/execenv/isolation.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-239
+server/internal/handler/file_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 645-702
+packages/views/editor/extensions/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 38,66
+apps/docs/content/docs/self-host-quickstart.ja.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 220-295,339
+server/pkg/agent/models_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6,13-22,24-26,28-29,35-45,57,119-157,366,381,396,1020-1153,1198
+server/internal/daemon/execenv/reclaimable.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-16
+server/cmd/multica/cmd_agent_copy_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-306
+server/migrations/213_task_usage_authoritative_cost.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-141
+packages/core/github/pull-request-status.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-4,8-9,11-15,17,20-21,24-27,30,32-33,35,37-38,41,43-45,47,49-50,53-61,63-65,67-69,72-73,75-81,84-102,106-108,111-112,115-116,119-154
+packages/views/issues/components/list-load-more-footer.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-71
+packages/views/runtimes/utils.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 135,140-141,156-157,171,174,259-283,477-480,484-492,507-519,521-573,575,577-578,580-585,596-601,605-641,643,645-648
+server/migrations/207_client_usage_daily.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/migrations/221_vcs_commit_status_lookup_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/views/projects/components/project-resources-section.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 47,330,412
+server/pkg/db/generated/runtime_usage.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 64-68,85-96,123-127,148-153,168-179,210-214,235-239,255-267,298-302
+apps/docs/content/docs/assigning-issues.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 53-55
+packages/views/editor/content-editor.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 61,64,116,196-213,253,260,263-264,284-285,323-326,401-407,449-458,504,549,626,633-645,648-649,689-692,697,699-700,702,707,709,712,719,744-745,818
+server/pkg/agent/grok.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 269-272,392,395-399,436,446-453,458-462,511-517
+packages/views/issues/components/swimlane-view.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7-11,351-391,693-807,889-895,1794,1837-1838,1849-1850,1870-1871,1892-1932
+  s_97822ed4c6d0c3::t_1b5739b260ec11 1933
+server/internal/handler/agent_thinking_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 101-164
+server/internal/service/builtin_skills/multica-squads/SKILL.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 164-175,259-265
+packages/core/onboarding/types.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,5,64-65,67-77
+apps/docs/content/docs/developers/conventions.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 71-81
+.env.example
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 55-59,272-287
+packages/core/chat/mutations.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-15,133-194
+packages/views/issues/surface/types.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14-15,29-30
+server/migrations/223_github_pr_check_run_pr_ordinal_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+apps/desktop/src/renderer/src/platform/navigation.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 99-121,144,216
+  s_97822ed4c6d0c3::t_d6e709b2a621df 98
+packages/views/issues/surface/issue-surface.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,36,56,102,119,133,135-146,217,219-220,266-267,279,284,288-289,312,317-323
+packages/views/locales/ko/layout.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-29
+packages/views/modals/quick-create-issue.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,17-35,135-142,181,183,186,188,194,196,400-416,453-493,522-528,804-838
+  s_97822ed4c6d0c3::t_53f4317ca5df64 839
+scripts/test-go.sh
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-41
+packages/views/issues/components/table-view-editing.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-495
+apps/docs/content/docs/self-host-quickstart.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 219-294,338,340
+apps/desktop/electron-builder.yml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-24
+apps/docs/content/docs/project-resources.ja.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6-7,44-49,73,75-77,79-85,89-92
+packages/core/issues/cache-coordinator.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,12-17,65-103,215-241,289-323,573-634
+apps/docs/content/docs/meta.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 35
+apps/docs/content/docs/issues.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14,36
+apps/docs/content/docs/install-agent-runtime.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,8,34,36,173-183
+packages/views/search/search-command.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 163-166,786-832
+server/internal/daemon/repocache/partial_clone_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-211
+packages/views/settings/components/use-auto-save.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 134-139,142-143
+server/pkg/agent/kiro.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 223-226,331,334-338,399,456-462
+server/pkg/agent/testdata/qwen-code-0.20.0-resume-not-found.stderr.txt
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/core/realtime/use-realtime-sync.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 178-192
+packages/views/issues/utils/filter.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-13,22-23,38-39,105-108,185
+server/internal/daemon/execenv/runtime_skill_policy_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-129
+packages/views/issues/components/issues-page.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 65-182,239-241,250-252,645-667,729,736-742,744-745
+server/internal/handler/workspace_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 212-236,274-280
+  s_97822ed4c6d0c3::t_51c6e2826dcaa0 281
+packages/views/agents/components/runtime-picker.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 36,44-46,116-118,122,124,134,136,148,150,156
+packages/views/issues/components/create-renderers.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,6,14-31,157
+packages/views/rich-content/rich-content.css
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-37
+apps/docs/content/docs/desktop-app.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 95-126
+apps/docs/content/docs/meta.zh.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 35
+packages/core/workspace/hooks.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,10-23,50-52
+packages/views/issues/components/comment-card-edit-gate.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-13,75,176-194
+packages/views/issues/utils/filter.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 96-103
+server/pkg/agent/real_agent_smoke_integration_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-16
+server/pkg/agent/thinking.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 107,244-245,265,296,304-309,378-382,391-409,656-684,758-767
+  s_97822ed4c6d0c3::t_cb78da0a22e21b 768
+packages/core/chat/store.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10,297-299,317,372,413-418,536,551-552,559
+server/pkg/agent/qwen_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-330
+packages/core/platform/core-provider.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 21,121-125
+packages/core/client-usage/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-2
+packages/core/issues/stores/my-issues-view-store.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14-23
+packages/views/common/rich-content-sanitize-contract.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-185
+server/internal/integrations/ghsnapshot/refresh_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-214
+server/internal/integrations/slack/outbound.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 12,25,100-115,141-155
+  s_97822ed4c6d0c3::t_5e0ea8bbdb6c4a 156-157
+server/pkg/db/queries/client_usage.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-47
+server/internal/daemon/execenv/codex_sandbox.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-12,54-69,72-74,76-91,100-105,128-166,168-293,469,473-477
+apps/desktop/src/main/window-state.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-295
+server/internal/daemon/execenv/runtime_config.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 175,202-203
+packages/core/runtimes/cli-version.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 113-139,145
+packages/views/issues/components/issues-cold-load-loop.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-290
+apps/docs/content/docs/desktop-app.ko.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 95-126
+packages/views/issues/surface/use-issue-status-branches.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-428
+apps/docs/content/docs/index.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 27,224-234,263-271
+server/internal/integrations/ghsnapshot/snapshot_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-193
+apps/desktop/src/main/window-state.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-220
+server/internal/daemon/agent_command_names_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7-10,12,71-149
+packages/views/issues/components/issues-header.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16,63-68,98,152-155,169-204,253,802-803,812-813,907-908,924-925,936-939,942-943,946-947,994,1001,1095-1099,1132-1136,1172-1176,1232-1236,1260-1264,1285-1289,1312-1316,1340-1349,1392-1493,1502-1503,1668,1716,1766-1772
+server/internal/daemon/execenv/isolation_unix.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-39
+packages/views/locales/ko/agents.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 156,167,226-230,498-499,514,669-700,800-802,823
+server/pkg/db/generated/chat.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 34-52,136-138,147,157,176,425,448,454,482,630,675,716,900,943,980,1077-1105,1249,1280,1289,1321,1404-1442,1477,1504,1512,1548
+server/pkg/db/queries/vcs.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-215
+server/internal/handler/agent.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 76-78,90-98,179,183,565-576,948,1068-1071,1145,1158,1314-1316,1724-1763,1808-1810,1827-1834,2097-2207
+  s_97822ed4c6d0c3::t_dd838ba6e2e00d 2208
+server/internal/integrations/lark/http_client.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 599-610,626-640,806,836
+packages/views/layout/app-sidebar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 77,121-122,137-143,146-152,155-158,666,675,740,749,765,774
+packages/core/platform/auth-initializer.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 65-66
+packages/views/issues/components/pull-request-list.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 32,47-51,54-57,90-93,96,99-101,104-105,108-119,122-124,127-135,138-140,143-199,205-250,254,256-257,262,264,267,271,273-274,279,281,284-304,329
+  s_97822ed4c6d0c3::t_733456ff790be6 330
+server/migrations/207_client_usage_daily.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-27
+server/internal/handler/dashboard.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 66-76,121-133,150-160,205-217
+packages/views/issues/components/issues-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4-8,20-21,26-27,39-40,60,64-66
+apps/docs/content/docs/github-integration.ko.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,22-33,82,88,109-110,112,115-122,140-142,147,152,200-215,221
+packages/core/issues/stores/sub-issue-display-store.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-71
+packages/views/issues/components/batch-action-toolbar.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,138-151
+server/internal/daemon/execenv/runtime_skill_policy.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-159
+packages/views/locales/ja/runtimes.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 403-404
+server/migrations/212_agent_service_tier.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/daemon/runtime_probe_concurrency_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-112
+server/internal/handler/skill.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14,24,603,626-631,764,769,772,927,936-940,970-974,1007,1015-1020,1056,1062-1069,1073-1091,1094-1099,1102,1105-1113,1118,1130,1132-1142,1147-1153,1159-1165,1167,1171-1176,1186,1189-1192,1199,1202,1205-1211,1213-1214,1216,1220,1224-1239,1241,1244-1257,1264-1271,1277-1451,1453,1455-1459,1478,1498,1503,1507,1516,1519,1522,1524,1542,1546,1570,1591,1617,1619,1684-1685,1799,1809,1852,1855,1880,1888,1893,1902,1935-1943,1947-1948,1964-1965,1992-1993,2206-2213,2217,2219,2221,2224-2225,2232-2253
+  s_97822ed4c6d0c3::t_6107b3773c9cf8 2254
+server/internal/service/builtin_skills_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 338
+server/pkg/agent/cursor_integration_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-99
+packages/views/chat/components/chat-add-menu.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,11-14,16-17,23-30,40-47,55,77-122,125-133
+server/internal/integrations/ghsnapshot/refresh.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-530
+packages/views/locales/ja/onboarding.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 48,54-56
+apps/web/config/runtime-urls.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-11,33,39,41-43,45,48,50,53,57,60-163,165-206,209-210
+packages/views/agents/components/runtime-picker.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-123
+server/pkg/db/queries/github_snapshot.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-94
+server/internal/integrations/lark/client.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 86-95,129,134-141,149-150,167
+.upstream-sync-cursor
+  s_97822ed4c6d0c3::t_283707fe1af36f 1
+server/migrations/219_vcs_pull_request_connection_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+packages/views/issues/components/board-view.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 21,38,41-48,59,176-177,196-197,267-269,272,274-300,329-371,373-376,384-390,552-557,560,562-569,591-598,614-626,630-657,659-672,704-711,713,726,797-802,808-854,895-900,970,975,981-994
+apps/desktop/src/main/daemon-manager.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 19-23,817-902,1171
+packages/core/client-usage/install-id.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-28
+packages/views/common/avatar-upload-control.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9,104-105,107,157-166,188
+apps/desktop/src/renderer/src/platform/client-usage-reporter.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-30
+packages/views/chat/components/use-chat-project-context-support.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-30
+packages/views/layout/tab-presentation.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-261
+server/cmd/multica/cmd_daemon_probe_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-26
+packages/core/paths/tab-presentation.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-234
+packages/views/layout/tab-presentation.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-301
+server/internal/handler/runtime_models.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 77-88
+server/internal/daemon/execenv/execenv.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30-33,84-89,121,123,203-205,346,355,358,364-371,472-476,570,579,583,589-597,686,694-697,699
+server/migrations/219_vcs_pull_request_connection_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/featureflags/keys_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,15-18
+  s_97822ed4c6d0c3::t_0f0d7583493a6f 19-21
+packages/core/issues/ws-updaters.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30,109-137,184,189,198-201,241-278,301-304,312-315,324-340,344-387,400,409-412,418-440
+packages/views/issues/components/issue-agent-activity-indicator.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22-40,47-49,72-79,92,120-150,154-155,160
+server/internal/handler/runtime.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 93-102,154-166,226-236,275-287,304-314,356-367
+packages/views/runtimes/components/provider-logo.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-17
+apps/web/features/landing/i18n/en.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 296-442
+apps/desktop/src/preload/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 23-26,238-239
+packages/views/locales/zh-Hans/agents.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 156,167,226-230,336-338,359,583,595-596,763,765-796
+packages/core/issues/mutations.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 19,43-44,65-73,222,235-240,253,338-344,374,491,519,532-535,555-560,590,609-613,642,778
+server/internal/handler/runtime_local_skills_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 129,165-167
+server/cmd/multica/main.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,12,100-107
+packages/views/layout/app-sidebar.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 115-119
+scripts/check.sh
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 98-99,102
+server/cmd/multica/cmd_setup_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 134,136,263-264
+packages/views/rich-content/rich-content-parity.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-501
+server/pkg/agent/testdata/qwen-code-0.20.0-stream-json.jsonl
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-6
+server/migrations/218_vcs_pull_request_workspace_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/handler/chat_project_context_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-372
+server/internal/handler/vcs_webhook_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-558
+server/internal/daemon/execenv/execenv_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,253-311,808,991-1020,1028-1038,1457-1483,2685-2756,2954-2958,2960-2965,2979-3016,3021-3255
+  s_97822ed4c6d0c3::t_a8b9d301c300c7 3256
+server/migrations/220_issue_vcs_pull_request_pr_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+apps/web/features/landing/i18n/ko.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 271-416
+packages/core/paths/tab-subject.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-169
+packages/views/editor/utils/link-handler.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-109
+server/pkg/agent/kimi.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 182-185,291,294-298,340,395-401
+packages/ui/lib/motion.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-7
+server/pkg/db/generated/project.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 235-274
+server/pkg/db/queries/project.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-29
+apps/docs/content/docs/getting-started/self-hosting.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 500,504-505
+packages/views/my-issues/components/my-issues-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7,33,37,43-45
+server/internal/daemon/gc_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 443-508,560-597,634-637,726-746,870-945,1732-1735,1754-1755
+server/internal/handler/squad_briefing_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-85,93-94,100,198,274,293,317,342
+server/pkg/agent/qoder.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 211-214,311,314-318,359,433-439
+server/internal/service/builtin_skills/multica-skill-importing/SKILL.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 82
+server/internal/integrations/lark/http_client_listmessages_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 107-164
+server/internal/service/builtin_skills/multica-working-on-issues/references/working-on-issues-source-map.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-18,26,29-35,37-48,52,62,132-134,160-163
+server/pkg/db/generated/vcs.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-594
+packages/core/runtimes/cli-version.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,7,69-92
+  s_97822ed4c6d0c3::t_177d6a8dfb4a5e 93
+packages/views/navigation/context.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 39-48
+apps/desktop/src/renderer/src/platform/use-local-runtimes-pending.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-52
+README.zh-CN.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24
+scripts/go-test-with-agent-cli-guard.sh
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-60
+packages/core/agents/stores/transcript-view-store.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,13,16,30,52-53,55-56,58-70
+packages/views/onboarding/components/step-header.test.tsx
+  s_97822ed4c6d0c3::t_6d95394fa4749b 37
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 28,34,44
+CLI_AND_DAEMON.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 155,196,198,234-236,241,243-244
+packages/views/issues/utils/drag-utils.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-10,44-56
+apps/docs/content/docs/github-integration.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,22-33,95,101,122-123,125,128-135,153-154,159,164,212-227,233
+server/internal/integrations/vcs/forgejo.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-257
+packages/core/workspace/hooks.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-98
+packages/views/locales/ko/settings.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 70,442-482
+apps/web/app/layout.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-14,116-117,145-150
+apps/docs/content/docs/vcs-integration.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-84
+packages/core/paths/tab-presentation.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-226
+packages/core/onboarding/needs-backfill.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-32,40,43-48
+  s_97822ed4c6d0c3::t_af4abb84860931 16
+server/migrations/223_github_pr_check_run_pr_ordinal_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-11
+server/pkg/db/generated/task_usage.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20-24,32-41,52-56,63,88,256-260,277-289,323-327,349-353,371-383,425-429,443-444,451,463,470-472,482
+server/pkg/agent/proc_other.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6,10,43-58
+  s_97822ed4c6d0c3::t_670571927ceb11 59
+server/pkg/agent/thinking_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 116-128,248-250,280-282,589-601,811-812,823-867,1060-1082
+  s_97822ed4c6d0c3::t_5940ddd8bd2bbd 1083
+packages/core/labels/mutations.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 158-171,178,248
+packages/core/github/pull-request-status.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-6,8-9,11-17,19-25,27-41,43,45,48-93,96-115,118-140,143-146
+server/pkg/db/queries/chat.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2-3,6-13,83-90,151-167
+  s_97822ed4c6d0c3::t_544f63abb868b0 168-171
+packages/views/locales/ja/settings.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 70,442-482
+packages/views/rich-content/rich-content-boundary.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-166
+packages/views/issues/components/table-view-model.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-18,36-43,61-73,75-79
+packages/views/projects/components/project-picker.open-state.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-95
+packages/views/chat/components/chat-message-list.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,23-24,80-101,115-117,120,123-127,132,169-171,178,181-198,220-223,226,247,250,253-254,260,301,305,309-323,328-338,351,359-375,377,382-383,397-399,405-408,413,427,432-437,441-448,450-462,676,681,688-694,699,701,705-711,719,721,724,726,729-739,752-757,775,779,782-788
+server/internal/handler/onboarding.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 196,200-206,211,220-225,293-305
+  s_97822ed4c6d0c3::t_923ee8d590425b 306-308
+server/migrations/205_issue_workspace_position_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/migrations/218_vcs_pull_request_workspace_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+server/migrations/210_client_usage_daily_query_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/core/labels/mutations.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-182
+scripts/agent-cli-command-names.txt
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-17
+server/internal/integrations/vcs/gitlab.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-248
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-11,114-117,199-251
+apps/web/features/landing/i18n/zh.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 296-442
+apps/docs/content/docs/self-host-quickstart.ko.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 220-295,339
+server/pkg/agent/agent.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-4,68-71,83-86,143-152,155-159,168-183,189-193,198,209,215-216,223-224,242,257-283,322-323,325,357
+server/internal/handler/issue_table_facets.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-367
+server/internal/daemon/diskusage_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 196,207-266,450-452
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 19-22,157
+Dockerfile.web
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 58
+packages/ui/markdown/Markdown.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,5,17,429-430
+server/pkg/agent/grok_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 110-114,613-670
+packages/views/package.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 41,92
+server/internal/handler/agent_template.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,287-288,293,458,648,657,702,709,711,713
+server/pkg/agent/codex_cleanup_unix_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-218
+server/pkg/agent/codex_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 499-559,805,816-817,820,824,836-1137,1241-1289,2152,2156-2157,2160-2161,2166-2172,2174-2180,2182-2183,2185-2189,2191,2193-2235,2239,2243-2248,2250-2261,2263-2460,2468-2469,2486-2487,2551-2585,2724-2726,2730-2731,2743,2758,2760,3109-3374,3404-3435,3447-3455,3461,3467-3470,3472-3475,3483-3487,3489,3529-3572,3611-3630
+  s_97822ed4c6d0c3::t_67e555c89445f3 3631
+server/internal/integrations/vcs/vcs_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-298
+deploy/helm/multica/templates/backend.yaml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 141-143,149
+packages/views/agents/components/tabs/mcp-config-tab.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-19,196
+  s_97822ed4c6d0c3::t_0249ee553ba7cf 16
+packages/core/issues/stores/draft-store.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 35,115-123,173
+packages/views/locales/ja/issues.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 69,116,129-133,137,254-267
+server/internal/integrations/vcs/vcs.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-144
+server/internal/service/builtin_skills/multica-squads/references/squad-source-map.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 94-101,130-139,218-222
+server/migrations/213_task_usage_authoritative_cost.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-223
+server/pkg/db/generated/workspace.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 118-149,159-163
+apps/docs/content/docs/providers.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,8,30,100-103,127,129,132,152,170
+packages/views/editor/readonly-content.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 45,149-176
+packages/views/issues/components/issue-detail.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,8-11,155-162,165-167,173-177,180,187,190,261-263,316-320,599-601,1417-1578
+  s_97822ed4c6d0c3::t_d05f30c91a8285 1579
+server/migrations/208_client_usage_daily_unique_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/views/skills/components/runtime-local-skill-import-panel.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,26,47,49,55-58,61-65,517,530-542,1173-1252,1269,1276-1286,1290-1304,1314,1336-1375,1380-1402
+apps/desktop/src/renderer/src/components/window-overlay.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10,41-43,88
+server/internal/handler/issue_child_done.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 289-290,294-295,459
+apps/desktop/src/renderer/src/stores/tab-store.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9,12,133,150,176-177,187,211,233,322,490-492,507-509,538-539,553-554,575,594-595,611-612,630-631,694-695,716-765
+  s_97822ed4c6d0c3::t_09adb8f9db317b 766
+packages/core/issues/cache-coordinator.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 31,37,87,100-108,113,116-120,147-160,182-194,205,280,285,289-301,404-421,442,458-462,471-473,501-535
+  s_97822ed4c6d0c3::t_a1092a3dee330c 536
+server/internal/metrics/business.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 253-257,271-282,287-300,304-326
+server/migrations/211_client_usage_daily_workspace_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/daemon/execenv/isolation_windows_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-142
+packages/views/issues/surface/use-issue-surface-actions.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 27-30,84-101,103
+apps/desktop/src/renderer/src/platform/issue-window-navigation.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11-45,71
+  s_97822ed4c6d0c3::t_61759ba45f05ca 10,72
+packages/views/issues/components/use-drag-settle.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-33,65,71-91
+  s_97822ed4c6d0c3::t_c05e176880e111 92
+packages/views/settings/components/use-auto-save.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1,57-73
+packages/views/issues/components/infinite-scroll-sentinel.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,12,14,18-20,41-48
+packages/core/paths/tab-subject.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-111
+server/internal/analytics/events_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 37-38,51-74
+server/pkg/agent/claude_cancel_unix_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-146
+server/internal/daemon/diskusage.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 46-56,79-87,97-99,125-127,139-141,171,245,254,256,260-261,264-267,273,279-283,310
+server/pkg/agent/models.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 31-35,45-53,178-182,320,334-336,837-840,939-941,1092-1103,1114-1115,1127-1132,1173-1179,1184-1292
+  s_97822ed4c6d0c3::t_3c65fa3c955f02 1293
+packages/views/locales/ja/layout.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-29
+server/migrations/209_client_usage_daily_primary_key.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/handler/handler_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 159-167
+apps/web/platform/client-os.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-24
+apps/desktop/scripts/package.test.mjs
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,434-477
+  s_97822ed4c6d0c3::t_47588dd9da9dac 478-479
+e2e/fixtures.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22-47,54,197-303,308-318,321-333
+packages/views/locales/en/issues.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 71,118,131-135,139,256-269,486
+apps/desktop/src/main/dev-log.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-62
+packages/views/search/search-command.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 48,82-84,147-154,516-522,539-541,548,553-554
+apps/web/config/runtime-urls.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-28,31,33-49,51-104,106-119
+server/pkg/agent/testdata/qwen-code-0.20.0-error-stream-json.jsonl
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-2
+packages/views/agents/components/agent-batch-toolbar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-4,12-15,53,87-93,139-173,227-230,233,278,283,341
+packages/views/chat/components/use-chat-project-context-support.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-77
+server/internal/integrations/ghsnapshot/client.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-295
+server/pkg/db/generated/agent.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17,55-56,65,117-118,134,182-183,1042,1081-1082,1090,1123-1168,1176,1212-1213,1309,1315-1317,1319,1339,1362,1394-1395,1410,1467-1468,2433,2467-2468,2474,2509-2554,2560,2599-2600,3111,3158-3159,3172,3222-3223,3389,3430-3431,3444,3485-3486,4000-4160,4581-4654,4938,4971-4972,5060,5093-5094,5235-5236,5239,5260,5289,5320-5321,5330,5373-5422,5430,5468-5469
+packages/core/types/agent.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 123,201-221,467-472,475-476,483-500,540-541,555-561,703-707,794-801,805-814,824-828,849-853,867-871,889-893,908-912,968-978,1060-1061
+packages/core/realtime/use-realtime-sync.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 21,37,196,231,500,608,689-692,707-712,873-878,913-921
+packages/views/onboarding/steps/step-runtime-connect.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,30-40,49-54,80-144
+server/internal/daemon/execenv/runtime_config_kind.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 52,57
+server/internal/handler/vcs_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-175
+server/internal/handler/vcs_webhook.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-318
+server/pkg/agent/hermes.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 164-168,272,282-287,332-336,344-347,349-353,409,411,428,430,445-460,478,481-485,537,557,563-566,569-570,575-587,618-624,631-679,685-689,702-703,1115,1123,1128-1137,1144-1194,1669-1671,1683,1699-1702,1704-1734,2194-2200,2231-2257,2283-2285,2289-2318,2337-2385,2426,2432,2438-2447
+  s_97822ed4c6d0c3::t_a0a4c5db890124 2448
+server/internal/handler/issue_child_done_stage_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 174-175,182-184
+server/pkg/agent/testdata/cursor-agent-2026.07.20-stream-json.jsonl
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-23
+packages/views/skills/components/runtime-local-skill-import-panel.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 39-62,71-84,234-254
+  s_97822ed4c6d0c3::t_2b381559136e4a 255-256
+server/pkg/db/generated/issue.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 342-348,361-371
+server/pkg/db/queries/runtime_usage.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20-25,63-67,92-96
+server/pkg/db/queries/agent.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 15-21,31,37,66-90,115,140-146,163-168,1235-1347
+  s_97822ed4c6d0c3::t_6c16010259f32c 1348
+server/internal/handler/github.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 18,59-63,78-79,81-107,109-111,114,116-124,165-168,170-190,192,199-253,255-264,267-274,293-333,699-722,724-726,730-752,807-811,1010-1105,1146,1247-1250
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2-3,26-29,31-33,75-78,128-144
+packages/views/chat/components/use-chat-controller.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5-9,96-150
+packages/views/settings/components/vcs-tab.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-360
+packages/views/common/task-transcript/trace-event-presenter.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-206
+apps/web/features/landing/components/contact-sales-page-client.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 105
+packages/core/vcs/queries.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-14
+server/internal/daemon/wsrpc.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 32-33,309-314,322-336,352-362
+packages/views/agents/components/inspector/service-tier-setting-field.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-162
+packages/views/issues/components/comment-input.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 37-39,51
+server/internal/analytics/events.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 23,65,502-544
+packages/core/issues/queries.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,18,70-75,86-115
+apps/web/platform/client-os.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-15
+packages/core/types/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-18,28,42-43,59,133-135,140-146
+server/internal/handler/config.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 40-48,85
+packages/views/locales/ja/chat.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24-29
+server/internal/service/builtin_skills/multica-creating-agents/references/creating-agents-source-map.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20-44,63,69,75-77,89,92,117,136-138
+server/pkg/agent/cursor.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,12,14,39,56-62,67,77-89,96-97,100,118-122,131,172-220,309-312,333-340,382-388,486-606,653-659,668-676,773-775,828,831-846,848
+packages/views/editor/mermaid-diagram.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 150,164-180
+server/migrations/204_issue_workspace_parent_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/views/issues/components/batch-action-toolbar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-4,25-28,55,88-95,170-209,267-270,272,295
+server/pkg/agent/codebuddy.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 296-299,306-312
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 220-295,339
+packages/core/agents/mcp-support.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17
+.gitignore
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 26-30
+packages/views/rich-content/project-mention-a11y.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-145
+packages/core/properties/mutations.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 76-81,85-97,124-126,153
+packages/views/locales/zh-Hans/issues.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 69,116,129-133,137,254-267
+packages/views/chat/components/chat-window.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 19,48,59-64,147,151,160-162,228-240,245,272-273,398,408-416,683-686,691-701,709,712-718,737-777,941-947
+packages/ui/package.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,24
+apps/desktop/src/renderer/src/pages/project-detail-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 13-15
+docs/plans/2026-07-17-001-feat-issue-table-server-query-plan.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-1167
+packages/views/runtimes/components/usage-section.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 44-51,54-56,58-61,64-67,105,198-260
+  s_97822ed4c6d0c3::t_769d630abb00dc 261
+packages/views/common/task-transcript/task-transcript.css
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-62
+server/cmd/multica/cmd_agent.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 167,190,596-599,677-680,701
+packages/views/chat/components/chat-message-list.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1,7,10-43
+server/cmd/multica/cmd_agent_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1769-1841
+server/internal/handler/issue_move_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-185
+server/migrations/212_agent_service_tier.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-5
+packages/views/projects/components/projects-page.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 115-120
+packages/views/agents/components/agent-creation-studio.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4,6-8,10,14,22-182,196-208
+  s_97822ed4c6d0c3::t_1ab7802f10ede4 209
+packages/views/modals/create-issue.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 53-55,235,238,248,268-273,364,422,434-444,446,651,707-759,811,817-818,829,904,1219,1222-1225,1230
+server/internal/integrations/lark/outbound.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 299-310
+packages/core/paths/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4-31
+packages/views/locales/ko/modals.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 54-56,60
+packages/core/issues/queries.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 12-16,55-79,115-117,119,412-474,773-778
+apps/desktop/src/renderer/src/components/tab-bar.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 13,24-25,34-35,53,64,67-69,77-93,102-103,113,115,148-149,165-166,175-176,186,193-212,214-215,219-245,253,311,346,385,404,441,497-499
+packages/views/issues/components/swimlane-view.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 27,33,54,66-69,89,99-103,229,240-245,470-602,617,629,646,665-669,678,722,736,749,766,783,812,815-825,845-847,855-857,943-953,960,1293,1338-1357,1359-1368,1388,1403-1411,1562,1577,1590-1598,1681-1685,1706,1724,1779-1788
+packages/views/editor/title-editor.shortcut.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-87
+README.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20-26,34,36,42,44,46,48,50,52,54,56,58-64,70-71,73,75,83,89,91,107,109-110,112,114,116-118,120,122-124,126,128-129,135,147,157,176-177,196-198,206,221-223
+  s_97822ed4c6d0c3::t_6d95394fa4749b 2,10,13,17,30,32,38-40,68,81,86,94,139
+  s_97822ed4c6d0c3::t_fb496f10c53c51 66,78,97-105,140
+packages/views/issues/surface/use-issue-surface-controller.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,6,11-14,17,19,26,38,51-58,64,92-97,110-117,169,200,273-283,285,288-309,321-328,330-368,370-446,448-452,454,456-473,475-523,548,555,578-579,586,592,601-647,659-665,671-673,678-686
+server/internal/handler/agent_builder_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-15,168-803
+server/internal/handler/project.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6,590-616,623-626
+server/pkg/agent/proc_windows.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9,55-56
+server/pkg/protocol/events.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 150-153
+packages/views/issues/components/table-view.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 29,32,34-35,46,69,71-76,97-101,105-111,119,133-134,139,145,149-150,161-254,580-581,583-584,587-588,591-594,596-598,601-602,607-614,624,633-646,653-656,670,681,687-721,727-735,738,744-745,758,832-1181,1183,1187-1188,1192,1200-1203,1212-1220,1226,1242-1244,1248-1250,1253-1533,1535-1572,1574-1788,1790-1792,1794-1816,1818,1820-1837,1840-1892,1902-1920,1923-1926,1935-1937,1939-1940,1983-1995,1997-2015,2018-2040,2049-2050,2052-2063,2070-2071,2074,2106,2230-2234,2250,2302,2306-2351
+packages/views/rich-content/streaming-fence.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-105
+server/internal/daemon/config.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 94,119,148-150,346-352,367-370,605,866
+server/internal/handler/github_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24,167-212
+scripts/test-go.test.sh
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-78
+server/internal/integrations/ghsnapshot/snapshot.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-290
+apps/docs/content/docs/environment-variables.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22-24,253,259-260,267,269-270
+packages/views/runtimes/components/runtime-list.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 65,188-202,210,631,637-642,757
+packages/views/common/task-transcript/trace-event-presenter.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-118
+packages/core/paths/route-icons.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-82
+packages/views/editor/content-editor.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,36,56,171,197,199,205,214-222,236-288,290,293-294,297,303,309,316,328,333,345,355,403,408,423,432,441,446,448,450,453
+packages/views/editor/attachment-preview-modal.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,154-164,471-484
+  s_97822ed4c6d0c3::t_86355ee5c0046e 485
+server/internal/daemon/execenv/runtime_config_kind_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 216-239,247-257
+apps/desktop/src/renderer/src/pages/autopilot-detail-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 13-14
+server/migrations/202_runtime_profile_add_qwen.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-23
+apps/desktop/src/renderer/src/platform/client-usage-reporter.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-103
+server/migrations/214_chat_session_project.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-2
+server/migrations/208_client_usage_daily_unique_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+apps/desktop/src/preload/index.d.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14-18,119
+apps/docs/content/docs/meta.ja.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 35
+e2e/issue-table.spec.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-417
+packages/core/api/client.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,16-21,28,36-38,61,138-140,190,192,206-208,222-224,281-282,298,309-321,704-742,829-835,843-849,1081-1103,1694-1711,2014-2023,2092-2096,2107-2110,2807-2844
+packages/views/agents/components/tabs/skills-tab.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17,22-25,110-137,235,280-291,293-317,319-339,355-371,373
+  s_97822ed4c6d0c3::t_5ecc9ff0105e95 372,374
+apps/mobile/.env.staging
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1,8-9
+packages/core/chat/store.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 172-185
+server/internal/metrics/business_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,72,90,111-112,122,173-305
+packages/views/runtimes/components/runtime-detail-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 318
+apps/web/platform/navigation.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,10-28,37
+packages/views/issues/components/attribution-badge.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 34,48,67,96-114,155
+packages/core/runtimes/display.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 66-67,75-81,85-87
+server/internal/daemon/execenv/isolation_unix_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-85
+server/internal/handler/agent_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 147-543,590-652
+  s_97822ed4c6d0c3::t_0ee1854dcd9bf4 653
+server/internal/handler/daemon.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1642-1652,1756-1767,1777,2092-2138,2398-2402,3393-3408,3456,3461,3862-3868
+server/pkg/agent/traecli.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 228-231,325,328-332,367,436-442
+packages/views/editor/link-hover-card.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,141,186
+server/migrations/220_issue_vcs_pull_request_pr_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+packages/core/onboarding/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 18,20
+packages/views/issues/components/comment-card.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 328,402-404
+server/internal/handler/agent_builder.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10,77,144-315
+server/internal/integrations/ghsnapshot/client_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-205
+packages/views/issues/components/issue-detail.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 49,52,57-61,79,90-93,592-605,612-615,637-638,640,643-644,647-660,662-682,684-694,696-837,839-880,1079-1080,1398-1410,1581-1594,2384,2451-2453,2491-2508,2531-2537,2545
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 13-14,22-45,59-66,107-145,171,178,182,274,279-281,308-310,314,347,353,356,359,365-366,370-440
+server/cmd/multica/cmd_agent_copy.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-278
+server/pkg/agent/cursor_stdin_windows_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-187
+server/pkg/db/generated/github_snapshot.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-328
+packages/core/realtime/use-realtime-sync-comment.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-118
+apps/docs/content/docs/chat.ko.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,8,12,25,32,36-38
+server/migrations/203_issue_workspace_assignee_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/core/client-usage/install-id.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-33
+server/internal/metrics/pricing_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,34-47,111-212
+packages/views/settings/components/integrations-tab.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7,10,17-21,36-40,54-58
+server/internal/handler/config_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 107-140,142,166
+packages/views/auth/login-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 453-480
+packages/views/locales/en/chat.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 25-30
+packages/views/locales/en/modals.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 54-56,60
+apps/desktop/src/main/renderer-recovery.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 40-41,50
+server/internal/handler/agent_runtime_skills.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-210
+apps/docs/content/docs/environment-variables.ko.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22-24,248,254-255,262,264-265
+server/migrations/214_chat_session_project.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-14
+packages/views/agents/components/agent-overview-summary.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 9,66-68
+server/internal/handler/comment_touch_issue_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-107
+server/internal/integrations/lark/inbound_enricher.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 126-128,295-307,315-318,322-329,374,380-400
+packages/core/onboarding/step-order.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-27,30-31,34
+server/pkg/db/queries/issue.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 173-190
+packages/views/onboarding/components/compact-runtime-row.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,45-47
+packages/views/rich-content/streaming-fence.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-102
+server/migrations/216_vcs_integration.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-92
+apps/docs/content/docs/project-resources.ko.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6-7,44-49,73,75-77,79-85,89-92
+apps/desktop/src/renderer/src/components/tab-bar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10,38,40-43,172,175-190,200-203,234,239-242,259,262,273,281,492
+server/pkg/agent/traecli_integration_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-59
+server/internal/handler/runtime_local_skills.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 186-189
+server/migrations/206_agent_disabled_runtime_skills.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-2
+packages/views/projects/components/projects-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30,62,64,1156-1204
+packages/core/platform/types.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16
+server/pkg/protocol/messages.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 232-234
+.github/workflows/release.yml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 54-56,58
+docker-compose.selfhost.yml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 84,122-128,139-142
+apps/desktop/src/renderer/src/pages/runtime-detail-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,21,45
+apps/web/components/web-providers.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14,32-33,50-51,56-57,63,69-70
+packages/core/issues/stores/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 66-72
+server/internal/daemon/local_directory_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 634-787
+server/migrations/203_issue_workspace_assignee_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-5
+server/internal/daemon/execenv/isolation_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-193
+packages/views/onboarding/source-backfill-modal.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,17,20,24,41,57-61,64-77,97-112,131,152
+server/internal/handler/skill_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5-7,27-34,89,104,129-133,160,171,198-202,220,236,270,293,307,329-330,332,354,364-367,373-379,383-390,402,411-414,427,440,492,504-986,992,1153,1223,1255,1287,1330,1344,1361,1441,1459-1465,1491,1533,1564,1604,1658
+packages/views/editor/html-block-preview.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 39-46
+deploy/helm/multica/templates/configmap.yaml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20
+packages/views/locales/en/onboarding.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 48,54-56
+packages/core/agents/stores/transcript-view-store.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-19,23,28,34,55,63,67-75,78,80
+packages/views/onboarding/steps/step-platform-fork.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17,191-193
+packages/views/search/command-input.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-54
+server/cmd/server/router.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 207,612-627,764-768,856,894-897,931-934,1067-1069,1086,1253,1271-1274,1356-1358
+  s_97822ed4c6d0c3::t_7375351eadc411 1359
+packages/ui/markdown/linkify.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-11,14,56-75,271,277-282
+server/internal/daemon/execenv/runtime_config_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 165-203,369-401,888,1262
+server/internal/handler/issue_child_done_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 557-677
+server/migrations/202_runtime_profile_add_qwen.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-25
+server/pkg/agent/agent_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 172-175
+server/pkg/db/queries/comment.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 396-415,417-418
+server/internal/daemon/daemon_legacy_fallback_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 77-79,135-234
+apps/docs/content/docs/issues.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 14,36
+packages/core/api/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8-12
+apps/desktop/src/main/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1,28,34-40,119,311-321,323-327,346-364,383-388,408,413-415,421,431,468,551
+apps/docs/content/docs/environment-variables.ja.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 22-24,248,254-255,262,264-265
+packages/core/types/github.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5-8,11-13,16-42,62-63,78-94,97-111
+apps/docs/content/docs/how-multica-works.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16
+packages/views/editor/readonly-content.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,6-11,13-14,17,19,25-27,38-44
+server/internal/daemon/artifact_matcher.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-84
+server/internal/daemon/runtime_profile_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 156-179
+packages/core/issues/stores/my-issues-view-store.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-21
+apps/desktop/src/renderer/src/platform/navigation.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30,221-241
+server/pkg/agent/cursor_stream_fixture_unix_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-251
+packages/core/config/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 18-22,33,51,55-60
+apps/desktop/src/renderer/src/stores/tab-store.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 131,148,150-151,213,215-220,306,332,401,429,448,469,482,489,565,841-842,847-926,1013-1020,1041-1043
+server/internal/daemon/workdir_race_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,350-435
+server/internal/daemon/execenv/codex_shell_env_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 58,60,62,83-113,116
+  s_97822ed4c6d0c3::t_293dea7d7f6d8e 114-115,117-118
+server/internal/integrations/lark/inbound_enricher_recent_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 28-49,110-311
+server/pkg/agent/claude.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 15-16,20-31,76-90,136-139,184-191,193-197,199-212,284,286,342-347,354-360,708-723,758-799,801-807,809-811,814-824
+  s_97822ed4c6d0c3::t_b136e4127b54ee 825,827
+server/internal/handler/issue.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1914-1997,2001-2005
+packages/views/chat/components/chat-input.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,21-22,100-109,137-141,168,195,250,263,508-517,522-530,541-546,557-587,594,611-617,620,622,624-630
+packages/ui/components/common/actor-avatar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 11,37,51,59-68
+packages/views/editor/utils/preprocess.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30-38,42,45
+server/pkg/agent/grok_integration_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-64
+packages/ui/markdown/sanitize.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-75
+server/migrations/205_issue_workspace_position_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+server/internal/handler/issue_table_query_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-1430
+packages/core/issues/delete-cache.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 209
+packages/ui/components/ui/command.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 71,83-90
+packages/core/types/chat.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 34-36
+packages/views/agents/components/agent-creation-studio.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,17,31,55-58,80-86,89-97,122-138,163,179-180,186-187,191,435,440-441,471,491,495-499,511,525,536-575,578-581,662-663,743-746,748-749,754-792,818,825-838,842,875-876,883,943-949,956,962-963,968,983-989,1142-1143,1145-1147,1155-1156,1158-1165,1171-1181,1205,1207-1210,1269-1287,1293-1295,1390-1439,1478,1597-1636
+apps/docs/content/docs/project-resources.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6-7,47-52,76,78-80,82-88,92-94
+  s_97822ed4c6d0c3::t_181edc74f57fad 95
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-4,20-21,25,27,36-37,41,45,50,53-61,63,111-112,137-193,196-205,222-225,228-240,244,253,288-300,309,346-356,370-371,373-374,384-386,405-504,514-522,525,527-528,531-533,535-546,548-549,551-566,568-608,610-612,614-615,618,621,623-632,635-638,640,644-691,693-743,745-754,777,795-806,810-812,815-816,832-834,836,838-841,843-844,846,848,850-854,858,860,862-863,926,930,955-957,959-960,966-971,978,995-1040,1042-1044,1046-1051,1070-1072,1075-1086,1096,1098-1129,1131
+server/migrations/217_vcs_connection_workspace_index.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/internal/handler/issue_table_query.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-626
+packages/views/locales/en/runtimes.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 416-417
+packages/views/issues/components/workspace-agent-working-chip.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,9-12,21-38,42,48,50-51,55,59,61-62,66-68,78-81,84-87,94-96,102-106,110,114,121-123,126,131,135-136,139,141,151,153,156,170-172,175-178
+apps/desktop/.env.staging
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-11
+server/internal/metrics/labels.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 62,135
+server/pkg/db/generated/client_usage.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-114
+packages/views/editor/utils/link-handler.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,35-91,99-101,103-112
+packages/views/locales/en/agents.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 164,175,235-239,345-347,368,594,606-607,768,780-811
+apps/docs/content/docs/developers/conventions.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 71-81
+packages/views/runtimes/components/usage-section.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,223,227-229,544-556,559,562-565,567,569,572-576,578-592,594,601-603
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 50-88,91-93,96-101,302-305,312,315,452-468,472-480,494-498,518,642,682-683
+server/internal/metrics/pricing.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8-13,45,61-76,100,116-125
+packages/views/issues/surface/issue-surface.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5-12,20,25,31,51-62,78,162,249,283,307,321,324-325,338-348,368-386,388-661
+packages/views/locales/zh-Hans/runtimes.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 403-404
+packages/views/projects/components/project-detail.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 454
+packages/views/rich-content/rich-code-block.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-224
+server/migrations/211_client_usage_daily_workspace_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+server/pkg/agent/qwen.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-358
+packages/views/issues/components/attribution-badge.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 34,42-45,54,58-61,115-149
+  s_97822ed4c6d0c3::t_92ad4acf5fb83e 150
+packages/views/issues/components/comment-composers.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 12-14,69,143,147,157,186,259-285
+  s_97822ed4c6d0c3::t_9e2592cac3ce14 286
+packages/views/issues/components/list-view.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 25,34,42-45,74,83,268-273,276,278-285,304-311,360,411,424,460-475,559
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24,192
+packages/core/api/client.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8-434,474-530
+  s_97822ed4c6d0c3::t_bf91f92ab9169d 531
+packages/views/editor/extensions/autolink-policy.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-135
+packages/views/editor/title-editor.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-14,17,30-41,76-92,127,136,142,147-151,166-180
+packages/views/agents/components/inspector/service-tier-setting-field.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-139
+apps/desktop/src/main/dev-log.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-30
+packages/views/modals/create-project.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 63,83
+packages/core/properties/mutations.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 49-56,60-124
+packages/views/navigation/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7
+packages/views/skills/components/file-viewer.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 12,105-109
+server/cmd/server/main_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5-6,8,139-207
+server/internal/daemon/execenv/codex_windows_sandbox_integration_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-49
+server/internal/daemon/local_skills.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-20,43-46,112,183-191,497
+packages/views/skills/components/skill-detail-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 41-45,230,569-571
+server/internal/handler/skill_list_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 164-228
+packages/core/agents/mcp-support.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20
+server/pkg/agent/claude_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 797-805,814-938,1083-1204,1286-1303
+server/internal/daemon/daemon_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 269,287-291,293-297,305,310,319,326-344,512-514,517-518,1446,1458,1466-1467,1666,1678,1683-1688,1695-2005,2867-2877,2936-2992,3200-3269,4168-4181
+packages/views/onboarding/steps/step-about-you.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-342
+server/internal/service/builtin_skills/multica-working-on-issues/SKILL.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 107,109-120,123,192-198,208-210
+packages/core/issues/stores/draft-store.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,38
+packages/views/squads/components/squad-detail-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1356
+apps/desktop/src/main/window-state.node-test.mjs
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-268
+server/pkg/agent/proc_windows_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6-9,11-13,16,80-177
+apps/desktop/scripts/package.mjs
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 30,369-378
+  s_97822ed4c6d0c3::t_f8cf3e7763667e 379
+packages/views/locales/ja/modals.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 54-56,60
+packages/views/editor/mermaid-diagram.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 130-162
+server/internal/handler/agent_runtime_skills_broadcast_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-96
+packages/views/modals/run-confirm.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5-8,15,21,28,47-48,59-82,105-108,111-114,117,120-126,128-139,141,152-162,164,171,174,176,181-184,188,195-206,208-209,216-226
+packages/views/agents/components/tabs/skills-tab.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17,47-48,54-68,148,215-288
+  s_97822ed4c6d0c3::t_b76bf29441d87c 289
+apps/docs/content/docs/chat.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,8,12,25,32,36-38
+packages/views/chat/chat-page.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 152-160,271-275
+apps/docs/content/docs/github-integration.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20,22-33,95,101,122-123,125,128-135,153-155,160,165,213-228,234
+packages/views/issues/surface/status-table-test-api.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-291
+packages/views/rich-content/package-exports.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-109
+packages/views/runtimes/components/qwen-logo.svg
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-6
+packages/views/settings/components/integrations-tab.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 47-50,66-68,95-109
+packages/core/api/schemas.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 6,23,30-33,49-92,232-235,386,399,624-734,796-815,824,838,878,898,911,1178-1191
+packages/views/common/github-url.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-35
+deploy/helm/multica/values.yaml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 127-131,155-166,168-172
+packages/views/locales/ja/agents.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 148,159,218-222,490-491,506,661-692,800-802,823
+packages/views/rich-content/rich-fence-block-ssr.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-172
+server/internal/handler/agent_avatar.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-32
+server/pkg/agent/hermes_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 8,11,867-991,1125-1176,1526-1747,1848-2083,2789-2840,2914-3003
+  s_97822ed4c6d0c3::t_997ff40123f1a4 3004
+packages/core/onboarding/queries.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-34
+server/pkg/agent/version_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 174-176
+packages/views/rich-content/lazy-rich-block.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-395
+packages/core/client-usage/reporter.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-76
+packages/ui/lib/avatar-emoji.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-8
+packages/views/common/github-url.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-87
+server/internal/metrics/labels_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 15-20
+server/internal/integrations/ghsnapshot/refresh_db_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-399
+apps/desktop/src/renderer/src/platform/issue-window-navigation.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-98
+apps/web/features/landing/i18n/ja.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 272-417
+packages/core/agents/queries.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3-6,13-27,57-67
+  s_97822ed4c6d0c3::t_362d794be925af 68-73
+server/internal/daemon/execenv/codex_shell_env.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 46-61,75-80
+server/migrations/217_vcs_connection_workspace_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+apps/web/proxy.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,28-52,71-78,121-233
+Makefile
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 86,91,96,98,145,150,155,157,331
+apps/desktop/src/renderer/src/App.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24,456-460
+.github/workflows/ci.yml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 166-171,178-180,182-230
+apps/docs/content/docs/desktop-app.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 95-126
+packages/views/rich-content/rich-content.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-488
+packages/views/issues/components/reply-input.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 61-63,75
+server/internal/handler/handler.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 26,35,70-79,243-257,329-340
+server/migrations/222_github_pr_api_snapshot.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-8
+apps/docs/content/docs/chat.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,8,12,25,32,36-38
+server/internal/handler/issue_move.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-217
+packages/views/onboarding/steps/step-about-you.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-187
+server/internal/daemon/execenv/codex_home.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 86-91,102-191,229-233,239-241,275-286,288-297
+packages/views/issues/components/pull-request-list.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7,9,20-21,23-24,26,28,100,111,123,129,131-155,160-161,188-196,199-202,209-212,215-218,220-246,249-250,252-269,272-317
+packages/views/issues/surface/use-issue-surface-controller.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 21,24-25,118-131,140-144,150-155,158-160,164,181,195,203-206,208-209,211-214,219,229,235-241,246-287,297,304-307,310,325,332-335,416,430-436,442-451,551,570,572,574,578,581-585,588,591-593,596,605-612,615,617-619,622-714,717-726,730-731,734-736,748-749,753,756-787,798-805,808,811-829,836-838,840,853-862,865-866,868-870,876-877,884,887,890-896,899-935,937-946,952,958-965,968-969,971-989,991-1002,1005,1019-1020,1188-1189,1191,1199-1201,1217,1219,1221-1226,1229,1236-1237,1251-1252,1254,1257,1262-1264,1269-1272,1285-1286,1288,1290-1292,1295,1302-1303,1320-1321,1324,1338-1340,1343,1348-1350,1369-1381,1403-1404,1411-1412,1418-1423,1426,1428-1432,1439-1442,1465-1524,1529-1530,1536,1562
+server/cmd/server/main.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 127-161,197,431-433,496-500
+packages/views/chat/components/chat-input.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1,60,72,79,81-83,136,147-173,402-549,726,752,914,940
+server/internal/daemon/execenv/openclaw_config.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 68-71,94-95
+packages/views/projects/components/project-picker.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,9,26,28,39-45,51-59,62,65-73,86,93,95
+packages/views/agents/components/agent-batch-toolbar.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 93,97,103,105-109,135-149
+  s_97822ed4c6d0c3::t_8e50e3771557b9 150-152
+server/internal/integrations/lark/outbound_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 21-22,37,350-395
+server/pkg/agent/cursor_stdin_unix_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-237
+server/pkg/agent/version.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 18
+server/pkg/db/generated/github.sql.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 141,184-188,230-241,254-261,447,454,456-457,459,462-472,480-481,486-487,496-540,572-576,582-583,701,790-794
+apps/docs/content/docs/desktop-app.ja.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 95-126
+packages/views/runtimes/components/runtime-machines.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7,408-438
+deploy/helm/multica/templates/frontend.yaml
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,35-48
+server/pkg/db/generated/models.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 50-54,391-411,524-562,687-696,968-969,987-993,1048-1095
+  s_97822ed4c6d0c3::t_f4cdf2e8c1f72d 1096
+packages/views/rich-content/lazy-rich-block.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-172
+packages/views/editor/utils/preprocess-links.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 88,91,121-126,129-135
+packages/views/modals/quick-create-issue.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 173-174,199-200,206-212,218-227,250-252,254-257,261,264,281-283,288-290,292-300,341-343,380,389,406-415,473,570,622,636-640,653-656,669-673,775-776
+packages/views/issues/components/table-view-model.test.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 2,7-8,41-42,44,46-47,49-50,53-54,56-57,59-60,64-71,73-77,79-84,86-102,105-106,108,110-116,119-130,132,134
+server/internal/featureflags/keys.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 19-22,43,47
+server/internal/handler/squad_briefing.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 12-17,23,71,73-107,136-145,156-160,164,166
+server/internal/service/builtin_skills/multica-creating-agents/SKILL.md
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 27-28,61,65-97,106,110,114,119-120,142-149,217-218,248-249
+packages/core/vcs/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/views/locales/en/layout.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-29
+packages/views/issues/components/workspace-agent-working-chip.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,9,11,13-16,23,28-29,41-85,87,89-94,99,103-104,106-111,123-124,132-133
+apps/docs/content/docs/assigning-issues.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 53-55
+server/internal/daemon/local_skills_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 98-100,144-146,287-292,308-310,395-429,1057
+server/internal/daemon/gc.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 29,60,210,243-247,255-269,273-277,285-289,300,303,309-311,315-318,320-321,323-325,330,422,433-450,454-461,623-624,636-643,645,678-679,689
+server/migrations/221_vcs_commit_status_lookup_index.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-4
+apps/docs/content/docs/vcs-integration.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-89
+packages/views/agents/components/tabs/mcp-config-tab.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 20-34
+server/migrations/222_github_pr_api_snapshot.up.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-58
+server/internal/daemon/execenv/isolation_windows.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-123
+apps/docs/content/docs/squads.zh.mdx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 65-68,76-78
+server/cmd/multica/cmd_daemon.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 53-59,135,140-168
+  s_97822ed4c6d0c3::t_cd6d3b7e56f199 169
+packages/core/agents/stores/index.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16
+packages/views/issues/components/table-inline-title.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 5,7,10-22,68-108,110-119,122-198,202,208-230
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,23-26,70,109-153
+packages/views/navigation/use-app-origin.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-32
+packages/views/onboarding/steps/step-runtime-connect.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 10-13,43,52-58,73,84-85,88-92,102,112,119-133,135-136,139-149,153-157,208-210,276,282-289,297-321,628
+server/internal/daemon/execenv/context.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 134,392-394
+packages/views/issues/surface/use-issue-group-branches.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-282
+packages/views/issues/surface/use-issue-surface-data.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 3,31-35,68-71,83-84,110-111,118,124,134-135,144,150-151,189-194,198,204-207,210-214,217-225,236,255,269-282,294-300,306,309-314,318-320,325-326,331,334,338-345,349-352,366-367,379-380,385-386,389-390,395-397,400-409,412-413,419,426-430,505-506,516,525,529-533,536-539,544-548,551-554,574,587-588,592-598
+packages/views/locales/zh-Hans/layout.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 16-29
+packages/views/locales/zh-Hans/chat.json
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 24-29
+server/internal/daemon/config_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 4,253-290,639-643
+server/migrations/209_client_usage_daily_primary_key.down.sql
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1
+packages/core/chat/mutations.ts
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 104-109,199-229,231,234
+  s_97822ed4c6d0c3::t_9c4a9d7df51f9e 230,232-233,235-237
+packages/views/inbox/components/inbox-list-item.test.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 7-39,107-139
+server/pkg/agent/agent_test_executable_test.go
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 1-11
+apps/mobile/components/ui/actor-avatar.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 92-94,96-114
+packages/views/editor/attachment.tsx
+  s_97822ed4c6d0c3::t_d6760d4dc859cc 17-18
+pnpm-lock.yaml
+  s_97822ed4c6d0c3::t_3de56accd9386a 635,638,653,1076-1078,17509,17532,17565,17572,17585,19617,19635,19644,21586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "70cbe97bed11943b854a3b7fcc8479121bafb742",
+  "prompts": {},
+  "sessions": {
+    "s_97822ed4c6d0c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8357ada5-c348-4a98-9df4-5274e9165d56",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

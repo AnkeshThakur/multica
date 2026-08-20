@@ -1,0 +1,22 @@
+server/internal/daemon/daemon_test.go
+  s_53889c34d5b884::t_3eb375c46f260c 263-320
+server/internal/daemon/daemon.go
+  s_53889c34d5b884::t_66e79611feb775 5166-5170
+  s_53889c34d5b884::t_737718e9484b7e 101-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "de58868885c1d9a412d48ed39df3f67c2f4d9c95",
+  "prompts": {},
+  "sessions": {
+    "s_53889c34d5b884": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79c4cc68-b4a5-4085-b55f-4c609a2e6186",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
