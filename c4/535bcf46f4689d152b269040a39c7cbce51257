@@ -1,0 +1,19 @@
+gitops/environments/development/patches/secret-store.yaml
+  s_c871e521ff632d::t_63279261d9c650 8,10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "c4535bcf46f4689d152b269040a39c7cbce51257",
+  "prompts": {},
+  "sessions": {
+    "s_c871e521ff632d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e5b249fd-f2c7-4d45-8f70-d6da3a6acb69",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
