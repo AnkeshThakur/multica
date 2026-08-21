@@ -1,0 +1,27 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_27e4b4ddd005db::t_f405bead58a648 475-481,492
+  s_27e4b4ddd005db::t_8afcf2b58cc46e 405-425,429-462,466-474,494
+  s_27e4b4ddd005db::t_6927a781132268 236-242
+  s_27e4b4ddd005db::t_b0a9b958d3d9d6 482-491
+docker/agentrunner-runtime/entrypoint-drain.test.sh
+  s_27e4b4ddd005db::t_19cf570099a232 1-140
+gitops/base/agent-runtime/deployment.yaml
+  s_27e4b4ddd005db::t_acda7eebbe0d38 96-102
+  s_27e4b4ddd005db::t_7f99ce3f0f07a0 26-32,35-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "dfeb0eb46c6f108388da190923de9f372de34e41",
+  "prompts": {},
+  "sessions": {
+    "s_27e4b4ddd005db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3cfbbbab-db70-43a2-b9df-9a77a6fee945",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}
