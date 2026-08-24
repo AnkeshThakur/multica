@@ -1,0 +1,19 @@
+packages/ui/components/ui/pagination.tsx
+  s_ba3570adddadae::t_443f67f6bc9e42 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "ef95bdf940b7c90b9c0a33761053d9e9e2afba2a",
+  "prompts": {},
+  "sessions": {
+    "s_ba3570adddadae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d2d8bec1-0b61-4c29-bb45-cd92d022a6d1",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

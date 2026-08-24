@@ -1,0 +1,19 @@
+docker/agentrunner-runtime/agent-templates/engineer.instructions.md
+  s_9c6ea5cc3f9c40::t_89d0da0fbb0e3a 21-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "b39bc16daf4ec773f5d1765bf1c039719e6af7a4",
+  "prompts": {},
+  "sessions": {
+    "s_9c6ea5cc3f9c40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "035ab0bb-ca6b-4fb9-b68f-8fd56a1eb76b",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
