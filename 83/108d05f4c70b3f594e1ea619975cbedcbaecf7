@@ -1,0 +1,30 @@
+docker/agentrunner-runtime/gh-platform-bot-wrapper.sh
+  s_030dfa673a4697::t_c2fa8263eaf919 15-27,30
+  s_030dfa673a4697::t_f7e5235fcbdd14 96-98,101,105
+docker/agentrunner-runtime/entrypoint-github-app-id.test.sh
+  s_030dfa673a4697::t_2857e97529ecba 30
+  s_030dfa673a4697::t_81e7227f0d6c9f 1-29,31-104
+docker/agentrunner-runtime/README.md
+  s_030dfa673a4697::t_df800cfc0d36fa 148-157
+docker/agentrunner-runtime/entrypoint.sh
+  s_030dfa673a4697::t_66956862f5c595 217-218
+  s_030dfa673a4697::t_68efeceb8e14d4 11-25,43-54
+docker/agentrunner-runtime/gh-platform-bot-wrapper.test.sh
+  s_030dfa673a4697::t_03216935f01df6 1-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "83108d05f4c70b3f594e1ea619975cbedcbaecf7",
+  "prompts": {},
+  "sessions": {
+    "s_030dfa673a4697": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc727649-c15a-45c8-92d7-b4ae53c3ca62",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
