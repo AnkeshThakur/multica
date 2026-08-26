@@ -1,0 +1,36 @@
+scripts/upstream-sync.sh
+  s_b3e319e7f3f241::t_dfa5ba3eb2a8d3 171-181
+  s_b3e319e7f3f241::t_baeae864d2818f 56-60,62-64,67-80
+  s_b3e319e7f3f241::t_0108bcd4c2976d 61
+  s_b3e319e7f3f241::t_2a607d216cbd88 81
+.fork-ownership.yaml
+  s_b3e319e7f3f241::t_c465ee1ef7bc46 1-58
+FORK_CHARTER.md
+  s_b3e319e7f3f241::t_0b99f8c6968b6d 1-169
+scripts/sync-pipeline.test.sh
+  s_8294f55c884085::t_ad757f7268190a 91-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "e6bdb85d5eddcbdbad63a1607f3884e55f66b1de",
+  "prompts": {},
+  "sessions": {
+    "s_8294f55c884085": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b9cef4a5-b366-446c-a064-5bf2c9e7cfdc",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    },
+    "s_b3e319e7f3f241": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79015e3c-6035-4700-a9b7-a82c28f5a4b7",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

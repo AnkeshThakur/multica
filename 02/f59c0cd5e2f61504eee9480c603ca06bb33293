@@ -1,0 +1,24 @@
+.github/workflows/dev.yml
+  s_9ea176714c41ce::t_87214f438c1282 34
+  s_9ea176714c41ce::t_e1e1ad5f90f362 95
+  s_9ea176714c41ce::t_3c63e448fb1c53 105
+.github/workflows/publish.yml
+  s_9ea176714c41ce::t_e3f13afcbc53e5 27-36,48
+  s_9ea176714c41ce::t_6d54d2f5772e32 110,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "02f59c0cd5e2f61504eee9480c603ca06bb33293",
+  "prompts": {},
+  "sessions": {
+    "s_9ea176714c41ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36c90a4e-f8a9-4064-824d-722b24e63efe",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
