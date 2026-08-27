@@ -35,16 +35,17 @@ cat > "${FAKE_BIN}/gh" <<EOF
 EOF
 chmod +x "${FAKE_BIN}/gh"
 
-# Fake credential helper: emits a token iff GITHUB_APP_ID is present in its
-# own environment — mirrors git-credential-platform-bot.sh's real
-# precondition, without any network calls or key material.
+# Fake credential helper: emits a token iff GITHUB_APP_ID and
+# GITHUB_APP_PRIVATE_KEY are both present in its own environment — mirrors
+# git-credential-platform-bot.sh's real precondition, without any network
+# calls or key material.
 cat > "${FAKE_BIN}/git-credential-platform-bot" <<EOF
 #!/bin/bash
 {
-  echo "CRED_HELPER_INVOKED GITHUB_APP_ID=\${GITHUB_APP_ID:-<unset>}"
+  echo "CRED_HELPER_INVOKED GITHUB_APP_ID=\${GITHUB_APP_ID:-<unset>} GITHUB_APP_PRIVATE_KEY=\${GITHUB_APP_PRIVATE_KEY:-<unset>}"
 } >> "${CALL_LOG}"
 cat >/dev/null  # drain stdin (git's key=value protocol input)
-if [ -n "\${GITHUB_APP_ID:-}" ]; then
+if [ -n "\${GITHUB_APP_ID:-}" ] && [ -n "\${GITHUB_APP_PRIVATE_KEY:-}" ]; then
   printf 'username=x-access-token\npassword=minted-token-for-%s\n' "\${GITHUB_APP_ID}"
 fi
 EOF
@@ -126,6 +127,25 @@ printf '%s' "file-id" > "${TEST_HOME}/.secrets/GITHUB_APP_ID"
 run GITHUB_APP_ID=env-id GITHUB_APP_PRIVATE_KEY="-----BEGIN FAKE-----" -- pr list
 grep -q "CRED_HELPER_INVOKED GITHUB_APP_ID=env-id" "${CALL_LOG}" && pass "env value wins over the file" \
   || fail "expected env-id to win over file-id: $(cat "${CALL_LOG}")"
+
+echo "GITHUB_APP_PRIVATE_KEY absent from env falls back to the runtime-written file"
+new_home
+mkdir -p "${TEST_HOME}/.secrets"
+printf '%s' "file-key" > "${TEST_HOME}/.secrets/GITHUB_APP_PRIVATE_KEY"
+run GITHUB_APP_ID=env-id -- pr list --repo g2crowd/ue --state open
+grep -q "CRED_HELPER_INVOKED GITHUB_APP_ID=env-id GITHUB_APP_PRIVATE_KEY=file-key" "${CALL_LOG}" \
+  && pass "file-sourced GITHUB_APP_PRIVATE_KEY forwarded to credential helper" \
+  || fail "private key file fallback did not reach credential helper: $(cat "${CALL_LOG}")"
+grep -q "REAL_GH_INVOKED GH_TOKEN=minted-token-for-env-id" "${CALL_LOG}" && pass "token minted using the file-sourced key reached gh" \
+  || fail "expected token using file-sourced key: $(cat "${CALL_LOG}")"
+
+echo "env GITHUB_APP_PRIVATE_KEY takes precedence over the file when both are present"
+new_home
+mkdir -p "${TEST_HOME}/.secrets"
+printf '%s' "file-key" > "${TEST_HOME}/.secrets/GITHUB_APP_PRIVATE_KEY"
+run GITHUB_APP_ID=env-id GITHUB_APP_PRIVATE_KEY=env-key -- pr list
+grep -q "CRED_HELPER_INVOKED GITHUB_APP_ID=env-id GITHUB_APP_PRIVATE_KEY=env-key" "${CALL_LOG}" && pass "env value wins over the file" \
+  || fail "expected env-key to win over file-key: $(cat "${CALL_LOG}")"
 
 echo "no App creds at all falls through to the real gh unchanged"
 new_home

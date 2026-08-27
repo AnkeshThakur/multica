@@ -20,14 +20,28 @@ REAL_GH=/usr/bin/gh
 # the PID-namespace boundary into another process's environment.
 GITHUB_APP_ID_FILE="${HOME:-}/.secrets/GITHUB_APP_ID"
 
+# Codex CLI's shell tool goes the other direction: it drops any inherited env
+# var whose *name* contains KEY/SECRET/TOKEN before spawning a subprocess,
+# which strips GITHUB_APP_PRIVATE_KEY (but not GITHUB_APP_ID, which matches no
+# such pattern) from this wrapper's own environment. entrypoint.sh's generic
+# PEM-materialization step already writes it to this same fixed path at pod
+# boot, so fall back to it here too — an exported *_FILE variable would just
+# be filtered by the same name pattern.
+GITHUB_APP_PRIVATE_KEY_FILE="${HOME:-}/.secrets/GITHUB_APP_PRIVATE_KEY"
+
 app_id="${GITHUB_APP_ID:-}"
 if [ -z "${app_id}" ] && [ -f "${GITHUB_APP_ID_FILE}" ]; then
   app_id="$(cat "${GITHUB_APP_ID_FILE}" 2>/dev/null || true)"
 fi
 
+private_key="${GITHUB_APP_PRIVATE_KEY:-}"
+if [ -z "${private_key}" ] && [ -f "${GITHUB_APP_PRIVATE_KEY_FILE}" ]; then
+  private_key="$(cat "${GITHUB_APP_PRIVATE_KEY_FILE}" 2>/dev/null || true)"
+fi
+
 if [ -x "${REAL_GH}" ] \
   && [ -z "${GH_TOKEN:-}" ] && [ -z "${GITHUB_TOKEN:-}" ] \
-  && [ -n "${app_id}" ] && [ -n "${GITHUB_APP_PRIVATE_KEY:-}" ]; then
+  && [ -n "${app_id}" ] && [ -n "${private_key}" ]; then
 
   owner="" repo_name="" repo_spec=""
 
@@ -93,16 +107,16 @@ if [ -x "${REAL_GH}" ] \
   # newlines, which used to drop the final path= line before the helper ever
   # saw it (it silently fell back to GITHUB_DEFAULT_ORG for every repo outside
   # that org).
-  # Forward the resolved app_id explicitly rather than relying on it already
-  # being in this process's environment — that's the whole point of the file
-  # fallback above.
+  # Forward the resolved app_id/private_key explicitly rather than relying on
+  # them already being in this process's environment — that's the whole point
+  # of the file fallbacks above.
   if [ -n "$owner" ] && [ -n "$repo_name" ] && [ "$owner" != "$repo_name" ]; then
     token=$(printf 'protocol=https\nhost=github.com\npath=%s/%s\n\n' "$owner" "$repo_name" \
-      | GITHUB_APP_ID="${app_id}" /usr/local/bin/git-credential-platform-bot get 2>/dev/null \
+      | GITHUB_APP_ID="${app_id}" GITHUB_APP_PRIVATE_KEY="${private_key}" /usr/local/bin/git-credential-platform-bot get 2>/dev/null \
       | sed -n 's/^password=//p' || true)
   else
     token=$(printf 'protocol=https\nhost=github.com\n\n' \
-      | GITHUB_APP_ID="${app_id}" /usr/local/bin/git-credential-platform-bot get 2>/dev/null \
+      | GITHUB_APP_ID="${app_id}" GITHUB_APP_PRIVATE_KEY="${private_key}" /usr/local/bin/git-credential-platform-bot get 2>/dev/null \
       | sed -n 's/^password=//p' || true)
   fi
 

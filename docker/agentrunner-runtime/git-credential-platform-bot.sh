@@ -11,7 +11,9 @@
 #
 # Required env:
 #   GITHUB_APP_ID          numeric app id
-#   GITHUB_APP_PRIVATE_KEY the app's RSA private key, PEM format
+#   GITHUB_APP_PRIVATE_KEY the app's RSA private key, PEM format (falls back to
+#                          ${HOME}/.secrets/GITHUB_APP_PRIVATE_KEY when absent
+#                          from the environment — see below)
 #
 # Optional env:
 #   GITHUB_DEFAULT_ORG  fallback org when git doesn't send a path= line
@@ -22,10 +24,27 @@
 #
 # When required env is absent the helper exits 0 emitting nothing, so git falls
 # through to its other helpers and the pod still boots without GitHub auth.
+#
+# GITHUB_APP_PRIVATE_KEY file fallback: Codex CLI's shell tool applies its own
+# allowlist to every subprocess it spawns and drops any inherited env var whose
+# *name* contains KEY/SECRET/TOKEN — which silently strips GITHUB_APP_PRIVATE_KEY
+# before git (and therefore this helper) ever sees it, even though it reaches
+# other runtimes fine. entrypoint.sh's generic PEM-materialization step already
+# writes any `*_PRIVATE_KEY` env var that looks like PEM to
+# ${HOME}/.secrets/<NAME> at pod boot (see its "Materialize PEM secrets as
+# files" section), so falling back to that fixed path here — rather than an
+# exported GITHUB_APP_PRIVATE_KEY_FILE var, whose name would just get filtered
+# the same way — recovers auth under Codex without weakening it for anything
+# else.
 
 set -euo pipefail
 
 [ "${1:-}" = "get" ] || exit 0
+
+if [ -z "${GITHUB_APP_PRIVATE_KEY:-}" ]; then
+  key_file="${HOME:-}/.secrets/GITHUB_APP_PRIVATE_KEY"
+  [ -f "${key_file}" ] && GITHUB_APP_PRIVATE_KEY="$(cat "${key_file}" 2>/dev/null || true)"
+fi
 
 if [ -z "${GITHUB_APP_ID:-}" ] || [ -z "${GITHUB_APP_PRIVATE_KEY:-}" ]; then
   exit 0
