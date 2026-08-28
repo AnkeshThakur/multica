@@ -64,6 +64,8 @@ var agentGitExcludePatterns = []string{
 	".deveco",
 	"CODEBUDDY.md",
 	".codebuddy",
+	".pi",
+	".omp",
 }
 
 // TEMPORARY INTERNAL FIX (AIPLAT-200, AIPLAT-201): filed upstream as
@@ -82,6 +84,9 @@ const repoCacheGitTimeout = 20 * time.Minute
 
 func newGitCommand(args ...string) *exec.Cmd {
 	cmd := exec.Command("git", args...)
+	// A daemon can outlive the checkout it was launched from. Run Git from the
+	// filesystem root instead of inheriting a cwd that may have been deleted.
+	cmd.Dir = filepath.VolumeName(os.TempDir()) + string(os.PathSeparator)
 	cmd.Env = gitEnv()
 	return cmd
 }
