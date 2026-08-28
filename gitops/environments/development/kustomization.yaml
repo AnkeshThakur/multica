@@ -43,4 +43,4 @@ images:
     newTag: "a70f6403"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "1b87ce91"
+    newTag: "a70f6403"
