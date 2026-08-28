@@ -37,7 +37,7 @@ patches:
       name: agentfarm-redis
 images:
   - name: ghcr.io/g2crowd/agentfarm-backend-prod
-    newTag: "243dfeee"
+    newTag: "8600f419"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newTag: "243dfeee"
   - name: ghcr.io/g2crowd/agentfarm-admin-prod
