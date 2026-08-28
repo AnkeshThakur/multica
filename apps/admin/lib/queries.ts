@@ -224,7 +224,7 @@ export async function getWorkspaceMetadata(id: string): Promise<WorkspaceMetadat
       SELECT max(ar.last_seen_at) AS last_at FROM agent_runtime ar
       WHERE ar.workspace_id = w.id
     ) runtime ON true
-    -- The analytics API uses the stable slug; the existing admin UI uses
+    -- The analytics API uses the stable slug. The existing admin UI uses
     -- UUIDs. Matching text avoids treating a slug as an invalid UUID.
     WHERE w.id::text = $1 OR w.slug = $1
     `,
