@@ -169,8 +169,8 @@ spec:
               cpu: "1"
               memory: 2Gi
             limits:
-              cpu: "4"
-              memory: 4Gi
+              cpu: "8"
+              memory: 6Gi
           securityContext:
             allowPrivilegeEscalation: false
           readinessProbe:
