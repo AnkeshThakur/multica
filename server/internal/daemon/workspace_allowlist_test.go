@@ -116,7 +116,7 @@ func TestSyncWorkspacesFromAPI_FiltersByAllowlist(t *testing.T) {
 	d.runtimeIndex["rt-allow"] = Runtime{ID: "rt-allow"}
 	d.runtimeIndex["rt-deny"] = Runtime{ID: "rt-deny"}
 
-	if err := d.syncWorkspacesFromAPI(context.Background()); err != nil {
+	if err := d.syncWorkspacesFromAPI(context.Background(), false); err != nil {
 		t.Fatalf("syncWorkspacesFromAPI: %v", err)
 	}
 
