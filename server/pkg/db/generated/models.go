@@ -62,6 +62,82 @@ type AgentBuilderDraft struct {
 	UpdatedAt     pgtype.Timestamptz `json:"updated_at"`
 }
 
+type AgentConfigRevision struct {
+	ID            pgtype.UUID        `json:"id"`
+	WorkspaceID   pgtype.UUID        `json:"workspace_id"`
+	AgentID       pgtype.UUID        `json:"agent_id"`
+	Revision      int64              `json:"revision"`
+	Configuration []byte             `json:"configuration"`
+	CreatedAt     pgtype.Timestamptz `json:"created_at"`
+}
+
+type AgentEvalCase struct {
+	ID         pgtype.UUID        `json:"id"`
+	SuiteID    pgtype.UUID        `json:"suite_id"`
+	Name       string             `json:"name"`
+	Ordinal    int32              `json:"ordinal"`
+	Input      []byte             `json:"input"`
+	Fixture    []byte             `json:"fixture"`
+	Expected   []byte             `json:"expected"`
+	Metadata   []byte             `json:"metadata"`
+	ArchivedAt pgtype.Timestamptz `json:"archived_at"`
+	CreatedAt  pgtype.Timestamptz `json:"created_at"`
+	UpdatedAt  pgtype.Timestamptz `json:"updated_at"`
+}
+
+type AgentEvalExperiment struct {
+	ID                        pgtype.UUID        `json:"id"`
+	WorkspaceID               pgtype.UUID        `json:"workspace_id"`
+	SuiteID                   pgtype.UUID        `json:"suite_id"`
+	AgentID                   pgtype.UUID        `json:"agent_id"`
+	BaselineConfigRevisionID  pgtype.UUID        `json:"baseline_config_revision_id"`
+	CandidateConfigRevisionID pgtype.UUID        `json:"candidate_config_revision_id"`
+	Status                    string             `json:"status"`
+	Settings                  []byte             `json:"settings"`
+	CreatedAt                 pgtype.Timestamptz `json:"created_at"`
+	CompletedAt               pgtype.Timestamptz `json:"completed_at"`
+}
+
+type AgentEvalRun struct {
+	ID                  pgtype.UUID        `json:"id"`
+	ExperimentID        pgtype.UUID        `json:"experiment_id"`
+	EvalCaseID          pgtype.UUID        `json:"eval_case_id"`
+	TaskID              pgtype.UUID        `json:"task_id"`
+	ExecutionManifestID pgtype.UUID        `json:"execution_manifest_id"`
+	Variant             string             `json:"variant"`
+	Repetition          int32              `json:"repetition"`
+	Status              string             `json:"status"`
+	Score               []byte             `json:"score"`
+	Error               pgtype.Text        `json:"error"`
+	StartedAt           pgtype.Timestamptz `json:"started_at"`
+	CompletedAt         pgtype.Timestamptz `json:"completed_at"`
+	CreatedAt           pgtype.Timestamptz `json:"created_at"`
+}
+
+type AgentEvalSuite struct {
+	ID              pgtype.UUID        `json:"id"`
+	WorkspaceID     pgtype.UUID        `json:"workspace_id"`
+	Name            string             `json:"name"`
+	Description     string             `json:"description"`
+	EvaluatorConfig []byte             `json:"evaluator_config"`
+	ArchivedAt      pgtype.Timestamptz `json:"archived_at"`
+	CreatedAt       pgtype.Timestamptz `json:"created_at"`
+	UpdatedAt       pgtype.Timestamptz `json:"updated_at"`
+}
+
+type AgentExecutionManifest struct {
+	ID                    pgtype.UUID        `json:"id"`
+	TaskID                pgtype.UUID        `json:"task_id"`
+	WorkspaceID           pgtype.UUID        `json:"workspace_id"`
+	AgentID               pgtype.UUID        `json:"agent_id"`
+	RuntimeID             pgtype.UUID        `json:"runtime_id"`
+	AgentConfigRevisionID pgtype.UUID        `json:"agent_config_revision_id"`
+	ConfigRevision        int64              `json:"config_revision"`
+	SchemaVersion         int32              `json:"schema_version"`
+	TaskInput             []byte             `json:"task_input"`
+	CreatedAt             pgtype.Timestamptz `json:"created_at"`
+}
+
 // Allow-list of who may invoke a public_to agent (MUL-3963). One row per (agent, target_type, target); targets stack and canInvokeAgent OR-matches. workspace rows store the agent workspace_id in target_id; member rows store the user id; team rows are reserved and inert in V1. Rows only matter when agent.permission_mode = public_to. No DB foreign keys: agent_id / created_by / member target_id relationships are maintained in the application layer (see migration comment).
 type AgentInvocationTarget struct {
 	ID         pgtype.UUID        `json:"id"`
@@ -97,6 +173,21 @@ type AgentRuntime struct {
 	Visibility     string             `json:"visibility"`
 	ProfileID      pgtype.UUID        `json:"profile_id"`
 	CustomName     pgtype.Text        `json:"custom_name"`
+}
+
+type AgentRuntimeOutcome struct {
+	ID                  pgtype.UUID        `json:"id"`
+	TaskID              pgtype.UUID        `json:"task_id"`
+	WorkspaceID         pgtype.UUID        `json:"workspace_id"`
+	AgentID             pgtype.UUID        `json:"agent_id"`
+	ExecutionManifestID pgtype.UUID        `json:"execution_manifest_id"`
+	TerminalStatus      string             `json:"terminal_status"`
+	FailureReason       pgtype.Text        `json:"failure_reason"`
+	Result              []byte             `json:"result"`
+	Error               pgtype.Text        `json:"error"`
+	StartedAt           pgtype.Timestamptz `json:"started_at"`
+	CompletedAt         pgtype.Timestamptz `json:"completed_at"`
+	CreatedAt           pgtype.Timestamptz `json:"created_at"`
 }
 
 type AgentSkill struct {
@@ -172,6 +263,7 @@ type AgentTaskQueue struct {
 	BranchName                pgtype.Text `json:"branch_name"`
 	DurableWorkDir            pgtype.Text `json:"durable_work_dir"`
 	ChannelContextRevision    pgtype.Int8 `json:"channel_context_revision"`
+	ExecutionManifestID       pgtype.UUID `json:"execution_manifest_id"`
 }
 
 type AgentToLabel struct {

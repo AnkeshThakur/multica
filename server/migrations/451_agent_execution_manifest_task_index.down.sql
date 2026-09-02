@@ -1,0 +1,1 @@
+DROP INDEX CONCURRENTLY IF EXISTS agent_execution_manifest_task_uidx;

@@ -1,0 +1,12 @@
+DROP TRIGGER IF EXISTS trg_agent_runtime_outcome ON agent_task_queue;
+DROP TRIGGER IF EXISTS trg_agent_task_execution_manifest ON agent_task_queue;
+ALTER TABLE agent_task_queue DROP COLUMN IF EXISTS execution_manifest_id;
+DROP TRIGGER IF EXISTS trg_agent_runtime_outcome_append_only ON agent_runtime_outcome;
+DROP TRIGGER IF EXISTS trg_agent_execution_manifest_append_only ON agent_execution_manifest;
+DROP TRIGGER IF EXISTS trg_agent_config_revision_append_only ON agent_config_revision;
+DROP FUNCTION IF EXISTS reject_agent_feedback_append_only_mutation();
+DROP FUNCTION IF EXISTS capture_agent_runtime_outcome();
+DROP FUNCTION IF EXISTS pin_agent_execution_manifest();
+DROP TRIGGER IF EXISTS trg_agent_config_revision_update ON agent;
+DROP TRIGGER IF EXISTS trg_agent_config_revision_insert ON agent;
+DROP FUNCTION IF EXISTS snapshot_agent_config_revision();

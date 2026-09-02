@@ -1,0 +1,1 @@
+DROP INDEX CONCURRENTLY IF EXISTS agent_eval_case_suite_ordinal_idx;

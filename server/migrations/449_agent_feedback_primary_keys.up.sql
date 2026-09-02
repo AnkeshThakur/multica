@@ -1,0 +1,7 @@
+ALTER TABLE agent_config_revision ADD CONSTRAINT agent_config_revision_pkey PRIMARY KEY USING INDEX agent_config_revision_pkey;
+ALTER TABLE agent_execution_manifest ADD CONSTRAINT agent_execution_manifest_pkey PRIMARY KEY USING INDEX agent_execution_manifest_pkey;
+ALTER TABLE agent_runtime_outcome ADD CONSTRAINT agent_runtime_outcome_pkey PRIMARY KEY USING INDEX agent_runtime_outcome_pkey;
+ALTER TABLE agent_eval_suite ADD CONSTRAINT agent_eval_suite_pkey PRIMARY KEY USING INDEX agent_eval_suite_pkey;
+ALTER TABLE agent_eval_case ADD CONSTRAINT agent_eval_case_pkey PRIMARY KEY USING INDEX agent_eval_case_pkey;
+ALTER TABLE agent_eval_experiment ADD CONSTRAINT agent_eval_experiment_pkey PRIMARY KEY USING INDEX agent_eval_experiment_pkey;
+ALTER TABLE agent_eval_run ADD CONSTRAINT agent_eval_run_pkey PRIMARY KEY USING INDEX agent_eval_run_pkey;

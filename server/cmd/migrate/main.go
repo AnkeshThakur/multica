@@ -275,6 +275,22 @@ var concurrentIndexCleanups = map[string]string{
 	"438_agent_runtime_online_last_seen_index":                  "idx_agent_runtime_online_last_seen",
 	"439_agent_runtime_offline_last_seen_index":                 "idx_agent_runtime_offline_last_seen",
 	"440_github_pr_head_sha_index":                              "idx_github_pull_request_head_sha",
+	"442_agent_config_revision_pkey_index":                     "agent_config_revision_pkey",
+	"443_agent_execution_manifest_pkey_index":                  "agent_execution_manifest_pkey",
+	"444_agent_runtime_outcome_pkey_index":                     "agent_runtime_outcome_pkey",
+	"445_agent_eval_suite_pkey_index":                          "agent_eval_suite_pkey",
+	"446_agent_eval_case_pkey_index":                           "agent_eval_case_pkey",
+	"447_agent_eval_experiment_pkey_index":                     "agent_eval_experiment_pkey",
+	"448_agent_eval_run_pkey_index":                            "agent_eval_run_pkey",
+	"450_agent_config_revision_identity_index":                 "agent_config_revision_agent_revision_uidx",
+	"451_agent_execution_manifest_task_index":                  "agent_execution_manifest_task_uidx",
+	"452_agent_runtime_outcome_task_index":                     "agent_runtime_outcome_task_uidx",
+	"453_agent_eval_suite_workspace_name_index":                "agent_eval_suite_workspace_name_uidx",
+	"454_agent_eval_case_suite_index":                          "agent_eval_case_suite_ordinal_idx",
+	"455_agent_eval_experiment_suite_index":                    "agent_eval_experiment_suite_created_idx",
+	"456_agent_eval_run_experiment_index":                      "agent_eval_run_experiment_variant_idx",
+	"457_agent_eval_run_identity_index":                        "agent_eval_run_identity_uidx",
+	"459_agent_runtime_outcome_feedback_index":                "agent_runtime_outcome_feedback_idx",
 }
 
 // concurrentDownIndexCleanups covers every migration whose down direction
