@@ -43,5 +43,5 @@ images:
     newTag: "91ad32d5"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "735e1122"
+    newTag: "91ad32d5"
   - newTag: 735e1122
