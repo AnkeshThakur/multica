@@ -43,4 +43,4 @@ images:
     newTag: "dbec8ce0"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "229db967"
+    newTag: "dbec8ce0"
