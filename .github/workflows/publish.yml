@@ -246,4 +246,3 @@ jobs:
       app_repo_branch: ${{ github.head_ref || github.ref_name }}
       path_to_kustomization: gitops/environments/development/agent-runtime/kustomization.yaml
       image_yq_matcher: .images[0].newTag
-

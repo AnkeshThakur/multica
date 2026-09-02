@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://json.schemastore.org/kustomization
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+# Kept out of base/kustomization.yaml: this is a tools-only shared app, like
+# admin, and must not be deployed to development just because it has a base.
+resources:
+  - service-account.yaml
+  - state-pvc.yaml
+  - configmap.yaml
+  - cronjob-agent-feedback.yaml

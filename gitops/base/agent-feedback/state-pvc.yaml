@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: agent-feedback-state
+  namespace: agentfarm
+  annotations:
+    # Preserve the evidence ledger if this app is temporarily removed from the
+    # tools overlay. Retention/pruning is an explicit future policy decision.
+    argocd.argoproj.io/sync-options: Delete=false
+spec:
+  # Verified in the tools cluster: EBS CSI-backed, RWO, and suitable for the
+  # SQLite WAL + flock state store. Do not change this to efs-sc/RWX.
+  storageClassName: auto-ebs-sc
+  accessModes:
+    - ReadWriteOnce
+  volumeMode: Filesystem
+  resources:
+    requests:
+      storage: 5Gi

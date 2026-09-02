@@ -1,0 +1,34 @@
+# syntax=docker/dockerfile:1.7
+#
+# An intentionally small, independent control-plane image. It compiles only
+# the public multica CLI from this checkout; it does not import AgentFarm
+# server packages at runtime or connect to Postgres.
+FROM golang:1.26-alpine AS multica-builder
+
+WORKDIR /src/server
+COPY server/go.mod server/go.sum ./
+RUN go mod download
+
+COPY server/ ./
+ARG VERSION=dev
+ARG COMMIT=unknown
+RUN CGO_ENABLED=0 go build \
+      -ldflags "-s -w -X main.version=${VERSION} -X main.commit=${COMMIT}" \
+      -o /out/multica ./cmd/multica
+
+FROM python:3.13-alpine AS runtime
+
+RUN addgroup -S -g 1001 agentfeedback \
+    && adduser -S -D -H -u 1001 -G agentfeedback agentfeedback
+
+WORKDIR /app
+COPY --from=multica-builder /out/multica /usr/local/bin/multica
+COPY apps/agent-feedback/src/ ./src/
+COPY LICENSE NOTICE ./
+
+ENV HOME=/nonexistent \
+    PYTHONPATH=/app/src \
+    PYTHONDONTWRITEBYTECODE=1
+
+USER 1001:1001
+ENTRYPOINT ["python3", "-m", "agent_feedback.cli"]

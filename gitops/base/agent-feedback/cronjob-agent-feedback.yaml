@@ -1,0 +1,106 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: agent-feedback
+  namespace: agentfarm
+  labels:
+    app: agentfarm
+    component: agent-feedback
+spec:
+  # Daily, staggered from the server maintenance windows. This is collection
+  # only: the command below cannot invoke the issue publisher.
+  schedule: "17 2 * * *"
+  concurrencyPolicy: Forbid
+  startingDeadlineSeconds: 3600
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 1
+      activeDeadlineSeconds: 900
+      ttlSecondsAfterFinished: 86400
+      template:
+        metadata:
+          labels:
+            app: agentfarm
+            component: agent-feedback
+        spec:
+          serviceAccountName: agent-feedback
+          automountServiceAccountToken: false
+          restartPolicy: Never
+          imagePullSecrets:
+            - name: regcred
+          nodeSelector:
+            karpenter.sh/nodepool: shared
+            kubernetes.io/arch: arm64
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 1001
+            runAsGroup: 1001
+            fsGroup: 1001
+            seccompProfile:
+              type: RuntimeDefault
+          initContainers:
+            # Fresh EBS volumes are root-owned. StateStore requires the exact
+            # runtime UID and 0700 permissions before opening SQLite.
+            - name: initialize-state-volume
+              image: alpine:3.21
+              command: ["/bin/sh", "-ec", "mkdir -p /var/lib/agent-feedback && chown 1001:1001 /var/lib/agent-feedback && chmod 0700 /var/lib/agent-feedback"]
+              securityContext:
+                # The pod default is non-root; this one-time ownership setup
+                # is the narrow exception required by a newly provisioned PVC.
+                runAsNonRoot: false
+                runAsUser: 0
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop:
+                    - ALL
+              volumeMounts:
+                - name: state
+                  mountPath: /var/lib/agent-feedback
+          containers:
+            - name: collector
+              image: ghcr.io/g2crowd/agentfarm-feedback-prod
+              imagePullPolicy: IfNotPresent
+              args: ["collect", "--config", "/etc/agent-feedback/config.toml"]
+              env:
+                # This single secret must be provisioned out of band for a
+                # dedicated feedback identity. It is intentionally not taken
+                # from the broad agentfarm-secret-store or mounted as envFrom.
+                - name: MULTICA_TOKEN
+                  valueFrom:
+                    secretKeyRef:
+                      name: agent-feedback-reader
+                      key: token
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop:
+                    - ALL
+              resources:
+                requests:
+                  cpu: 100m
+                  memory: 256Mi
+                limits:
+                  cpu: 500m
+                  memory: 512Mi
+              volumeMounts:
+                - name: state
+                  mountPath: /var/lib/agent-feedback
+                - name: config
+                  mountPath: /etc/agent-feedback
+                  readOnly: true
+                - name: tmp
+                  mountPath: /tmp
+          volumes:
+            - name: state
+              persistentVolumeClaim:
+                claimName: agent-feedback-state
+            - name: config
+              configMap:
+                name: agent-feedback-config
+            - name: tmp
+              emptyDir:
+                sizeLimit: 64Mi

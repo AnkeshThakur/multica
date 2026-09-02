@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: agent-feedback-config
+  namespace: agentfarm
+data:
+  config.toml: |
+    # The feedback service credential is supplied only as MULTICA_TOKEN by the
+    # CronJob; no profile or user home is mounted into this workload.
+    workspace_id = "35096551-1560-4cf0-b8d1-6b4231f6f05b"
+    server_url = "http://agentfarm-backend:8080"
+    state_root = "/var/lib/agent-feedback"
+    max_tasks_per_agent = 20
+
+    [pipeline]
+    collect = "agent_feedback.pipeline:collect"

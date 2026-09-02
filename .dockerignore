@@ -40,6 +40,7 @@ coverage
 /apps/*
 !/apps/web/
 !/apps/admin/
+!/apps/agent-feedback/
 
 # Repository-only tooling
 /.github/

@@ -1,0 +1,19 @@
+# This control plane is external to AgentFarm. Use a workspace UUID, not a slug.
+workspace_id = "35096551-1560-4cf0-b8d1-6b4231f6f05b"
+max_tasks_per_agent = 20
+
+# Omit state_root to use ~/.agentfarm-feedback/v1/<server-hash>/<workspace-id>.
+# To override it, supply an absolute path on a local, private filesystem.
+# state_root = "/absolute/private/path/agentfarm-feedback"
+
+# Optional overrides for a non-default Multica profile/server.
+# server_url = "https://agentfarm.example.com"
+# profile = "feedback-reader"
+
+[pipeline]
+collect = "agent_feedback.pipeline:collect"
+
+# Optional AgentFarm project UUID for review issues. Omit to create an
+# unprojected workspace issue. `--publish` is required for any issue creation.
+[publisher]
+# project_id = "project-uuid"

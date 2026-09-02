@@ -113,6 +113,19 @@ jobs:
       runs-on: ubicloud-standard-4-arm
     secrets: inherit
 
+  bake-build-agent-feedback:
+    # The development overlay is source-controlled on main. Build the PR
+    # image for a controlled manual observation run, but do not let a PR
+    # image-tag workflow mutate main before its manifest exists there.
+    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    uses: g2crowd/gh-actions/.github/workflows/gitops-bake-build.yml@main
+    with:
+      environment: dev
+      branch: ${{ github.head_ref || github.ref_name }}
+      bakefile: docker-bake.agent-feedback.hcl
+      runs-on: ubicloud-standard-4-arm
+    secrets: inherit
+
   # ---- Server group: bump backend then web in environments/development/kustomization.yaml ----
   # backend and web write the same file (indices [0] and [1]); chaining them
   # keeps the two pushes ordered and avoids a non-fast-forward rejection.
@@ -202,4 +215,3 @@ jobs:
       app_repo_branch: ${{ github.head_ref || github.ref_name }}
       path_to_kustomization: gitops/environments/development/agent-runtime-devserver/kustomization.yaml
       image_yq_matcher: .images[0].newTag
-

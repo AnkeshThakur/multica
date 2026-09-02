@@ -29,6 +29,7 @@ jobs:
       frontend: ${{ steps.decide.outputs.frontend }}
       backend: ${{ steps.decide.outputs.backend }}
       sqlc: ${{ steps.decide.outputs.sqlc }}
+      feedback: ${{ steps.decide.outputs.feedback }}
       images: ${{ steps.filter.outputs.images }}
     steps:
       - name: Checkout
@@ -118,6 +119,11 @@ jobs:
               - 'server/sqlc.yaml'
               - 'Makefile'
               - '.github/workflows/ci.yml'
+            feedback:
+              - 'apps/agent-feedback/**'
+              - 'Dockerfile.agent-feedback'
+              - 'docker-bake.agent-feedback.hcl'
+              - '.github/workflows/ci.yml'
             # Gates the image-budget job so the full-history checkout it
             # needs is only paid for on PRs that actually touch a bitmap.
             images:
@@ -148,6 +154,7 @@ jobs:
           FRONTEND_CHANGED: ${{ steps.filter.outputs.frontend }}
           BACKEND_CHANGED: ${{ steps.filter.outputs.backend }}
           SQLC_CHANGED: ${{ steps.filter.outputs.sqlc }}
+          FEEDBACK_CHANGED: ${{ steps.filter.outputs.feedback }}
         run: |
           if [ "$EVENT_NAME" != "pull_request" ] || [ "$FRONTEND_CHANGED" = "true" ]; then
             echo "frontend=true" >> "$GITHUB_OUTPUT"
@@ -163,6 +170,11 @@ jobs:
             echo "sqlc=true" >> "$GITHUB_OUTPUT"
           else
             echo "sqlc=false" >> "$GITHUB_OUTPUT"
+          fi
+          if [ "$EVENT_NAME" != "pull_request" ] || [ "$FEEDBACK_CHANGED" = "true" ]; then
+            echo "feedback=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "feedback=false" >> "$GITHUB_OUTPUT"
           fi
 
   sqlc-check:
@@ -191,6 +203,30 @@ jobs:
             printf 'Untracked generated SQL files:\n%s\n' "$untracked"
             exit 1
           fi
+
+  # This app intentionally stays outside pnpm/turbo and the Go module. Keep
+  # its stdlib test suite focused so a shared-app change cannot silently skip
+  # validation merely because no frontend/backend paths changed.
+  agent-feedback-tests:
+    needs: changes
+    runs-on: ${{ vars.GH_RUNNER || 'ubicloud-standard-2-ubuntu-2404' }}
+    steps:
+      - name: Checkout
+        if: ${{ needs.changes.outputs.feedback == 'true' }}
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        if: ${{ needs.changes.outputs.feedback == 'true' }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Test feedback control plane
+        if: ${{ needs.changes.outputs.feedback == 'true' }}
+        working-directory: apps/agent-feedback
+        run: |
+          PYTHONPATH=src python3 -m unittest discover -s tests -v
+          python3 -m compileall -q src/agent_feedback
 
   # The frontend validation is split across four runners on purpose. A prior
   # split isolated build/typecheck/lint from the test suites; on a full test
