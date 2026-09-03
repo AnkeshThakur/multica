@@ -19,10 +19,10 @@ pass.
 
 ## Status
 
-The tools-cluster deployment is collection-only at first. Its CronJob calls
-`collect`, which has no publisher code path; issue creation remains a later,
-explicitly reviewed rollout. See `docs/architecture.md` for the filesystem layout
-and operating model.
+The first Kubernetes rollout is collection-only. Its CronJob calls `collect`,
+which has no publisher code path; issue creation remains a later, explicitly
+reviewed rollout. See `docs/architecture.md` for the filesystem layout and
+operating model.
 
 ## Run
 
@@ -38,12 +38,33 @@ Use `schedule` to print, but never install, a daily crontab entry.
 
 ## AgentFarm deployment
 
-This app is deployed independently at `gitops/base/agent-feedback/`, and is wired
-only into the tools environment. It builds its own image and uses the public
-`multica` CLI rather than AgentFarm's database or Go packages at runtime.
+This app is deployed independently at `gitops/base/agent-feedback/`. A runner
+workspace opts in through the development runner registry JSON, which lets the
+ApplicationSet add the component only to that workspace's runner namespace. It
+builds its own image and uses the public `multica` CLI rather than AgentFarm's
+database or Go packages at runtime.
 
-The first deployment requires a pre-provisioned `agent-feedback-reader` Secret
-with a `token` key for a dedicated feedback identity. Its persistent state is the
-tools cluster's EBS-backed `auto-ebs-sc` PVC; EFS/RWX must not be substituted,
-because SQLite WAL and advisory locks are unsafe there. Evaluation workers remain
-separate disposable jobs and do not share this credential or volume.
+The registry configuration is non-secret. For example, the `dev-smoke-test`
+entry can contain:
+
+```json
+{
+  "onepassword_vault": "AI Platform Engineering",
+  "agent_feedback": {
+    "workspace_id": "35096551-1560-4cf0-b8d1-6b4231f6f05b",
+    "schedule": "17 2 * * *",
+    "max_tasks_per_agent": 20
+  }
+}
+```
+
+The first deployment also requires a dedicated feedback token at
+`/agentfarm/development/agent-feedback/<slug>/MULTICA_TOKEN`. Its
+`agent-feedback-reader` ExternalSecret imports only that token. If it is absent
+or empty, the collection container logs the failed prerequisite and exits before
+calling the collector. It never falls back to the runner's broad secret tree.
+
+Persistent state uses an EBS-backed `auto-ebs-sc` PVC; EFS/RWX must not be
+substituted because SQLite WAL and advisory locks are unsafe there. Evaluation
+workers remain separate disposable jobs and do not share this credential or
+volume.

@@ -63,7 +63,17 @@ spec:
             - name: collector
               image: ghcr.io/g2crowd/agentfarm-feedback-prod
               imagePullPolicy: IfNotPresent
-              args: ["collect", "--config", "/etc/agent-feedback/config.toml"]
+              # The image entrypoint is the feedback CLI. Override it so a
+              # missing ExternalSecret is observable in a Job log. A required
+              # secretKeyRef would prevent the container starting at all.
+              command: ["/bin/sh", "-ec"]
+              args:
+                - |
+                  if [ -z "${MULTICA_TOKEN:-}" ]; then
+                    echo "agent-feedback: required MULTICA_TOKEN is unavailable; collection was not started. Provision the dedicated SSM parameter and wait for agent-feedback-reader to sync." >&2
+                    exit 78
+                  fi
+                  exec python3 -m agent_feedback.cli collect --config /etc/agent-feedback/config.toml
               env:
                 # This single secret must be provisioned out of band for a
                 # dedicated feedback identity. It is intentionally not taken
@@ -73,6 +83,10 @@ spec:
                     secretKeyRef:
                       name: agent-feedback-reader
                       key: token
+                      # Intentionally optional so the explicit guard above can
+                      # emit a useful failure log when SSM has not been
+                      # provisioned or the ExternalSecret has not synced.
+                      optional: true
               securityContext:
                 allowPrivilegeEscalation: false
                 readOnlyRootFilesystem: true

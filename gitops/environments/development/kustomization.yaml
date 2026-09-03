@@ -9,10 +9,6 @@ labels:
     includeTemplates: true
 resources:
   - ../../base/
-  # Evaluate the feedback loop only in development before adding this nested
-  # shared app to the tools overlay.
-  - ../../base/agent-feedback/
-  - agent-feedback-reader-external-secret.yaml
   - infra/s3-uploads-bucket.yaml
   - onepassword-sa-token-external-secret.yaml
 patchesStrategicMerge:
@@ -48,7 +44,3 @@ images:
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
     newTag: "a8407308"
-  - name: ghcr.io/g2crowd/agentfarm-feedback-prod
-    newName: ghcr.io/g2crowd/agentfarm-feedback-dev
-    # Matches the current feedback image built by the development workflow.
-    newTag: "735e1122"

@@ -14,7 +14,16 @@ The loop is: collect -> normalize bounded signals -> create fixed eval snapshot 
 run paired evaluations -> score -> confidence gate -> create/reconcile review issue.
 No stage updates a production agent configuration.
 
-The first Kubernetes rollout runs `collect` only. A dedicated EBS/RWO PVC holds
-the ledger and a dedicated token is available solely to the collection pod. EFS is
-intentionally rejected. Future evaluation jobs must use separate pods, service
-accounts, credentials, scratch volumes, and no mount of this PVC.
+The first Kubernetes rollout runs `collect` only. A development runner registry
+entry opts an individual runner namespace into the component and supplies only
+non-secret settings (workspace ID, schedule, and collection bound). A dedicated
+SSM parameter at `/agentfarm/development/agent-feedback/<slug>/MULTICA_TOKEN`
+supplies the collection token through a namespace-local ExternalSecret; the
+collector never mounts the runner's general-purpose secret. If that prerequisite
+is missing, the container writes an explicit error to its Job log and exits before
+collection.
+
+A dedicated EBS/RWO PVC holds the ledger and is the only writable state shared by
+collection runs. EFS is intentionally rejected. Future evaluation jobs must use
+separate pods, service accounts, credentials, scratch volumes, and no mount of
+this PVC.

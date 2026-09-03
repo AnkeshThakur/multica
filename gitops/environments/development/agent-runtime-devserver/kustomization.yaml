@@ -12,10 +12,16 @@ kind: Kustomization
 # lives in base/agent-runtime — both pipelines inherit it identically.
 resources:
   - ../../../base/agent-runtime
+  # The ApplicationSet deletes this component for every workspace that does
+  # not explicitly opt in through its registry JSON entry.
+  - ../../../base/agent-feedback
 images:
   - name: ghcr.io/g2crowd/agentrunner-runtime-prod
     newName: ghcr.io/g2crowd/agentrunner-runtime-dev
     newTag: "a8407308"
+  - name: ghcr.io/g2crowd/agentfarm-feedback-prod
+    newName: ghcr.io/g2crowd/agentfarm-feedback-dev
+    newTag: "735e1122"
 patches:
   # Repoint both the per-workspace (dataFrom/0, PLACEHOLDER kept for the appset)
   # and the shared (dataFrom/1) secret sweeps to the dev-server subtree. The
