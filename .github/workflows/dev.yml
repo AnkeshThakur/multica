@@ -31,7 +31,7 @@ jobs:
   # into the canonical :<sha> + :latest multi-arch manifest that downstream
   # FROM ghcr.io/g2crowd/agent-runtime-base:latest builds consume.
   bake-build-agent-runtime-base-arch:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     strategy:
       fail-fast: true
       matrix:
@@ -52,7 +52,7 @@ jobs:
     secrets: inherit
 
   bake-build-agent-runtime-base:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [bake-build-agent-runtime-base-arch]
     runs-on: ubicloud-standard-4-arm
     permissions:
@@ -94,7 +94,7 @@ jobs:
             "ghcr.io/g2crowd/agent-runtime-base:${SHORT_SHA}"
 
   bake-build-backend:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     uses: g2crowd/gh-actions/.github/workflows/gitops-bake-build.yml@main
     with:
       environment: dev
@@ -104,7 +104,7 @@ jobs:
     secrets: inherit
 
   bake-build-web:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     uses: g2crowd/gh-actions/.github/workflows/gitops-bake-build.yml@main
     with:
       environment: dev
@@ -117,7 +117,7 @@ jobs:
     # The development overlay is source-controlled on main. Build the PR
     # image for a controlled manual observation run, but do not let a PR
     # image-tag workflow mutate main before its manifest exists there.
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     uses: g2crowd/gh-actions/.github/workflows/gitops-bake-build.yml@main
     with:
       environment: dev
@@ -130,7 +130,7 @@ jobs:
   # backend and web write the same file (indices [0] and [1]); chaining them
   # keeps the two pushes ordered and avoids a non-fast-forward rejection.
   extract-server-tags:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [bake-build-backend, bake-build-web]
     runs-on: ${{ vars.GH_RUNNER || 'ubicloud-standard-2-ubuntu-2404' }}
     outputs:
@@ -147,7 +147,7 @@ jobs:
           echo "web_tag=${WEB_IMAGE##*:}" >> "$GITHUB_OUTPUT"
 
   commit-to-gitops-backend:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [extract-server-tags]
     uses: g2crowd/gh-actions/.github/workflows/gitops-deploy.yml@main
     secrets: inherit
@@ -159,7 +159,7 @@ jobs:
       image_yq_matcher: .images[0].newTag
 
   commit-to-gitops-web:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [extract-server-tags, commit-to-gitops-backend]
     uses: g2crowd/gh-actions/.github/workflows/gitops-deploy.yml@main
     secrets: inherit
@@ -172,7 +172,7 @@ jobs:
 
   # ---- Runner group: bump agentrunner-runtime in agent-runtime-devserver ----
   bake-build-agentrunner-runtime:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [bake-build-agent-runtime-base]
     uses: g2crowd/gh-actions/.github/workflows/gitops-bake-build.yml@main
     with:
@@ -183,7 +183,7 @@ jobs:
     secrets: inherit
 
   extract-agentrunner-runtime-tag:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [bake-build-agentrunner-runtime]
     runs-on: ${{ vars.GH_RUNNER || 'ubicloud-standard-2-ubuntu-2404' }}
     outputs:
@@ -205,7 +205,7 @@ jobs:
   # the agentrunner image (last in the build chain) is ready, the server commits
   # have long finished, so this dependency adds no real latency.
   commit-to-gitops-agent-runtime-devserver:
-    if: contains(github.event.pull_request.labels.*.name, 'Development')
+    if: contains(github.event.pull_request.labels.*.name, 'development')
     needs: [extract-agentrunner-runtime-tag, commit-to-gitops-web]
     uses: g2crowd/gh-actions/.github/workflows/gitops-deploy.yml@main
     secrets: inherit
@@ -215,3 +215,32 @@ jobs:
       app_repo_branch: ${{ github.head_ref || github.ref_name }}
       path_to_kustomization: gitops/environments/development/agent-runtime-devserver/kustomization.yaml
       image_yq_matcher: .images[0].newTag
+
+  # The feedback collector shares the devserver overlay with the runner, but
+  # owns its own independently built image. Chain its GitOps write after the
+  # runner update so the reusable workflow never races two pushes to this PR.
+  extract-agent-feedback-tag:
+    if: contains(github.event.pull_request.labels.*.name, 'development')
+    needs: [bake-build-agent-feedback]
+    runs-on: ${{ vars.GH_RUNNER || 'ubicloud-standard-2-ubuntu-2404' }}
+    outputs:
+      agent_feedback_tag: ${{ steps.extract.outputs.agent_feedback_tag }}
+    steps:
+      - name: Extract agent feedback image tag
+        id: extract
+        env:
+          AGENT_FEEDBACK_IMAGE: ${{ needs.bake-build-agent-feedback.outputs.image_name }}
+        run: |
+          echo "agent_feedback_tag=${AGENT_FEEDBACK_IMAGE##*:}" >> "$GITHUB_OUTPUT"
+
+  commit-to-gitops-agent-feedback:
+    if: contains(github.event.pull_request.labels.*.name, 'development')
+    needs: [extract-agent-feedback-tag, commit-to-gitops-agent-runtime-devserver]
+    uses: g2crowd/gh-actions/.github/workflows/gitops-deploy.yml@main
+    secrets: inherit
+    with:
+      gitops_repository: g2crowd/agentfarm
+      image_tag: ${{ needs.extract-agent-feedback-tag.outputs.agent_feedback_tag }}
+      app_repo_branch: ${{ github.head_ref || github.ref_name }}
+      path_to_kustomization: gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+      image_yq_matcher: .images[1].newTag
