@@ -56,11 +56,12 @@ spec:
                 capabilities:
                   drop:
                     - ALL
-                  # The fresh EBS mount is root-owned. This is the sole
-                  # capability needed to hand the state directory to the
-                  # non-root collector; it is not granted to the collector.
+                  # The fresh EBS mount is root-owned. These capabilities
+                  # hand the state directory to the non-root collector and
+                  # are not granted to the collector.
                   add:
                     - CHOWN
+                    - FOWNER
               volumeMounts:
                 - name: state
                   mountPath: /var/lib/agent-feedback
