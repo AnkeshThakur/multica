@@ -1,0 +1,22 @@
+.github/workflows/dev.yml
+  s_5137b0766bdb72::t_3b804411f0c7ae 218-222,224-236,238-246
+  s_5137b0766bdb72::t_bbcf893b428c4c 34,55,97,107,120,133,150,162,175,186,208,223,237
+gitops/base/agent-feedback/cronjob-agent-feedback.yaml
+  s_5137b0766bdb72::t_67e04071121a00 59-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "ad12f57bb0c2d2db7318f75743e9331bad0a6fb3",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
