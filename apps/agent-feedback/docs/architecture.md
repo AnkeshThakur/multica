@@ -15,13 +15,15 @@ run paired evaluations -> score -> confidence gate -> create/reconcile review is
 No stage updates a production agent configuration.
 
 The first Kubernetes rollout runs `collect` only. A development runner registry
-entry opts an individual runner namespace into the component and supplies only
-non-secret settings (workspace ID, schedule, and collection bound). A dedicated
-SSM parameter at `/agentfarm/development/agent-feedback/<slug>/MULTICA_TOKEN`
-supplies the collection token through a namespace-local ExternalSecret; the
-collector never mounts the runner's general-purpose secret. If that prerequisite
-is missing, the container writes an explicit error to its Job log and exits before
-collection.
+entry opts an individual runner namespace into the component through the flat
+`agent_feedback_enabled: "true"` setting. A dedicated SSM parameter at
+`/agentfarm/development/agent-feedback/<slug>/MULTICA_TOKEN` supplies the
+collection token through a namespace-local ExternalSecret; the collector never
+mounts the runner's general-purpose secret. Before it creates state or collects
+data, the collector discovers the workspace list available to that token and
+requires exactly one workspace. It fails closed for zero or multiple workspaces.
+If the token prerequisite is missing, the container writes an explicit error to
+its Job log and exits before collection.
 
 A dedicated EBS/RWO PVC holds the ledger and is the only writable state shared by
 collection runs. EFS is intentionally rejected. Future evaluation jobs must use

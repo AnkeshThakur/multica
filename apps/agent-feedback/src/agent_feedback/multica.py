@@ -13,6 +13,10 @@ class MulticaError(RuntimeError):
     pass
 
 
+class WorkspaceResolutionError(MulticaError):
+    """The feedback credential cannot be safely mapped to one workspace."""
+
+
 @dataclass(frozen=True)
 class CommandResult:
     returncode: int
@@ -39,7 +43,7 @@ class MulticaClient:
 
     def __init__(
         self,
-        workspace_id: str,
+        workspace_id: str | None = None,
         *,
         executable: str = "multica",
         server_url: str | None = None,
@@ -47,9 +51,7 @@ class MulticaClient:
         timeout_seconds: int = 30,
         runner: Runner = subprocess_runner,
     ) -> None:
-        if not workspace_id:
-            raise ValueError("workspace_id is required")
-        self.workspace_id = workspace_id
+        self.workspace_id = workspace_id.strip() if workspace_id else None
         self.executable = executable
         self.server_url = server_url
         self.profile = profile
@@ -59,6 +61,26 @@ class MulticaClient:
     def list_agents(self) -> list[dict[str, Any]]:
         payload = self._json("agent", "list")
         return _records(payload, "agents")
+
+    def resolve_workspace_id(self) -> str:
+        """Return an explicit workspace or discover the token's sole workspace.
+
+        Discovery is intentionally strict: a feedback token granted no workspace
+        or more than one workspace cannot establish an unambiguous state and
+        collection scope, so the caller must stop before collecting any data.
+        """
+        if self.workspace_id:
+            return self.workspace_id
+        payload = self._json("workspace", "list", workspace_scoped=False)
+        workspaces = _records(payload, "workspaces")
+        workspace_ids = [record["id"].strip() for record in workspaces if isinstance(record.get("id"), str) and record["id"].strip()]
+        if len(workspace_ids) != 1:
+            raise WorkspaceResolutionError(
+                "workspace discovery requires exactly one accessible workspace "
+                f"for the feedback token; found {len(workspace_ids)}"
+            )
+        self.workspace_id = workspace_ids[0]
+        return self.workspace_id
 
     def get_agent(self, agent_id: str) -> dict[str, Any]:
         payload = self._json("agent", "get", agent_id)
@@ -70,8 +92,12 @@ class MulticaClient:
         payload = self._json("agent", "tasks", agent_id)
         return _records(payload, "tasks")
 
-    def _json(self, *arguments: str) -> Any:
-        command = [self.executable, *arguments, "--output", "json", "--workspace-id", self.workspace_id]
+    def _json(self, *arguments: str, workspace_scoped: bool = True) -> Any:
+        command = [self.executable, *arguments, "--output", "json"]
+        if workspace_scoped:
+            if not self.workspace_id:
+                raise WorkspaceResolutionError("workspace must be resolved before issuing a workspace-scoped command")
+            command.extend(["--workspace-id", self.workspace_id])
         if self.server_url:
             command.extend(["--server-url", self.server_url])
         if self.profile:

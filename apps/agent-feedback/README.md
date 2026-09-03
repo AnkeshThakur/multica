@@ -27,7 +27,9 @@ operating model.
 ## Run
 
 Copy `config.example.toml`, set a private absolute `state_root`, and run a
-read-only collection pass:
+read-only collection pass. The collector resolves the sole workspace visible to
+its feedback token; it refuses to collect when the token sees zero or multiple
+workspaces.
 
 ```sh
 PYTHONPATH=src python3 -m agent_feedback.cli collect --config config.toml
@@ -50,11 +52,7 @@ entry can contain:
 ```json
 {
   "onepassword_vault": "AI Platform Engineering",
-  "agent_feedback": {
-    "workspace_id": "35096551-1560-4cf0-b8d1-6b4231f6f05b",
-    "schedule": "17 2 * * *",
-    "max_tasks_per_agent": 20
-  }
+  "agent_feedback_enabled": "true"
 }
 ```
 
@@ -63,6 +61,9 @@ The first deployment also requires a dedicated feedback token at
 `agent-feedback-reader` ExternalSecret imports only that token. If it is absent
 or empty, the collection container logs the failed prerequisite and exits before
 calling the collector. It never falls back to the runner's broad secret tree.
+The token is not stored in the runner registry; its single accessible workspace
+is discovered and validated by the collector. The base CronJob schedule is
+`17 2 * * *` and the collection bound defaults to 20 tasks per agent.
 
 Persistent state uses an EBS-backed `auto-ebs-sc` PVC; EFS/RWX must not be
 substituted because SQLite WAL and advisory locks are unsafe there. Evaluation

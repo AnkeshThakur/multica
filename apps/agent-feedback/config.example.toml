@@ -1,5 +1,7 @@
-# This control plane is external to AgentFarm. Use a workspace UUID, not a slug.
-workspace_id = "35096551-1560-4cf0-b8d1-6b4231f6f05b"
+# This control plane is external to AgentFarm. With a token that can access
+# exactly one workspace, omit workspace_id and it will be discovered safely.
+# Set workspace_id only for a deliberate multi-workspace/manual deployment.
+# workspace_id = "35096551-1560-4cf0-b8d1-6b4231f6f05b"
 max_tasks_per_agent = 20
 
 # Omit state_root to use ~/.agentfarm-feedback/v1/<server-hash>/<workspace-id>.

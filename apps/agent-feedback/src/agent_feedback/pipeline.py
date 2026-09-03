@@ -8,15 +8,15 @@ from typing import Any, Mapping
 
 from .collector import Collector
 from .config import FeedbackConfig, default_state_root
-from .multica import MulticaClient
+from .multica import MulticaClient, WorkspaceResolutionError
+from .scheduler import PipelineError
 from .state import StateStore
 
 
-def _state_root(config: Mapping[str, Any]) -> Path:
+def _state_root(config: Mapping[str, Any], workspace_id: str) -> Path:
     configured = config.get("state_root")
     if configured:
         return Path(str(configured))
-    workspace_id = str(config.get("workspace_id") or "")
     server_url = str(config.get("server_url") or "default-server")
     fingerprint = sha256(server_url.encode("utf-8")).hexdigest()[:16]
     return default_state_root(fingerprint, workspace_id)
@@ -24,20 +24,23 @@ def _state_root(config: Mapping[str, Any]) -> Path:
 
 def collect(config: Mapping[str, Any]) -> dict[str, int]:
     """Collect bounded, redacted task metadata using only read-only CLI commands."""
-    workspace_id = str(config.get("workspace_id") or "")
+    client = MulticaClient(
+        str(config["workspace_id"]) if config.get("workspace_id") else None,
+        server_url=str(config["server_url"]) if config.get("server_url") else None,
+        profile=str(config["profile"]) if config.get("profile") else None,
+    )
+    try:
+        workspace_id = client.resolve_workspace_id()
+    except WorkspaceResolutionError as error:
+        raise PipelineError(str(error)) from error
     feedback = FeedbackConfig(
         workspace_id=workspace_id,
-        state_root=_state_root(config),
+        state_root=_state_root(config, workspace_id),
         max_tasks_per_agent=int(config.get("max_tasks_per_agent", 20)),
         server_url=str(config["server_url"]) if config.get("server_url") else None,
         profile=str(config["profile"]) if config.get("profile") else None,
     )
     state = StateStore(feedback.validated_state_root())
-    client = MulticaClient(
-        feedback.workspace_id,
-        server_url=feedback.server_url,
-        profile=feedback.profile,
-    )
     stats = Collector(client, state, max_tasks_per_agent=feedback.max_tasks_per_agent).collect()
     return {
         "agents_seen": stats.agents_seen,
