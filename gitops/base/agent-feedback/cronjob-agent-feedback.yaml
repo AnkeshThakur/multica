@@ -81,6 +81,11 @@ spec:
                   fi
                   exec python3 -m agent_feedback.cli collect --config /etc/agent-feedback/config.toml
               env:
+                # The ApplicationSet supplies the runner's non-secret workspace
+                # slug. The collector uses it to select this workspace when the
+                # dedicated token can access more than one workspace.
+                - name: WORKSPACE_SLUG
+                  value: PLACEHOLDER
                 # This single secret must be provisioned out of band for a
                 # dedicated feedback identity. It is intentionally not taken
                 # from the broad agentfarm-secret-store or mounted as envFrom.

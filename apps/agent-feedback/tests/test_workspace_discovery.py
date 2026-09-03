@@ -40,6 +40,18 @@ class WorkspaceDiscoveryTests(unittest.TestCase):
                 with self.assertRaisesRegex(WorkspaceResolutionError, f"found {count}"):
                     client.resolve_workspace_id()
 
+    def test_resolves_matching_runner_slug_when_token_has_multiple_workspaces(self) -> None:
+        payload = '[{"id":"workspace-1", "slug":"other"}, {"id":"workspace-2", "slug":"dev-smoke-test"}]'
+        with patch.dict("os.environ", {"WORKSPACE_SLUG": "dev-smoke-test"}):
+            client = MulticaClient(runner=lambda *_: CommandResult(0, payload))
+            self.assertEqual(client.resolve_workspace_id(), "workspace-2")
+
+    def test_refuses_missing_runner_slug_match(self) -> None:
+        with patch.dict("os.environ", {"WORKSPACE_SLUG": "dev-smoke-test"}):
+            client = MulticaClient(runner=lambda *_: CommandResult(0, '[{"id":"workspace-1", "slug":"other"}]'))
+            with self.assertRaisesRegex(WorkspaceResolutionError, "matching runner slug"):
+                client.resolve_workspace_id()
+
     def test_pipeline_fails_before_state_creation_when_workspace_is_ambiguous(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             config = {"state_root": str(Path(temporary) / "state")}

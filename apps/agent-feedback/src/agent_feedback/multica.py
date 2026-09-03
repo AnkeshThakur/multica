@@ -48,6 +48,7 @@ class MulticaClient:
         executable: str = "multica",
         server_url: str | None = None,
         profile: str | None = None,
+        workspace_slug: str | None = None,
         timeout_seconds: int = 30,
         runner: Runner = subprocess_runner,
     ) -> None:
@@ -55,6 +56,8 @@ class MulticaClient:
         self.executable = executable
         self.server_url = server_url
         self.profile = profile
+        environment_slug = os.environ.get("WORKSPACE_SLUG", "").strip()
+        self.workspace_slug = workspace_slug.strip() if workspace_slug else environment_slug or None
         self.timeout_seconds = timeout_seconds
         self.runner = runner
 
@@ -73,6 +76,20 @@ class MulticaClient:
             return self.workspace_id
         payload = self._json("workspace", "list", workspace_scoped=False)
         workspaces = _records(payload, "workspaces")
+        if self.workspace_slug:
+            matches = [
+                record
+                for record in workspaces
+                if isinstance(record.get("slug"), str) and record["slug"].strip() == self.workspace_slug
+            ]
+            if len(matches) != 1 or not isinstance(matches[0].get("id"), str) or not matches[0]["id"].strip():
+                raise WorkspaceResolutionError(
+                    "workspace discovery requires exactly one workspace matching "
+                    f"runner slug {self.workspace_slug!r}; found {len(matches)}"
+                )
+            self.workspace_id = matches[0]["id"].strip()
+            return self.workspace_id
+
         workspace_ids = [record["id"].strip() for record in workspaces if isinstance(record.get("id"), str) and record["id"].strip()]
         if len(workspace_ids) != 1:
             raise WorkspaceResolutionError(
