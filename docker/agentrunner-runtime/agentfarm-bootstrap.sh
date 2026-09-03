@@ -3,7 +3,7 @@
 #
 # Called by entrypoint.sh in the background after the multica config is written
 # and the daemon is started in the foreground. Waits for the daemon to register
-# its claude runtime, then flips visibility and creates agents from templates.
+# its Codex runtime, then flips visibility and creates agents from templates.
 #
 # Reads from secret bag (env):   MULTICA_PAT, MULTICA_WORKSPACE_ID, WORKSPACE_SLUG, ANTHROPIC_API_KEY, OPENAI_API_KEY
 # Optional from secret bag:      JIRA_EMAIL, JIRA_PAT
@@ -55,7 +55,7 @@ else
   echo "agentfarm-bootstrap: JIRA_EMAIL or JIRA_PAT unset — skipping acli auth (acli still on PATH, just unauthenticated)"
 fi
 
-# ── 2. Wait for the claude runtime to register. ─────────────────────────────
+# ── 2. Wait for the Codex runtime to register. ──────────────────────────────
 #    The daemon is started in the foreground by entrypoint.sh; we just poll here.
 #    The daemon registers runtimes into every workspace the bot PAT belongs to,
 #    serially (~20s each), and our target workspace can be processed last — so the
@@ -63,25 +63,25 @@ fi
 #    wall-clock bound (SECONDS) and stays well under gandalf's 15-min provisioning
 #    poll. Override via BOOTSTRAP_RUNTIME_WAIT_SECS.
 readonly RUNTIME_WAIT_SECS="${BOOTSTRAP_RUNTIME_WAIT_SECS:-600}"
-CLAUDE_RUNTIME_ID=""
+CODEX_RUNTIME_ID=""
 deadline=$(( SECONDS + RUNTIME_WAIT_SECS ))
 while (( SECONDS < deadline )); do
   # || true: a transient runtime-list failure over the long window must not trip
   # set -e and abort provisioning — just retry on the next tick.
-  CLAUDE_RUNTIME_ID="$(
+  CODEX_RUNTIME_ID="$(
     multica runtime list --output json 2>/dev/null \
       | jq -r --arg name "${DEVICE_NAME}" \
-          '.[] | select(.device_info | startswith($name)) | select(.provider=="claude") | .id' \
+          '.[] | select(.device_info | startswith($name)) | select(.provider=="codex") | .id' \
       | head -n1 || true
   )"
-  [[ -n "${CLAUDE_RUNTIME_ID}" ]] && break
+  [[ -n "${CODEX_RUNTIME_ID}" ]] && break
   sleep 2
 done
-[[ -n "${CLAUDE_RUNTIME_ID}" ]] || {
-  echo "agentfarm-bootstrap: claude runtime did not register within ${RUNTIME_WAIT_SECS}s — daemon startup may have failed" >&2
+[[ -n "${CODEX_RUNTIME_ID}" ]] || {
+  echo "agentfarm-bootstrap: Codex runtime did not register within ${RUNTIME_WAIT_SECS}s — daemon startup may have failed" >&2
   exit 1
 }
-echo "agentfarm-bootstrap: claude runtime registered: ${CLAUDE_RUNTIME_ID}"
+echo "agentfarm-bootstrap: Codex runtime registered: ${CODEX_RUNTIME_ID}"
 
 # ── 4. Flip all runtimes for this device to public. ──────────────────────────
 #    No multica CLI command for this today; curl is acceptable per PLA-339.
@@ -104,7 +104,7 @@ done < <(multica runtime list --output json \
 #    - Anthropic at root, OpenAI at /v1 — matches SDK suffix conventions baked
 #      into agent-runtime-base/Dockerfile:174-175.
 #    - GEMINI_API_KEY deliberately omitted: bundled templates pin
-#      claude-sonnet-4-6; gandalf does not write a Gemini key per workspace.
+#      gpt-5.6-terra; gandalf does not write a Gemini key per workspace.
 #    - JIRA_EMAIL/JIRA_PAT/ATLASSIAN_SITE (when the pair is present) also ride
 #      along here as agent custom_env, not just the pod-startup acli auth done
 #      in step 1 above. The acli auth performed at pod startup writes to
@@ -159,7 +159,7 @@ for tmpl in /etc/multica/agent-templates/*.yaml; do
     --model "${model}" \
     --max-concurrent-tasks "${max}" \
     --visibility "${visibility}" \
-    --runtime-id "${CLAUDE_RUNTIME_ID}" \
+    --runtime-id "${CODEX_RUNTIME_ID}" \
     --instructions "${instructions}" \
     --custom-env-file "${CUSTOM_ENV_FILE}"
   rc=$?
