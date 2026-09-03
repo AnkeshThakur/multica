@@ -41,4 +41,4 @@ images:
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newTag: "e73019cf"
   - name: ghcr.io/g2crowd/agentfarm-admin-prod
-    newTag: "9e20dd92"
+    newTag: "e73019cf"
