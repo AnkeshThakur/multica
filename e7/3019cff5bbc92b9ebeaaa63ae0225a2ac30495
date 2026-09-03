@@ -1,0 +1,24 @@
+docker/agentrunner-runtime/agent-templates/engineer.yaml
+  s_47301732e7bdf4::t_0f155b319120b3 5
+docker/agentrunner-runtime/agent-templates/reviewer.yaml
+  s_47301732e7bdf4::t_0f155b319120b3 5
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_47301732e7bdf4::t_54913f0a3d9d8d 107
+  s_47301732e7bdf4::t_0f155b319120b3 6,58,66,71,74,77,80-81,84,162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "e73019cff5bbc92b9ebeaaa63ae0225a2ac30495",
+  "prompts": {},
+  "sessions": {
+    "s_47301732e7bdf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a065ad-6698-7430-9ade-087cea6f180c",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
