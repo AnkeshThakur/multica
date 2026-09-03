@@ -2,7 +2,7 @@
 # lifecycle events.
 name: "Reviewer"
 description: "On-demand code reviewer. Assign an issue (with PR link) to invoke."
-model: "claude-sonnet-4-6"
+model: "gpt-5.6-terra"
 max_concurrent_tasks: 6
 visibility: "workspace"
 instructions_file: "reviewer.instructions.md"
