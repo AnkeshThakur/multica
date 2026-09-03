@@ -37,7 +37,7 @@ jobs:
 
       - name: Filter paths
         id: filter
-        uses: dorny/paths-filter@v3
+        uses: dorny/paths-filter@v4
         with:
           # apps/docs is excluded from the frontend turbo run, but knip does
           # analyze it, so a docs-only change still needs this job.
@@ -530,7 +530,7 @@ jobs:
 
       - name: Setup Go
         if: ${{ needs.changes.outputs.backend == 'true' }}
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           # Deliberately independent from the minimum patch in server/go.mod:
           # CI follows the newest 1.26 patch available to setup-go.
@@ -540,7 +540,7 @@ jobs:
 
       - name: Setup Helm
         if: ${{ needs.changes.outputs.backend == 'true' }}
-        uses: azure/setup-helm@v4
+        uses: azure/setup-helm@v5
 
       - name: Test Helm chart
         if: ${{ needs.changes.outputs.backend == 'true' }}
@@ -632,7 +632,7 @@ jobs:
 
       - name: Setup Go
         if: ${{ needs.changes.outputs.backend == 'true' }}
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           # Deliberately independent from the minimum patch in server/go.mod:
           # CI follows the newest 1.26 patch available to setup-go.
