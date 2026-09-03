@@ -47,7 +47,7 @@ images:
     newTag: "a8407308"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "b39563ad"
+    newTag: "a8407308"
   - name: ghcr.io/g2crowd/agentfarm-feedback-prod
     newName: ghcr.io/g2crowd/agentfarm-feedback-dev
     # Matches the current feedback image built by the development workflow.
