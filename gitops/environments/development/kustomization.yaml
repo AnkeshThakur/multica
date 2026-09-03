@@ -43,4 +43,4 @@ images:
     newTag: "c908e09c"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "a8407308"
+    newTag: "c908e09c"
