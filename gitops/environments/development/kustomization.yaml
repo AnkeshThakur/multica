@@ -43,4 +43,4 @@ images:
     newTag: "5d49cb06"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "db73b64d"
+    newTag: "5d49cb06"
