@@ -8,5 +8,4 @@ resources:
   - service-account.yaml
   - state-pvc.yaml
   - configmap.yaml
-  - token-external-secret.yaml
   - cronjob-agent-feedback.yaml

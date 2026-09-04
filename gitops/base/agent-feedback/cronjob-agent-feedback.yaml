@@ -79,7 +79,7 @@ spec:
                     export MULTICA_TOKEN="$MULTICA_PAT"
                   fi
                   if [ -z "${MULTICA_TOKEN:-}" ]; then
-                    echo "agent-feedback: required MULTICA_TOKEN is unavailable; collection was not started. Provision the dedicated SSM parameter and wait for agent-feedback-reader to sync." >&2
+                    echo "agent-feedback: required MULTICA_PAT is unavailable from agentrunner-secrets; collection was not started." >&2
                     exit 78
                   fi
                   exec python3 -m agent_feedback.cli collect --config /etc/agent-feedback/config.toml
@@ -99,17 +99,6 @@ spec:
                 # dedicated token can access more than one workspace.
                 - name: WORKSPACE_SLUG
                   value: PLACEHOLDER
-                # A dedicated feedback token takes precedence when present;
-                # otherwise the inherited runner credentials remain available.
-                - name: MULTICA_TOKEN
-                  valueFrom:
-                    secretKeyRef:
-                      name: agent-feedback-reader
-                      key: token
-                      # Intentionally optional so the explicit guard above can
-                      # emit a useful failure log when SSM has not been
-                      # provisioned or the ExternalSecret has not synced.
-                      optional: true
               securityContext:
                 allowPrivilegeEscalation: false
                 readOnlyRootFilesystem: true
