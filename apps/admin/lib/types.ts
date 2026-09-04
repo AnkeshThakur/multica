@@ -29,6 +29,7 @@ export interface ActivityEvent {
 
 export interface WorkspaceMetadata {
   id: string;
+  name: string;
   slug: string;
   createdAt: string;
   owner: string | null;
@@ -116,6 +117,23 @@ export interface WorkspaceDetail {
   pendingInvitations: PendingInvitation[];
   inviteEligibility: InviteEligibility;
   insights: DerivedInsights;
+}
+
+export interface WorkspaceTeardownResource {
+  label: string;
+  detail: string;
+  count?: number;
+}
+
+export interface WorkspaceTeardownPreview {
+  workspaceId: string;
+  workspaceName: string;
+  slug: string;
+  generatedAt: string;
+  deletable: boolean;
+  reason: string | null;
+  deleteResources: WorkspaceTeardownResource[];
+  retainedResources: WorkspaceTeardownResource[];
 }
 
 export type SortColumn =

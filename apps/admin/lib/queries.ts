@@ -13,6 +13,7 @@ import type {
   WorkspaceMember,
   WorkspaceMetadata,
   WorkspaceStatus,
+  WorkspaceTeardownResource,
 } from "./types";
 
 // All queries here are SELECT-only against agentfarm's shared schema (see
@@ -192,6 +193,7 @@ export async function listWorkspaces(
 export async function getWorkspaceMetadata(id: string): Promise<WorkspaceMetadata | null> {
   const rows = await query<{
     id: string;
+    name: string;
     slug: string;
     created_at: string;
     owner_name: string | null;
@@ -201,7 +203,7 @@ export async function getWorkspaceMetadata(id: string): Promise<WorkspaceMetadat
   }>(
     `
     SELECT
-      w.id, w.slug, w.created_at,
+      w.id, w.name, w.slug, w.created_at,
       owner.name AS owner_name,
       model.model,
       w.repos,
@@ -237,6 +239,7 @@ export async function getWorkspaceMetadata(id: string): Promise<WorkspaceMetadat
 
   return {
     id: row.id,
+    name: row.name,
     slug: row.slug,
     createdAt: row.created_at,
     owner: row.owner_name,
@@ -382,6 +385,45 @@ export async function getWorkspaceMembers(id: string): Promise<WorkspaceMember[]
     email: r.email,
     role: r.role as WorkspaceMember["role"],
   }));
+}
+
+/** Counts the highest-value workspace roots shown in the destructive-operation
+ * preview. The backend's DeleteWorkspace transaction remains authoritative for
+ * the full relationship graph; this intentionally gives the operator a legible
+ * summary rather than fabricating an exhaustive row-by-row export. */
+export async function getWorkspaceTeardownCounts(id: string): Promise<WorkspaceTeardownResource[]> {
+  const [row] = await query<{
+    agents: string;
+    runtimes: string;
+    issues: string;
+    chat_sessions: string;
+    projects: string;
+    plugins: string;
+    invitations: string;
+  }>(
+    `
+    SELECT
+      (SELECT count(*) FROM agent WHERE workspace_id = $1) AS agents,
+      (SELECT count(*) FROM agent_runtime WHERE workspace_id = $1) AS runtimes,
+      (SELECT count(*) FROM issue WHERE workspace_id = $1) AS issues,
+      (SELECT count(*) FROM chat_session WHERE workspace_id = $1) AS chat_sessions,
+      (SELECT count(*) FROM project WHERE workspace_id = $1) AS projects,
+      (SELECT count(*) FROM plugin_installation WHERE workspace_id = $1) AS plugins,
+      (SELECT count(*) FROM workspace_invitation WHERE workspace_id = $1) AS invitations
+    `,
+    [id],
+  );
+  const counts = row ?? { agents: "0", runtimes: "0", issues: "0", chat_sessions: "0", projects: "0", plugins: "0", invitations: "0" };
+  return [
+    { label: "Workspace database data", detail: "Workspace settings, members, integrations, activity, and dependent records" },
+    { label: "Agents", detail: "Agent definitions and their dependent task data", count: Number(counts.agents) },
+    { label: "Runtimes", detail: "Registered runtimes and runtime profiles", count: Number(counts.runtimes) },
+    { label: "Issues", detail: "Issues, comments, labels, attachments, and workflow data", count: Number(counts.issues) },
+    { label: "Chat sessions", detail: "Chat sessions and messages", count: Number(counts.chat_sessions) },
+    { label: "Projects", detail: "Projects and project resources", count: Number(counts.projects) },
+    { label: "Plugin installations", detail: "Plugin configuration, secrets, storage, and invocation data", count: Number(counts.plugins) },
+    { label: "Invitations", detail: "Pending and historical workspace invitations", count: Number(counts.invitations) },
+  ];
 }
 
 /**

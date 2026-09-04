@@ -11,6 +11,7 @@ import { ActivityTimeline } from "./activity-timeline";
 import { IssueMetricsSection } from "./issue-metrics";
 import { LiteLlmSection } from "./litellm-section";
 import { DerivedInsights } from "./derived-insights";
+import { TeardownSection } from "./teardown-section";
 import type { WorkspaceListItem } from "@/lib/types";
 
 interface DetailPanelProps {
@@ -61,6 +62,7 @@ export function DetailPanel({ workspace, onClose }: DetailPanelProps) {
             <IssueMetricsSection issues={data.issues} />
             <DerivedInsights insights={data.insights} />
             <ActivityTimeline events={data.activity} />
+            <TeardownSection workspaceId={data.metadata.id} />
           </div>
         )}
       </SheetContent>

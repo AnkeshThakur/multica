@@ -9,7 +9,9 @@ import type {
   ListWorkspacesParams,
   ListWorkspacesResult,
   WorkspaceDetail,
+  WorkspaceTeardownPreview,
 } from "./types";
+import type { GandalfTeardownResult } from "./gandalf";
 import type { Invitation } from "./agentfarm-schema";
 import { parseAnalyticsWorkspaceBreakdown } from "./analytics-schema";
 
@@ -48,6 +50,62 @@ export function useWorkspaceDetail(id: string | null) {
     queryKey: ["workspace", id],
     queryFn: () => fetchJson(`/api/workspaces/${id}`),
     enabled: id !== null,
+  });
+}
+
+export function useWorkspaceTeardownPreview(id: string | null) {
+  return useQuery<WorkspaceTeardownPreview>({
+    queryKey: ["workspace-teardown-preview", id],
+    queryFn: () => fetchJson(`/api/workspaces/${id}/teardown`),
+    enabled: id !== null,
+    staleTime: 0,
+  });
+}
+
+export function useWorkspaceTeardown(workspaceId: string | null) {
+  const queryClient = useQueryClient();
+  return useMutation<GandalfTeardownResult, Error, string>({
+    mutationFn: (confirmation) => {
+      if (workspaceId === null) return Promise.reject(new Error("No workspace is selected"));
+      return fetchJson(`/api/workspaces/${workspaceId}/teardown`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ confirmation }),
+      });
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["workspaces"] });
+      queryClient.removeQueries({ queryKey: ["workspace", workspaceId] });
+    },
+  });
+}
+
+export function useWorkspaceTeardownOperation(workspaceId: string | null, operationId: string | null) {
+  return useQuery<GandalfTeardownResult>({
+    queryKey: ["workspace-teardown-operation", workspaceId, operationId],
+    queryFn: () => fetchJson(`/api/workspaces/${workspaceId}/teardown?operationId=${operationId}`),
+    enabled: workspaceId !== null && operationId !== null,
+    refetchInterval: (query) => {
+      const status = query.state.data?.status;
+      return status === "queued" || status === "running" ? 2_000 : false;
+    },
+  });
+}
+
+export function useWorkspaceTeardownRetry(workspaceId: string | null) {
+  const queryClient = useQueryClient();
+  return useMutation<GandalfTeardownResult, Error, string>({
+    mutationFn: (operationId) => {
+      if (workspaceId === null) return Promise.reject(new Error("No workspace is selected"));
+      return fetchJson(`/api/workspaces/${workspaceId}/teardown`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ retryOperationId: operationId }),
+      });
+    },
+    onSuccess: (result) => {
+      queryClient.setQueryData(["workspace-teardown-operation", workspaceId, result.operationId], result);
+    },
   });
 }
 

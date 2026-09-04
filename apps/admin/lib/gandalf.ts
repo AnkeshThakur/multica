@@ -1,0 +1,90 @@
+import "server-only";
+
+export interface GandalfTeardownResult {
+  operationId: string;
+  workspaceId: string;
+  slug: string;
+  status: "queued" | "running" | "failed" | "succeeded";
+  retainedUntil: string;
+  completedSteps: string[];
+  retryCount: number;
+  lastError: string | null;
+}
+
+/** Calls Gandalf's internal control-plane; this path never exposes its token to the browser. */
+export async function requestWorkspaceTeardown(
+  workspaceId: string,
+  slug: string,
+): Promise<GandalfTeardownResult> {
+  const base = process.env.GANDALF_TEARDOWN_URL?.replace(/\/$/, "");
+  const token = process.env.WORKSPACE_TEARDOWN_TOKEN;
+  if (!base || !token) {
+    throw new Error("Workspace teardown is not configured");
+  }
+  const res = await fetch(`${base}/internal/workspace-teardowns`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ workspaceId, slug }),
+    cache: "no-store",
+  });
+  const body: unknown = await res.json().catch(() => null);
+  if (!res.ok) {
+    const message =
+      body && typeof body === "object" && "error" in body && typeof body.error === "string"
+        ? body.error
+        : `Workspace teardown failed: ${res.status}`;
+    throw new Error(message);
+  }
+  if (!body || typeof body !== "object") {
+    throw new Error("Workspace teardown returned an invalid response");
+  }
+  return parseTeardownResult(body);
+}
+
+export async function getWorkspaceTeardownOperation(operationId: string, retry = false): Promise<GandalfTeardownResult> {
+  const base = process.env.GANDALF_TEARDOWN_URL?.replace(/\/$/, "");
+  const token = process.env.WORKSPACE_TEARDOWN_TOKEN;
+  if (!base || !token) throw new Error("Workspace teardown is not configured");
+  const res = await fetch(`${base}/internal/workspace-teardowns/${operationId}${retry ? "/retry" : ""}`, {
+    method: retry ? "POST" : "GET",
+    headers: { Authorization: `Bearer ${token}` },
+    cache: "no-store",
+  });
+  const body: unknown = await res.json().catch(() => null);
+  if (!res.ok) {
+    const message = body && typeof body === "object" && "error" in body && typeof body.error === "string"
+      ? body.error
+      : `Workspace teardown operation failed: ${res.status}`;
+    throw new Error(message);
+  }
+  return parseTeardownResult(body);
+}
+
+function parseTeardownResult(body: unknown): GandalfTeardownResult {
+  if (!body || typeof body !== "object") throw new Error("Workspace teardown returned an invalid response");
+  const parsed = body as Record<string, unknown>;
+  if (
+    typeof parsed.operationId !== "string" ||
+    typeof parsed.workspaceId !== "string" ||
+    typeof parsed.slug !== "string" ||
+    (parsed.status !== "queued" && parsed.status !== "running" && parsed.status !== "failed" && parsed.status !== "succeeded") ||
+    typeof parsed.retainedUntil !== "string" ||
+    !Array.isArray(parsed.completedSteps) ||
+    !parsed.completedSteps.every((step) => typeof step === "string") ||
+    typeof parsed.retryCount !== "number" ||
+    (parsed.lastError !== null && typeof parsed.lastError !== "string")
+  ) throw new Error("Workspace teardown returned an invalid response");
+  return {
+    operationId: parsed.operationId,
+    workspaceId: parsed.workspaceId,
+    slug: parsed.slug,
+    status: parsed.status,
+    retainedUntil: parsed.retainedUntil,
+    completedSteps: parsed.completedSteps,
+    retryCount: parsed.retryCount,
+    lastError: parsed.lastError,
+  };
+}

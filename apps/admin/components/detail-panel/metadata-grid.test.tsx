@@ -7,6 +7,7 @@ import type { WorkspaceMetadata } from "@/lib/types";
 function makeMetadata(overrides: Partial<WorkspaceMetadata> = {}): WorkspaceMetadata {
   return {
     id: "ws-1",
+    name: "Acme",
     slug: "acme",
     createdAt: "2026-01-01T00:00:00.000Z",
     owner: "Jane",

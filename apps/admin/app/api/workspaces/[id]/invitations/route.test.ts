@@ -33,6 +33,7 @@ describe("POST /api/workspaces/[id]/invitations", () => {
     vi.stubEnv("BOT_PAT", "test-pat");
     vi.mocked(getWorkspaceMetadata).mockResolvedValue({
       id: "ws-1",
+      name: "Acme",
       slug: "acme",
       createdAt: "2026-01-01T00:00:00Z",
       owner: null,
