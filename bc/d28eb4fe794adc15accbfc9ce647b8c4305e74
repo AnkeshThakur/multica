@@ -1,0 +1,19 @@
+scripts/upstream-sync.sh
+  s_d82f62543f54ac::t_45f1dd28547178 154-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "bcd28eb4fe794adc15accbfc9ce647b8c4305e74",
+  "prompts": {},
+  "sessions": {
+    "s_d82f62543f54ac": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "63241680-1f17-425e-b710-82453c707dbf",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

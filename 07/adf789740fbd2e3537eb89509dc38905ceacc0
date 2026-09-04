@@ -1,0 +1,21 @@
+apps/admin/lib/gandalf.ts
+  s_af1a02462f8e46::t_9ce15039ca6a31 14,20-21,27,49-50,53
+apps/admin/app/api/workspaces/[id]/teardown/route.ts
+  s_af1a02462f8e46::t_9ce15039ca6a31 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "07adf789740fbd2e3537eb89509dc38905ceacc0",
+  "prompts": {},
+  "sessions": {
+    "s_af1a02462f8e46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a06b1f-3fcc-7db2-b64b-e856d4fe55ad",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

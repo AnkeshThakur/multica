@@ -1,0 +1,23 @@
+docker/agent-runtime-base/docker-bake.hcl
+  s_f55b0bdc3361c9::t_20d63c413d11af 41-44
+docker/agent-runtime-base/README.md
+  s_f55b0bdc3361c9::t_20d63c413d11af 63-66
+docker/agent-runtime-base/Dockerfile
+  s_f55b0bdc3361c9::t_20d63c413d11af 88-91,158-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "a682bc4d4910141964834b8761758547cec772c7",
+  "prompts": {},
+  "sessions": {
+    "s_f55b0bdc3361c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a06872-e09e-7ee2-b031-ed4984d1dd2d",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
