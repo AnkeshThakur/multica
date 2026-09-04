@@ -1,0 +1,23 @@
+.github/workflows/ci.yml
+  s_9f8a72cefd8f03::t_891f48139ec19a 189,251,361,423,594
+.github/workflows/dev.yml
+  s_9f8a72cefd8f03::t_b63e41aa43591b 73
+.github/workflows/publish.yml
+  s_9f8a72cefd8f03::t_5a74d8169c6014 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "f370c5cb235fed6a1a4f11cd7fe4785548ed1d00",
+  "prompts": {},
+  "sessions": {
+    "s_9f8a72cefd8f03": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7217fd0a-6b48-4e70-9b0f-47c87c17cd8e",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Patrick Arnett <parnett@g2.com>"
+    }
+  }
+}
