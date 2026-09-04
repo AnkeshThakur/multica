@@ -134,6 +134,16 @@ export interface WorkspaceTeardownPreview {
   reason: string | null;
   deleteResources: WorkspaceTeardownResource[];
   retainedResources: WorkspaceTeardownResource[];
+  latestOperation: {
+    operationId: string;
+    workspaceId: string;
+    slug: string;
+    status: "queued" | "running" | "failed" | "succeeded";
+    retainedUntil: string;
+    completedSteps: string[];
+    retryCount: number;
+    lastError: string | null;
+  } | null;
 }
 
 export type SortColumn =

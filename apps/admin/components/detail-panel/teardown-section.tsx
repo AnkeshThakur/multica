@@ -41,7 +41,10 @@ export function TeardownSection({ workspaceId }: { workspaceId: string }) {
   const [confirmation, setConfirmation] = useState("");
   const [operation, setOperation] = useState<GandalfTeardownResult | null>(null);
   const planText = useMemo(() => (preview.data ? teardownPlanText(preview.data) : ""), [preview.data]);
-  const operationStatus = useWorkspaceTeardownOperation(workspaceId, operation?.operationId ?? null);
+  const operationStatus = useWorkspaceTeardownOperation(
+    workspaceId,
+    operation?.operationId ?? preview.data?.latestOperation?.operationId ?? null,
+  );
   const retry = useWorkspaceTeardownRetry(workspaceId);
 
   useEffect(() => {
@@ -63,7 +66,7 @@ export function TeardownSection({ workspaceId }: { workspaceId: string }) {
 
   const plan = preview.data;
   const canConfirm = confirmation === plan.slug && !teardown.isPending;
-  const currentOperation = operationStatus.data ?? operation;
+  const currentOperation = operationStatus.data ?? operation ?? plan.latestOperation;
 
   async function copyPlan() {
     try {

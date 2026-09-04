@@ -14,6 +14,7 @@ const plan: WorkspaceTeardownPreview = {
     { label: "LiteLLM key", detail: "agentfarm-acme" },
   ],
   retainedResources: [{ label: "S3 scratchpad objects", detail: "Not deleted: agent-scratchpad/acme/" }],
+  latestOperation: null,
 };
 
 describe("teardownPlanText", () => {

@@ -63,6 +63,26 @@ export async function getWorkspaceTeardownOperation(operationId: string, retry =
   return parseTeardownResult(body);
 }
 
+/** Returns the workspace's latest durable operation so the UI can recover after remounting. */
+export async function getLatestWorkspaceTeardownOperation(workspaceId: string): Promise<GandalfTeardownResult | null> {
+  const base = process.env.GANDALF_TEARDOWN_URL?.replace(/\/$/, "");
+  const botPat = process.env.BOT_PAT;
+  if (!base || !botPat) return null;
+  const res = await fetch(`${base}/internal/workspace-teardowns?workspaceId=${encodeURIComponent(workspaceId)}`, {
+    headers: { Authorization: `Bearer ${botPat}` },
+    cache: "no-store",
+  });
+  if (res.status === 404) return null;
+  const body: unknown = await res.json().catch(() => null);
+  if (!res.ok) {
+    const message = body && typeof body === "object" && "error" in body && typeof body.error === "string"
+      ? body.error
+      : `Workspace teardown operation failed: ${res.status}`;
+    throw new Error(message);
+  }
+  return parseTeardownResult(body);
+}
+
 function parseTeardownResult(body: unknown): GandalfTeardownResult {
   if (!body || typeof body !== "object") throw new Error("Workspace teardown returned an invalid response");
   const parsed = body as Record<string, unknown>;

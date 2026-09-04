@@ -8,12 +8,12 @@ vi.mock("@/lib/queries", () => ({
 }));
 vi.mock("@/lib/litellm", () => ({ listLiteLlmKeys: vi.fn() }));
 vi.mock("@/lib/litellm-join", () => ({ findKeyForSlug: vi.fn() }));
-vi.mock("@/lib/gandalf", () => ({ requestWorkspaceTeardown: vi.fn() }));
+vi.mock("@/lib/gandalf", () => ({ requestWorkspaceTeardown: vi.fn(), getLatestWorkspaceTeardownOperation: vi.fn() }));
 
 const { getWorkspaceMetadata, getWorkspaceMembers, getWorkspaceTeardownCounts } = await import("@/lib/queries");
 const { listLiteLlmKeys } = await import("@/lib/litellm");
 const { findKeyForSlug } = await import("@/lib/litellm-join");
-const { requestWorkspaceTeardown } = await import("@/lib/gandalf");
+const { requestWorkspaceTeardown, getLatestWorkspaceTeardownOperation } = await import("@/lib/gandalf");
 const { GET, POST } = await import("./route");
 
 const params = { params: Promise.resolve({ id: "workspace-1" }) };
@@ -46,6 +46,7 @@ describe("workspace teardown route", () => {
     vi.mocked(getWorkspaceTeardownCounts).mockResolvedValue([]);
     vi.mocked(listLiteLlmKeys).mockResolvedValue([]);
     vi.mocked(findKeyForSlug).mockReturnValue(null);
+    vi.mocked(getLatestWorkspaceTeardownOperation).mockResolvedValue(null);
   });
 
   it("shows a non-owner workspace as non-deletable", async () => {
@@ -79,5 +80,25 @@ describe("workspace teardown route", () => {
     expect(body.retainedResources).not.toEqual(expect.arrayContaining([
       expect.objectContaining({ label: "Runner home PVC / EFS data" }),
     ]));
+    expect(body.latestOperation).toBeNull();
+  });
+
+  it("includes the latest teardown operation so the UI can recover after remount", async () => {
+    vi.mocked(getLatestWorkspaceTeardownOperation).mockResolvedValue({
+      operationId: "teardown-1",
+      workspaceId: "workspace-1",
+      slug: "acme",
+      status: "failed",
+      retainedUntil: "2026-09-04T00:00:00.000Z",
+      completedSteps: [],
+      retryCount: 1,
+      lastError: "failed",
+    });
+
+    const response = await GET(new NextRequest("http://localhost"), params);
+    const body = await response.json();
+
+    expect(body.latestOperation).toMatchObject({ operationId: "teardown-1", status: "failed" });
+    expect(getLatestWorkspaceTeardownOperation).toHaveBeenCalledWith("workspace-1");
   });
 });

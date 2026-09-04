@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getWorkspaceTeardownOperation, requestWorkspaceTeardown } from "@/lib/gandalf";
+import { getLatestWorkspaceTeardownOperation, getWorkspaceTeardownOperation, requestWorkspaceTeardown } from "@/lib/gandalf";
 import { findKeyForSlug } from "@/lib/litellm-join";
 import { listLiteLlmKeys } from "@/lib/litellm";
 import { getWorkspaceMembers, getWorkspaceMetadata, getWorkspaceTeardownCounts } from "@/lib/queries";
@@ -48,6 +48,7 @@ async function preview(id: string): Promise<WorkspaceTeardownPreview | null> {
     retainedResources: [
       { label: "S3 scratchpad objects", detail: `Not deleted: agent-scratchpad/${metadata.slug}/` },
     ],
+    latestOperation: null,
   };
 }
 
@@ -60,9 +61,12 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
       if (operation.workspaceId !== id) return NextResponse.json({ error: "Workspace teardown operation not found" }, { status: 404 });
       return NextResponse.json(operation);
     }
-    const result = await preview(id);
+    const [result, latestOperation] = await Promise.all([
+      preview(id),
+      getLatestWorkspaceTeardownOperation(id),
+    ]);
     if (!result) return NextResponse.json({ error: "Workspace not found" }, { status: 404 });
-    return NextResponse.json(result);
+    return NextResponse.json({ ...result, latestOperation });
   } catch (error) {
     console.error("[admin] GET workspace teardown preview failed", error);
     return NextResponse.json({ error: "Failed to build workspace teardown preview" }, { status: 500 });
