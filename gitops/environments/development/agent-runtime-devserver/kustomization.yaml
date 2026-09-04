@@ -18,7 +18,7 @@ resources:
 images:
   - name: ghcr.io/g2crowd/agentrunner-runtime-prod
     newName: ghcr.io/g2crowd/agentrunner-runtime-dev
-    newTag: "db73b64d"
+    newTag: "5d49cb06"
   - name: ghcr.io/g2crowd/agentfarm-feedback-prod
     newName: ghcr.io/g2crowd/agentfarm-feedback-dev
     newTag: "db73b64d"
