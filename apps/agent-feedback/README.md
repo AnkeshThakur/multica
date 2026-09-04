@@ -13,8 +13,12 @@ pass.
 - AgentFarm instructions are never changed by this project.
 - Production credentials, MCP configuration, and runtime homes never enter eval
   containers.
-- The ledger stores redacted evidence and hashes; raw transcripts are optional and
-  disabled by default.
+- The ledger stores redacted evidence and hashes. Task evidence is a bounded
+  lifecycle projection (outcome, safe categories, timing, retry signals, and
+  runtime/model identity), never raw prompts, results, errors, or transcripts.
+- Historical signals identify patterns only. A proposal must be qualified with
+  a separate fixed, reviewed eval manifest; the analyzer cannot use production
+  task text to invent the cases it is judged against.
 - Results are external-eval evidence, not proof of exact production runtime parity.
 
 ## Status
@@ -56,14 +60,13 @@ entry can contain:
 }
 ```
 
-The first deployment also requires a dedicated feedback token at
-`/agentfarm/development/agent-feedback/<slug>/MULTICA_TOKEN`. Its
-`agent-feedback-reader` ExternalSecret imports only that token. If it is absent
-or empty, the collection container logs the failed prerequisite and exits before
-calling the collector. It never falls back to the runner's broad secret tree.
-The token is not stored in the runner registry; its single accessible workspace
-is discovered and validated by the collector. The base CronJob schedule is
-`17 2 * * *` and the collection bound defaults to 20 tasks per agent.
+The CronJob inherits the namespace's runner secret references. It requires the
+runner's `MULTICA_PAT` (mapped in-process to `MULTICA_TOKEN` for the standalone
+CLI); if it is absent or empty, the collection container logs the failed
+prerequisite and exits before calling the collector. The token is not stored in
+the runner registry. The workspace is selected by the runner's `WORKSPACE_SLUG`
+and validated by the collector. The base CronJob schedule is `17 2 * * *` and
+the collection bound defaults to 20 tasks per agent.
 
 Persistent state uses an EBS-backed `auto-ebs-sc` PVC; EFS/RWX must not be
 substituted because SQLite WAL and advisory locks are unsafe there. Evaluation

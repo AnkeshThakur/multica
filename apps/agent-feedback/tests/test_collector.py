@@ -16,7 +16,15 @@ class FakeMultica:
     def __init__(self) -> None:
         self.tasks = [
             {"id": "old", "updatedAt": "2026-01-01T00:00:00Z", "status": "done"},
-            {"id": "recent", "updatedAt": "2026-01-03T00:00:00Z", "status": "failed", "messages": [{"content": "secret transcript"}]},
+            {
+                "id": "recent",
+                "updatedAt": "2026-01-03T00:00:00Z",
+                "status": "failed",
+                "failureReason": "runtime_recovery",
+                "messages": [{"content": "secret transcript"}],
+                "triggerSummary": "customer-specific task detail",
+                "error": "private provider output",
+            },
             {"id": "middle", "updatedAt": "2026-01-02T00:00:00Z", "status": "done"},
         ]
 
@@ -24,7 +32,7 @@ class FakeMultica:
         return [{"id": "a1"}, {"id": "archived", "archived": True}]
 
     def get_agent(self, agent_id):
-        return {"id": agent_id, "instructions": "Do useful work", "apiToken": "not-stored"}
+        return {"id": agent_id, "name": "Engineer", "provider": "claude", "model": "claude-sonnet", "instructions": "Do useful work", "apiToken": "not-stored"}
 
     def list_tasks(self, agent_id):
         return list(self.tasks)
@@ -47,7 +55,16 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(self.state.get_cursor("agent-tasks:ankesh-thakur:a1"), "2026-01-03T00:00:00Z")
         evidence_text = "\n".join(path.read_text() for path in (self.state.root / "evidence").glob("*.json"))
         self.assertNotIn("secret transcript", evidence_text)
-        self.assertIn("[OMITTED]", evidence_text)
+        self.assertNotIn("customer-specific task detail", evidence_text)
+        self.assertNotIn("private provider output", evidence_text)
+        evidence = next(json.loads(path.read_text()) for path in (self.state.root / "evidence").glob("*.json") if "recent" in path.read_text())
+        self.assertEqual(evidence["source"], "multica.agent.tasks")
+        self.assertEqual(evidence["workspace_id"], "ankesh-thakur")
+        self.assertEqual(evidence["redaction_version"], 2)
+        self.assertEqual(evidence["analysis"]["agent"], {"name": "Engineer", "provider": "claude", "model": "claude-sonnet"})
+        self.assertEqual(evidence["analysis"]["outcome"], "failure")
+        self.assertEqual(evidence["analysis"]["labels"]["failure_reason"], "runtime_recovery")
+        self.assertTrue(evidence["analysis"]["signals"]["trigger_summary_present"])
 
     def test_multica_wrapper_adds_read_only_json_and_workspace_flags(self) -> None:
         commands = []

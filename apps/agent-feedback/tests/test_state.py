@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 from agent_feedback.config import StateRootError, default_state_root, validate_state_root
-from agent_feedback.state import AlreadyRunning, StateStore, redact, sha256_json
+from agent_feedback.state import AlreadyRunning, StateStore, analyzer_agent_context, analyzer_task_evidence, redact, sha256_json
 
 
 class StateTests(unittest.TestCase):
@@ -59,6 +59,56 @@ class StateTests(unittest.TestCase):
         self.assertEqual(value["token"], "[REDACTED]")
         self.assertEqual(value["messages"], "[OMITTED]")
         self.assertEqual(value["note"], "[REDACTED]")
+
+    def test_analyzer_evidence_is_bounded_lifecycle_metadata(self) -> None:
+        context = analyzer_agent_context(
+            {
+                "name": "Engineer",
+                "provider": "claude",
+                "modelId": "claude-sonnet-4",
+                "instructions": "This must not enter analyzer context",
+                "mcpConfig": {"token": "also-not-analyzer-context"},
+            }
+        )
+        evidence = analyzer_task_evidence(
+            {
+                "status": "completed",
+                "kind": "issue",
+                "attempt": 2,
+                "maxAttempts": 3,
+                "startedAt": "2026-09-04T10:00:00Z",
+                "completedAt": "2026-09-04T10:01:15Z",
+                "triggerSummary": "private task prompt",
+                "result": "private result",
+                "error": "private error",
+                "description": "private description",
+            },
+            agent_context=context,
+        )
+        self.assertEqual(context, {"name": "Engineer", "provider": "claude", "model": "claude-sonnet-4"})
+        self.assertEqual(evidence["outcome"], "success")
+        self.assertEqual(evidence["labels"], {"status": "completed", "kind": "issue"})
+        self.assertEqual(evidence["signals"]["run_duration_seconds"], 75)
+        self.assertTrue(evidence["signals"]["trigger_summary_present"])
+        self.assertTrue(evidence["signals"]["result_present"])
+        self.assertTrue(evidence["signals"]["error_present"])
+        self.assertNotIn("private", json.dumps(evidence))
+
+    def test_analyzer_evidence_requires_known_instruction_revision_for_causal_use(self) -> None:
+        context = analyzer_agent_context({"updatedAt": "2026-09-04T09:00:00Z"})
+        eligible = analyzer_task_evidence({"startedAt": "2026-09-04T10:00:00Z"}, agent_context=context)
+        ineligible = analyzer_task_evidence({"startedAt": "2026-09-04T08:00:00Z"}, agent_context=context)
+        self.assertEqual(eligible["instruction_attribution"], "verified_current_revision")
+        self.assertEqual(ineligible["instruction_attribution"], "unknown_revision")
+
+    def test_analyzer_evidence_rejects_free_form_labels_and_invalid_times(self) -> None:
+        evidence = analyzer_task_evidence(
+            {"status": "failed\nprivate", "failureReason": "provider_timeout", "startedAt": "not-a-time", "attempt": -1}
+        )
+        self.assertEqual(evidence["outcome"], "failure")
+        self.assertEqual(evidence["labels"], {"failure_reason": "provider_timeout"})
+        self.assertEqual(evidence["timestamps"], {})
+        self.assertNotIn("attempt", evidence["signals"])
 
     @unittest.skipIf(os.name == "nt", "flock is not available on Windows")
     def test_single_writer_lock_is_advisory_and_nonblocking(self) -> None:
