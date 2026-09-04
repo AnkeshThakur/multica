@@ -448,7 +448,7 @@ TS
 #   ~/.git-ai/bin/git-ai  → /usr/local/bin/git-ai  (canonical user-path symlink)
 #   ~/.git-ai/bin/git     → /usr/local/bin/git-ai  (PATH-based git interception)
 #   ~/.git-ai/bin/git-og  → /usr/bin/git            (real git for git-ai internals)
-#   ~/.git-ai/config.json (git_path + feature_flags; skipped if already present)
+#   ~/.git-ai/config.json (native Git-notes mode with all outbound telemetry disabled)
 # Then registers Claude Code PreToolUse/PostToolUse hooks so agent commits are
 # attributed in refs/notes/ai. Idempotent across pod restarts.
 git_ai_bin="${HOME}/.git-ai/bin"
@@ -460,6 +460,20 @@ if [ ! -f "${HOME}/.git-ai/config.json" ]; then
   printf '{\n  "git_path": "/usr/bin/git",\n  "feature_flags": {"async_mode": true}\n}\n' \
     > "${HOME}/.git-ai/config.json"
 fi
+git_ai_config_tmp="$(mktemp)"
+jq '
+  .telemetry_oss = "off"
+  | .disable_version_checks = true
+  | .disable_auto_updates = true
+  | .prompt_storage = "notes"
+  | .notes_backend = ((.notes_backend // {}) + {kind: "git_notes"})
+  | .feature_flags = ((.feature_flags // {}) + {
+      daemon_log_upload: false,
+      transcript_streaming: false,
+      transcript_sweep: false
+    })
+' "${HOME}/.git-ai/config.json" > "${git_ai_config_tmp}" \
+  && mv "${git_ai_config_tmp}" "${HOME}/.git-ai/config.json"
 git-ai install-hooks 2>/dev/null \
   || echo "entrypoint: WARNING git-ai install-hooks failed — AI attribution hooks may not be active" >&2
 
