@@ -21,7 +21,7 @@ images:
     newTag: "4922461e"
   - name: ghcr.io/g2crowd/agentfarm-feedback-prod
     newName: ghcr.io/g2crowd/agentfarm-feedback-dev
-    newTag: "5d49cb06"
+    newTag: "4922461e"
 patches:
   # Repoint both the per-workspace (dataFrom/0, PLACEHOLDER kept for the appset)
   # and the shared (dataFrom/1) secret sweeps to the dev-server subtree. The
