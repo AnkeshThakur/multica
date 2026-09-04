@@ -11,20 +11,20 @@ export interface GandalfTeardownResult {
   lastError: string | null;
 }
 
-/** Calls Gandalf's internal control-plane; this path never exposes its token to the browser. */
+/** Calls Gandalf's internal control-plane; the existing bot PAT never reaches the browser. */
 export async function requestWorkspaceTeardown(
   workspaceId: string,
   slug: string,
 ): Promise<GandalfTeardownResult> {
   const base = process.env.GANDALF_TEARDOWN_URL?.replace(/\/$/, "");
-  const token = process.env.WORKSPACE_TEARDOWN_TOKEN;
-  if (!base || !token) {
+  const botPat = process.env.BOT_PAT;
+  if (!base || !botPat) {
     throw new Error("Workspace teardown is not configured");
   }
   const res = await fetch(`${base}/internal/workspace-teardowns`, {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${token}`,
+      Authorization: `Bearer ${botPat}`,
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ workspaceId, slug }),
@@ -46,11 +46,11 @@ export async function requestWorkspaceTeardown(
 
 export async function getWorkspaceTeardownOperation(operationId: string, retry = false): Promise<GandalfTeardownResult> {
   const base = process.env.GANDALF_TEARDOWN_URL?.replace(/\/$/, "");
-  const token = process.env.WORKSPACE_TEARDOWN_TOKEN;
-  if (!base || !token) throw new Error("Workspace teardown is not configured");
+  const botPat = process.env.BOT_PAT;
+  if (!base || !botPat) throw new Error("Workspace teardown is not configured");
   const res = await fetch(`${base}/internal/workspace-teardowns/${operationId}${retry ? "/retry" : ""}`, {
     method: retry ? "POST" : "GET",
-    headers: { Authorization: `Bearer ${token}` },
+    headers: { Authorization: `Bearer ${botPat}` },
     cache: "no-store",
   });
   const body: unknown = await res.json().catch(() => null);

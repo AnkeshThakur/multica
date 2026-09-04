@@ -11,7 +11,7 @@ const RUNNER_SECRET_PREFIX = process.env.AGENTRUNNER_SECRET_PREFIX || "/agentfar
 const RUNNER_APPLICATION_PREFIX = process.env.AGENTRUNNER_APPLICATION_PREFIX || "agentrunner";
 
 function eligibility(members: Awaited<ReturnType<typeof getWorkspaceMembers>>): { deletable: boolean; reason: string | null } {
-  if (!process.env.GANDALF_TEARDOWN_URL || !process.env.WORKSPACE_TEARDOWN_TOKEN) {
+  if (!process.env.GANDALF_TEARDOWN_URL || !process.env.BOT_PAT) {
     return { deletable: false, reason: "Workspace teardown control-plane is not configured" };
   }
   const bot = members.find((member) => member.email.toLowerCase() === BOT_EMAIL);

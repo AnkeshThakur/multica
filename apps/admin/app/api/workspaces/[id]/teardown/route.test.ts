@@ -30,7 +30,6 @@ describe("workspace teardown route", () => {
     vi.clearAllMocks();
     vi.stubEnv("BOT_PAT", "bot-pat");
     vi.stubEnv("GANDALF_TEARDOWN_URL", "http://gandalf.internal:3001");
-    vi.stubEnv("WORKSPACE_TEARDOWN_TOKEN", "control-token");
     vi.mocked(getWorkspaceMetadata).mockResolvedValue({
       id: "workspace-1",
       name: "Acme Engineering",
