@@ -1,0 +1,21 @@
+gitops/base/agent-feedback/configmap.yaml
+  s_5137b0766bdb72::t_2c8fb6468e4f29 8-9
+gitops/base/agent-feedback/cronjob-agent-feedback.yaml
+  s_5137b0766bdb72::t_03819601af7dc5 82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "6c8db4aa1c97ada44faeab7453dc3baeb1ceb4ca",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
