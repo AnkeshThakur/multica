@@ -1,0 +1,25 @@
+apps/agent-feedback/src/agent_feedback/scheduler.py
+  s_5137b0766bdb72::t_9af74ef08ca944 91-103,143,148-149,152,158-164
+gitops/base/agent-feedback/cronjob-agent-feedback.yaml
+  s_5137b0766bdb72::t_9af74ef08ca944 85
+apps/agent-feedback/tests/test_scheduler.py
+  s_5137b0766bdb72::t_9af74ef08ca944 75-87
+gitops/base/agent-feedback/configmap.yaml
+  s_5137b0766bdb72::t_9af74ef08ca944 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "5c98436de3d3430ea3c93d652a999d49829457b2",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
