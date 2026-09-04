@@ -85,10 +85,10 @@ FROM debian:bookworm-slim AS runtime
 ARG NODE_VERSION
 ARG UID=1000
 ARG GID=1000
-ARG CLAUDE_CODE_VERSION=latest
-ARG CODEX_VERSION=latest
-ARG OPENCODE_VERSION=latest
-ARG PI_VERSION=latest
+ARG CLAUDE_CODE_VERSION=2.1.236
+ARG CODEX_VERSION=0.150.1
+ARG OPENCODE_VERSION=1.18.23
+ARG PI_VERSION=0.84.3
 # HERMES_REF is the upstream calver release tag (e.g. v2026.7.20) we install
 # against. The companion HERMES_COMMIT is the *commit SHA* that tag resolves
 # to (after annotated-tag peeling — `git ls-remote ... refs/tags/<tag>` shows
@@ -155,10 +155,8 @@ RUN apt-get update \
       acli${ACLI_VERSION:+=${ACLI_VERSION}} \
  && rm -rf /var/lib/apt/lists/*
 
-# Pin each npm-distributed agent CLI. `latest` is acceptable as a build-arg
-# default (the bake invocation should pass an explicit version for prod
-# rebuilds) — there's no signed-image fingerprint check yet, so semver isn't
-# load-bearing for reproducibility, just for human readability.
+# Pin each npm-distributed agent CLI to its current stable release. Override
+# these build args explicitly when intentionally upgrading a production image.
 RUN npm install -g \
       @anthropic-ai/claude-code@${CLAUDE_CODE_VERSION} \
       @openai/codex@${CODEX_VERSION} \

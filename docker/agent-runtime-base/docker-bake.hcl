@@ -38,10 +38,10 @@ variable "GO_VERSION"          { default = "1.26.6" }
 // not override this, so the default is what ships.
 variable "MULTICA_VERSION"     { default = "0.4.38" }
 variable "MULTICA_COMMIT"      { default = "unknown" }
-variable "CLAUDE_CODE_VERSION" { default = "latest" }
-variable "CODEX_VERSION"       { default = "latest" }
-variable "OPENCODE_VERSION"    { default = "latest" }
-variable "PI_VERSION"          { default = "latest" }
+variable "CLAUDE_CODE_VERSION" { default = "2.1.236" }
+variable "CODEX_VERSION"       { default = "0.150.1" }
+variable "OPENCODE_VERSION"    { default = "1.18.23" }
+variable "PI_VERSION"          { default = "0.84.3" }
 // Pinned to an upstream calver release tag (vYYYY.M.D) + the commit SHA
 // that tag resolves to (peeled, i.e. what `git rev-parse HEAD` returns
 // after `git clone --branch <tag>`). The Dockerfile verifies they match
