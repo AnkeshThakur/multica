@@ -1,0 +1,23 @@
+Dockerfile.agent-feedback
+  s_5137b0766bdb72::t_885b1ea5dd2880 19,21-30
+gitops/base/agent-feedback/cronjob-agent-feedback.yaml
+  s_5137b0766bdb72::t_23c66d5fc12b49 78-80,87-89
+  s_5137b0766bdb72::t_a7332e68fe60e4 86,102-103
+  s_5137b0766bdb72::t_885b1ea5dd2880 90-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "2c7b1349811faaa1529849d75942cf943905f06b",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
