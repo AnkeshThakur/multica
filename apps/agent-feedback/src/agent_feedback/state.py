@@ -34,6 +34,30 @@ _ARTIFACT_KINDS = frozenset({"snapshots", "evidence", "evals", "proposals"})
 _SECRET_KEY = re.compile(r"(?:api[_-]?key|authorization|credential|password|secret|token)", re.I)
 _CONTENT_KEY = re.compile(r"(?:content|conversation|input|log|message|output|prompt|reasoning|transcript)", re.I)
 _BEARER = re.compile(r"\b(?:bearer|basic)\s+[A-Za-z0-9._~+/=-]+", re.I)
+# Analyzer labels are identifiers, not free-form text. In particular, allowing
+# whitespace here would make an arbitrary error/status string persistable.
+_SAFE_LABEL = re.compile(r"[A-Za-z0-9][A-Za-z0-9._:/+-]{0,79}")
+_ISO_TIMESTAMP = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})")
+_ANALYZER_AGENT_FIELDS = {
+    "name": ("name", "display_name", "displayName"),
+    "provider": ("provider", "runtime_provider", "runtimeProvider"),
+    "runtime": ("runtime", "runtime_type", "runtimeType"),
+    "model": ("model", "model_id", "modelId"),
+    "agent_type": ("agent_type", "agentType", "type"),
+}
+_ANALYZER_TASK_LABEL_FIELDS = {
+    "status": ("status",),
+    "failure_reason": ("failure_reason", "failureReason"),
+    "kind": ("kind", "task_type", "taskType", "type"),
+    "priority": ("priority",),
+}
+_ANALYZER_TIMESTAMP_FIELDS = {
+    "created_at": ("created_at", "createdAt"),
+    "dispatched_at": ("dispatched_at", "dispatchedAt"),
+    "started_at": ("started_at", "startedAt"),
+    "completed_at": ("completed_at", "completedAt"),
+    "updated_at": ("updated_at", "updatedAt"),
+}
 
 
 def canonical_json(value: Any) -> bytes:
@@ -71,6 +95,145 @@ def redact(value: Any, *, drop_content: bool = False) -> Any:
     if isinstance(value, str):
         return _BEARER.sub("[REDACTED]", value)
     return value
+
+
+def analyzer_agent_context(configuration: Any) -> dict[str, str]:
+    """Return the small, non-secret agent identity needed to group outcomes.
+
+    The full redacted configuration remains in its immutable snapshot.  This
+    projection intentionally avoids passing arbitrary configuration text (such
+    as instructions, MCP settings, or provider options) to a future analyzer.
+    """
+    if not isinstance(configuration, dict):
+        return {}
+    result: dict[str, str] = {}
+    for output_key, input_keys in _ANALYZER_AGENT_FIELDS.items():
+        value = _first(configuration, input_keys)
+        safe_value = _safe_label(value)
+        if safe_value is not None:
+            result[output_key] = safe_value
+    updated_at = _safe_timestamp(_first(configuration, ("updated_at", "updatedAt")))
+    if updated_at is not None:
+        # This is the configuration revision time reported by AgentFarm, not
+        # the later time at which the feedback collector happened to observe it.
+        result["configuration_updated_at"] = updated_at
+    return result
+
+
+def analyzer_task_evidence(task: Any, *, agent_context: dict[str, str] | None = None) -> dict[str, Any]:
+    """Project a task into the bounded, redacted contract used for analysis.
+
+    Historical task text is deliberately not an analyzer input.  It is both
+    privacy-sensitive and unsuitable as a self-authored eval suite.  The
+    analyzer receives reproducible lifecycle signals; fixed, reviewed eval
+    cases are supplied separately before a proposal can be qualified.
+    """
+    if not isinstance(task, dict):
+        return {"schema_version": 1, "outcome": "unknown", "signals": {}}
+
+    labels = {
+        output_key: safe_value
+        for output_key, input_keys in _ANALYZER_TASK_LABEL_FIELDS.items()
+        if (safe_value := _safe_label(_first(task, input_keys))) is not None
+    }
+    timestamps = {
+        output_key: timestamp
+        for output_key, input_keys in _ANALYZER_TIMESTAMP_FIELDS.items()
+        if (timestamp := _safe_timestamp(_first(task, input_keys))) is not None
+    }
+    attempts = _safe_integer(_first(task, ("attempt", "attempts", "retry_count", "retryCount")))
+    max_attempts = _safe_integer(_first(task, ("max_attempts", "maxAttempts")))
+    signals: dict[str, Any] = {
+        "trigger_summary_present": _present(task, ("trigger_summary", "triggerSummary")),
+        "result_present": _present(task, ("result",)),
+        "error_present": _present(task, ("error", "error_message", "errorMessage")),
+    }
+    if attempts is not None:
+        signals["attempt"] = attempts
+    if max_attempts is not None:
+        signals["max_attempts"] = max_attempts
+    duration_seconds = _duration_seconds(timestamps.get("started_at"), timestamps.get("completed_at"))
+    if duration_seconds is not None:
+        signals["run_duration_seconds"] = duration_seconds
+
+    status = labels.get("status", "")
+    failure_reason = labels.get("failure_reason")
+    if failure_reason or status.lower() in {"failed", "failure", "cancelled", "canceled", "timed_out", "timeout"}:
+        outcome = "failure"
+    elif status.lower() in {"completed", "complete", "done", "succeeded", "success"}:
+        outcome = "success"
+    elif status:
+        outcome = "incomplete"
+    else:
+        outcome = "unknown"
+    configuration_updated_at = (agent_context or {}).get("configuration_updated_at")
+    started_at = timestamps.get("started_at")
+    # A configuration fetched after a task is not evidence it governed that
+    # task.  Only retain a causal eligibility marker when the API's current
+    # configuration revision predates the task start; otherwise an analyzer
+    # must treat this record as hypothesis-only evidence.
+    attribution = (
+        "verified_current_revision"
+        if configuration_updated_at is not None and started_at is not None and configuration_updated_at <= started_at
+        else "unknown_revision"
+    )
+    return {
+        "schema_version": 1,
+        "agent": dict(agent_context or {}),
+        "instruction_attribution": attribution,
+        "outcome": outcome,
+        "labels": labels,
+        "timestamps": timestamps,
+        "signals": signals,
+    }
+
+
+def _first(record: dict[str, Any], keys: tuple[str, ...]) -> Any:
+    for key in keys:
+        if key in record:
+            return record[key]
+    return None
+
+
+def _safe_label(value: Any) -> str | None:
+    if value is None:
+        return None
+    text = str(value).strip()
+    return text if _SAFE_LABEL.fullmatch(text) else None
+
+
+def _safe_timestamp(value: Any) -> str | None:
+    if not isinstance(value, str):
+        return None
+    text = value.strip()
+    return text if _ISO_TIMESTAMP.fullmatch(text) else None
+
+
+def _safe_integer(value: Any) -> int | None:
+    if isinstance(value, bool):
+        return None
+    try:
+        result = int(value)
+    except (TypeError, ValueError):
+        return None
+    return result if 0 <= result <= 1_000_000 else None
+
+
+def _present(record: dict[str, Any], keys: tuple[str, ...]) -> bool:
+    value = _first(record, keys)
+    return value is not None and value != "" and value != [] and value != {}
+
+
+def _duration_seconds(started_at: str | None, completed_at: str | None) -> int | None:
+    if not started_at or not completed_at:
+        return None
+    try:
+        start = dt.datetime.fromisoformat(started_at.replace("Z", "+00:00"))
+        end = dt.datetime.fromisoformat(completed_at.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    seconds = int((end - start).total_seconds())
+    return seconds if 0 <= seconds <= 31_536_000 else None
 
 
 class StateStore:
@@ -231,7 +394,16 @@ class StateStore:
             inserted = connection.total_changes > before
         return snapshot_hash, inserted
 
-    def record_task(self, agent_id: str, task_id: str, task: Any, snapshot_hash: str) -> tuple[bool, str]:
+    def record_task(
+        self,
+        agent_id: str,
+        task_id: str,
+        task: Any,
+        snapshot_hash: str,
+        *,
+        agent_context: dict[str, str] | None = None,
+        workspace_id: str | None = None,
+    ) -> tuple[bool, str]:
         """Record a changed task once and return ``(new_or_changed, evidence_hash)``."""
         task_hash = sha256_json(task)
         with self._connect() as connection:
@@ -240,14 +412,24 @@ class StateStore:
             ).fetchone()
             if prior and prior["task_hash"] == task_hash:
                 return False, str(prior["evidence_hash"])
+        workspace = _safe_label(workspace_id)
         evidence_hash, _ = self.write_artifact(
             "evidence",
             {
+                "collected_at": utc_now(),
+                "source": "multica.agent.tasks",
+                "redaction_version": 2,
+                "workspace_id": workspace,
                 "agent_id": agent_id,
                 "task_id": task_id,
                 "task_hash": task_hash,
                 "snapshot_hash": snapshot_hash,
-                "task": redact(task, drop_content=True),
+                # Never persist the unbounded task payload here.  Its text can
+                # contain issue/customer data and cannot legitimately become a
+                # self-authored evaluation corpus.  The projection is enough to
+                # detect recurring outcome regressions and select a reviewed
+                # external eval suite later.
+                "analysis": analyzer_task_evidence(task, agent_context=agent_context),
             },
         )
         now = utc_now()

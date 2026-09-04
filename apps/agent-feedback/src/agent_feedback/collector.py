@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Any, Iterable
 
 from .multica import MulticaClient
-from .state import StateStore
+from .state import StateStore, analyzer_agent_context
 
 
 @dataclass(frozen=True)
@@ -38,6 +38,7 @@ class Collector:
                 agent_id = _identifier(agent, "agent")
                 configuration = self.client.get_agent(agent_id)
                 snapshot_hash, added = self.state.record_snapshot(agent_id, configuration)
+                agent_context = analyzer_agent_context(configuration)
                 agents_seen += 1
                 snapshots_added += int(added)
 
@@ -47,7 +48,14 @@ class Collector:
                 newest_marker: str | None = None
                 for task in sample:
                     task_id = _identifier(task, "task")
-                    recorded, _ = self.state.record_task(agent_id, task_id, task, snapshot_hash)
+                    recorded, _ = self.state.record_task(
+                        agent_id,
+                        task_id,
+                        task,
+                        snapshot_hash,
+                        agent_context=agent_context,
+                        workspace_id=self.client.workspace_id,
+                    )
                     tasks_recorded += int(recorded)
                     marker = _task_marker(task)
                     if marker and (newest_marker is None or marker > newest_marker):
