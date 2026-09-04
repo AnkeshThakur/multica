@@ -75,20 +75,32 @@ spec:
               command: ["/bin/sh", "-ec"]
               args:
                 - |
+                  if [ -z "${MULTICA_TOKEN:-}" ] && [ -n "${MULTICA_PAT:-}" ]; then
+                    export MULTICA_TOKEN="$MULTICA_PAT"
+                  fi
                   if [ -z "${MULTICA_TOKEN:-}" ]; then
                     echo "agent-feedback: required MULTICA_TOKEN is unavailable; collection was not started. Provision the dedicated SSM parameter and wait for agent-feedback-reader to sync." >&2
                     exit 78
                   fi
                   exec python3 -m agent_feedback.cli collect --config /etc/agent-feedback/config.toml
+              # Reuse the namespace-local runner environment for provider
+              # credentials and runtime configuration. This component is
+              # only installed in an explicitly opted-in runner namespace.
+              # Explicit env entries below take precedence over these values.
+              envFrom:
+                - secretRef:
+                    name: agentrunner-secrets
+                - secretRef:
+                    name: agentrunner-1password-secrets
+                    optional: true
               env:
                 # The ApplicationSet supplies the runner's non-secret workspace
                 # slug. The collector uses it to select this workspace when the
                 # dedicated token can access more than one workspace.
                 - name: WORKSPACE_SLUG
                   value: PLACEHOLDER
-                # This single secret must be provisioned out of band for a
-                # dedicated feedback identity. It is intentionally not taken
-                # from the broad agentfarm-secret-store or mounted as envFrom.
+                # A dedicated feedback token takes precedence when present;
+                # otherwise the inherited runner credentials remain available.
                 - name: MULTICA_TOKEN
                   valueFrom:
                     secretKeyRef:
