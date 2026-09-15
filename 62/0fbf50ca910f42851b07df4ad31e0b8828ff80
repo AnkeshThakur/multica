@@ -1,0 +1,27 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_81ca1c6507c878::t_8aae2e8fb69ff7 316
+docker/agent-runtime-base/Dockerfile
+  s_81ca1c6507c878::t_8aae2e8fb69ff7 271-273,292,310
+scripts/migrate-claude-runtime-agents-to-codex.sh
+  s_81ca1c6507c878::t_c01e6f1ef79c6c 1-16,20,22-31,38-42,44,46-49,51,53-104,106-110,112-137,167-170
+  s_81ca1c6507c878::t_430aacaeba85b1 21,35-37,45,52,105,111
+  s_81ca1c6507c878::t_6f16a769d82372 17-19,32-34,43,50,138-166
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_81ca1c6507c878::t_8aae2e8fb69ff7 8,99-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "620fbf50ca910f42851b07df4ad31e0b8828ff80",
+  "prompts": {},
+  "sessions": {
+    "s_81ca1c6507c878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a381-346d-78a3-974a-6131e68a0435",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}
