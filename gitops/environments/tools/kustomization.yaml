@@ -39,6 +39,6 @@ images:
   - name: ghcr.io/g2crowd/agentfarm-backend-prod
     newTag: "2da2b0b6"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
-    newTag: "ab2b109a"
+    newTag: "2da2b0b6"
   - name: ghcr.io/g2crowd/agentfarm-admin-prod
     newTag: "ab2b109a"
