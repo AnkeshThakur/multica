@@ -41,4 +41,4 @@ images:
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newTag: "12d15de3"
   - name: ghcr.io/g2crowd/agentfarm-admin-prod
-    newTag: "65807a63"
+    newTag: "12d15de3"
