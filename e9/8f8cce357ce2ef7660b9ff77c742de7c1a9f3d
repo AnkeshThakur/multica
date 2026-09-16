@@ -1,0 +1,34 @@
+apps/admin/lib/hooks.ts
+  s_81991ac9157984::t_c0bfa8511a6fda 15,113-121
+  s_81991ac9157984::t_1bba027c0f12e3 122-124
+docs/onepassword-vault-setup.md
+  s_81991ac9157984::t_c0bfa8511a6fda 81-84
+apps/admin/components/detail-panel/onepassword-vault-section.tsx
+  s_81991ac9157984::t_c0bfa8511a6fda 1-48
+gitops/base/admin/deployment-admin.yaml
+  s_81991ac9157984::t_49f066e94e0043 89-93
+apps/admin/lib/gandalf.ts
+  s_81991ac9157984::t_c0bfa8511a6fda 14-51
+apps/admin/app/api/workspaces/[id]/onepassword-vault/route.test.ts
+  s_81991ac9157984::t_e4d0bdef2afb4d 1-56
+apps/admin/app/api/workspaces/[id]/onepassword-vault/route.ts
+  s_81991ac9157984::t_c0bfa8511a6fda 1-35
+apps/admin/components/detail-panel/index.tsx
+  s_81991ac9157984::t_c0bfa8511a6fda 15,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "e98f8cce357ce2ef7660b9ff77c742de7c1a9f3d",
+  "prompts": {},
+  "sessions": {
+    "s_81991ac9157984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a985-7eff-78e3-9770-ad62e2c25ea6",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
