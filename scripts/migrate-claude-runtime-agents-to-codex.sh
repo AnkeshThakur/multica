@@ -20,10 +20,10 @@ Options:
   --require-complete    Exit non-zero if any eligible Claude agent is skipped
   -h, --help            Show this help
 
-Target selection is deterministic: first an online Codex runtime on the same
-daemon as the source Claude runtime, then a unique online agentrunner Codex
-runtime, then a unique online Codex runtime. Ambiguous or missing targets are
-reported and never updated.
+Target selection is limited to managed AgentRunner Codex runtimes (their names
+contain `agentrunner-`). It chooses a unique same-daemon managed runtime first,
+then a unique managed runtime in the workspace. Ambiguous or missing targets
+are reported and never updated; a local Codex runtime is never selected.
 
 Model policy:
   Claude Haiku model  -> gpt-5.6-luna
@@ -84,7 +84,11 @@ while IFS=$'\t' read -r workspace_id workspace_slug; do
     echo "$workspace_slug: could not list agents" >&2; failures=$((failures + 1)); continue
   }
 
-  while IFS=$'\t' read -r agent_id agent_name current_model source_runtime_id agent_status; do
+  # jq @tsv represents an unset model as an empty tab-delimited field. Bash's
+  # IFS treats tabs as whitespace and collapses adjacent delimiters, which used
+  # to shift runtime_id into current_model and lose the source daemon. A unit
+  # separator is not whitespace, so empty model fields remain intact.
+  while IFS=$'\x1f' read -r agent_id agent_name current_model source_runtime_id agent_status; do
     lower_model="${current_model,,}"
     if [[ "$lower_model" == *haiku* ]]; then
       target_model="gpt-5.6-luna"
@@ -93,10 +97,9 @@ while IFS=$'\t' read -r workspace_id workspace_slug; do
     fi
 
     source_daemon_id="$(jq -r --arg id "$source_runtime_id" '.[] | select(.id == $id) | .daemon_id // ""' <<<"$runtimes")"
-    same_daemon="$(jq -r --arg daemon "$source_daemon_id" '[.[] | select(.provider == "codex" and .status == "online" and .daemon_id == $daemon) | .id] | if length == 1 then .[0] else empty end' <<<"$runtimes")"
-    runner_candidate="$(jq -r '[.[] | select(.provider == "codex" and .status == "online" and (.daemon_id | startswith("agentrunner-"))) | .id] | if length == 1 then .[0] else empty end' <<<"$runtimes")"
-    generic_candidate="$(jq -r '[.[] | select(.provider == "codex" and .status == "online") | .id] | if length == 1 then .[0] else empty end' <<<"$runtimes")"
-    target_runtime_id="${same_daemon:-${runner_candidate:-$generic_candidate}}"
+    managed_same_daemon="$(jq -r --arg daemon "$source_daemon_id" '[.[] | select(.provider == "codex" and .status == "online" and .daemon_id == $daemon and ((.name // "") | contains("agentrunner-"))) | .id] | if length == 1 then .[0] else empty end' <<<"$runtimes")"
+    managed_candidate="$(jq -r '[.[] | select(.provider == "codex" and .status == "online" and ((.name // "") | contains("agentrunner-"))) | .id] | if length == 1 then .[0] else empty end' <<<"$runtimes")"
+    target_runtime_id="${managed_same_daemon:-$managed_candidate}"
 
     if [ -z "$target_runtime_id" ]; then
       printf '%-28s %-28s %-18s %-18s %s\n' "$workspace_slug" "$agent_name" "${current_model:-<default>}" "$target_model" "SKIP: no unambiguous Codex runtime"
@@ -132,7 +135,8 @@ while IFS=$'\t' read -r workspace_id workspace_slug; do
   done < <(jq -r --argjson claude_ids "$claude_ids" '
     .[] | select(.archived_at == null)
         | select(.runtime_id as $id | $claude_ids | index($id))
-        | [.id, .name, (.model // ""), .runtime_id, (.status // "")] | @tsv
+        | [.id, .name, (.model // ""), .runtime_id, (.status // "")]
+        | map(tostring) | join("\u001f")
   ' <<<"$agents")
 
 done < <(jq -r '.[] | [.id, .slug] | @tsv' <<<"$workspaces")
