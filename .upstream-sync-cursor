@@ -1,3 +1,3 @@
 # Upstream release the fork currently sits on. Written by scripts/upstream-sync.sh.
-tag=v0.4.43
-sha=2ae2dbbb8f9ed9ffe1739ecf5abfe31a940ee50c
+tag=v0.4.44
+sha=c7f259c70a60bff30011c403fada79ab382f608a
