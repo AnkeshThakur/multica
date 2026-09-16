@@ -110,13 +110,22 @@ export function useWorkspaceTeardownRetry(workspaceId: string | null) {
   });
 }
 
+export function useWorkspaceOnePasswordVaultOptions(workspaceId: string | null) {
+  return useQuery<{ vaults: string[] }>({
+    queryKey: ["workspace-onepassword-vaults", workspaceId],
+    queryFn: () => fetchJson(`/api/workspaces/${workspaceId}/onepassword-vault`),
+    enabled: workspaceId !== null,
+  });
+}
+
 export function useWorkspaceOnePasswordVault(workspaceId: string | null) {
-  return useMutation<GandalfOnePasswordVaultResult, Error, void>({
-    mutationFn: () => {
+  return useMutation<GandalfOnePasswordVaultResult, Error, string>({
+    mutationFn: (vault) => {
       if (workspaceId === null) return Promise.reject(new Error("No workspace is selected"));
       return fetchJson(`/api/workspaces/${workspaceId}/onepassword-vault`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ vault }),
       });
     },
   });

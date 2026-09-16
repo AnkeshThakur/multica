@@ -80,10 +80,11 @@ naming a field, or you'll shadow one without any error surfacing.
 
 **Admin convenience:** AgentFarm Admin can assign an existing workspace's
 squad vault from its workspace detail panel. Configure the Admin deployment's
-`ONEPASSWORD_VAULT` environment variable to the exact squad vault name; the
-Admin server passes it to Gandalf's internal control plane, which writes the
-same tools SSM registry value described in step 1. No AWS credentials or vault
-allowlist are exposed to Gandalf or the browser.
+`ONEPASSWORD_VAULT` environment variable to a JSON array of exact squad vault
+names (for example, `["AI Platform Engineering", "Activation"]`). The Admin
+server presents these as a dropdown and passes the selected value to Gandalf's
+internal control plane, which writes the same tools SSM registry value described
+in step 1. No AWS credentials or vault allowlist are exposed to Gandalf.
 
 ## Verify
 
