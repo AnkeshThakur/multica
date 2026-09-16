@@ -1160,16 +1160,17 @@ func sameResolvedPath(a, b string) bool {
 // localCloneArgs builds the `git clone --local` invocation that seeds a fresh
 // isolated checkout from the shared bare cache.
 //
-// On Windows the clone also passes --no-hardlinks. A local clone hardlinks
-// .git/objects whenever it can, but an NTFS hard link only exists within a
-// single volume and every link shares one underlying file *and* one security
-// descriptor. Copying the objects instead keeps a cache and workdir that live
-// on different drives working, and stops a task checkout — whose tree the
-// sandbox makes writable — from re-permissioning the daemon-owned cache's
-// object files. The cost is extra disk and a slower first checkout on Windows.
+// On Linux and Windows the clone also passes --no-hardlinks. A local clone
+// hardlinks .git/objects whenever it can. Cloud runtime filesystems can deny
+// Linux hard-link creation, while on Windows an NTFS hard link only exists
+// within a single volume and every link shares one underlying file *and* one
+// security descriptor. Copying the objects keeps those checkouts compatible
+// with their filesystems and stops a task checkout — whose tree the sandbox
+// makes writable — from re-permissioning the daemon-owned cache's object
+// files. The cost is extra disk and a slower first checkout.
 func localCloneArgs(goos, barePath, checkoutPath string) []string {
 	args := []string{"clone", "--local", "--no-checkout", "--no-tags"}
-	if goos == "windows" {
+	if goos == "linux" || goos == "windows" {
 		args = append(args, "--no-hardlinks")
 	}
 	return append(args, "--origin", isolatedCacheRemoteName, barePath, checkoutPath)

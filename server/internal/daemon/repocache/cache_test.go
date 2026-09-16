@@ -1250,7 +1250,7 @@ func TestCreateWorktreeMigratesLinkedWorktreeToIsolatedMetadata(t *testing.T) {
 	}
 }
 
-func TestLocalCloneArgsOnlyDisablesHardlinksOnWindows(t *testing.T) {
+func TestLocalCloneArgsDisablesHardlinksForLinuxAndWindows(t *testing.T) {
 	t.Parallel()
 	const barePath, checkoutPath = "/cache/repo.git", "/task/repo"
 
@@ -1259,7 +1259,7 @@ func TestLocalCloneArgsOnlyDisablesHardlinksOnWindows(t *testing.T) {
 		wantNoHardlnk bool
 	}{
 		{goos: "windows", wantNoHardlnk: true},
-		{goos: "linux"},
+		{goos: "linux", wantNoHardlnk: true},
 		{goos: "darwin"},
 	} {
 		t.Run(tt.goos, func(t *testing.T) {
