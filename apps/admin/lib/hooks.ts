@@ -12,6 +12,7 @@ import type {
   WorkspaceTeardownPreview,
 } from "./types";
 import type { GandalfTeardownResult } from "./gandalf";
+import type { GandalfOnePasswordVaultResult } from "./gandalf";
 import type { Invitation } from "./agentfarm-schema";
 import { parseAnalyticsWorkspaceBreakdown } from "./analytics-schema";
 
@@ -105,6 +106,18 @@ export function useWorkspaceTeardownRetry(workspaceId: string | null) {
     },
     onSuccess: (result) => {
       queryClient.setQueryData(["workspace-teardown-operation", workspaceId, result.operationId], result);
+    },
+  });
+}
+
+export function useWorkspaceOnePasswordVault(workspaceId: string | null) {
+  return useMutation<GandalfOnePasswordVaultResult, Error, void>({
+    mutationFn: () => {
+      if (workspaceId === null) return Promise.reject(new Error("No workspace is selected"));
+      return fetchJson(`/api/workspaces/${workspaceId}/onepassword-vault`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+      });
     },
   });
 }

@@ -11,6 +11,44 @@ export interface GandalfTeardownResult {
   lastError: string | null;
 }
 
+export interface GandalfOnePasswordVaultResult {
+  slug: string;
+  vault: string;
+  parameterName: string;
+}
+
+/** Writes the runner registry through Gandalf; AWS credentials remain server-side. */
+export async function setWorkspaceOnePasswordVault(
+  slug: string,
+  vault: string,
+): Promise<GandalfOnePasswordVaultResult> {
+  const base = process.env.GANDALF_TEARDOWN_URL?.replace(/\/$/, "");
+  const botPat = process.env.BOT_PAT;
+  if (!base || !botPat) throw new Error("Workspace vault control-plane is not configured");
+  const res = await fetch(`${base}/internal/workspace-onepassword-vaults`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${botPat}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ slug, vault }),
+    cache: "no-store",
+  });
+  const body: unknown = await res.json().catch(() => null);
+  if (!res.ok) {
+    const message = body && typeof body === "object" && "error" in body && typeof body.error === "string"
+      ? body.error
+      : `Workspace vault update failed: ${res.status}`;
+    throw new Error(message);
+  }
+  if (!body || typeof body !== "object") throw new Error("Workspace vault update returned an invalid response");
+  const result = body as Record<string, unknown>;
+  if (typeof result.slug !== "string" || typeof result.vault !== "string" || typeof result.parameterName !== "string") {
+    throw new Error("Workspace vault update returned an invalid response");
+  }
+  return { slug: result.slug, vault: result.vault, parameterName: result.parameterName };
+}
+
 /** Calls Gandalf's internal control-plane; the existing bot PAT never reaches the browser. */
 export async function requestWorkspaceTeardown(
   workspaceId: string,

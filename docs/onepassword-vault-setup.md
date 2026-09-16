@@ -78,9 +78,12 @@ silently (Kubernetes resolves `envFrom` key collisions by list order, and
 1Password is listed second). Check the workspace's existing SSM keys before
 naming a field, or you'll shadow one without any error surfacing.
 
-**Planned convenience (post-GA, not built yet):** Gandalf may get an optional
-field to specify the squad's vault directly (possibly Okta-derived), removing
-the manual SSM registry edit in step 1.
+**Admin convenience:** AgentFarm Admin can assign an existing workspace's
+squad vault from its workspace detail panel. Configure the Admin deployment's
+`ONEPASSWORD_VAULT` environment variable to the exact squad vault name; the
+Admin server passes it to Gandalf's internal control plane, which writes the
+same tools SSM registry value described in step 1. No AWS credentials or vault
+allowlist are exposed to Gandalf or the browser.
 
 ## Verify
 

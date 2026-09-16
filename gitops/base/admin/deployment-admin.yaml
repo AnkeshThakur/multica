@@ -86,6 +86,11 @@ spec:
             # see service-backend.yaml's agentfarm-backend ClusterIP Service.
             - name: AGENTFARM_API_BASE_URL
               value: http://agentfarm-backend:8080
+            # Gandalf owns the privileged tools-account SSM write. Keep this
+            # internal Service URL; BOT_PAT from envFrom authenticates the
+            # admin server to its control-plane endpoint.
+            - name: GANDALF_TEARDOWN_URL
+              value: http://gandalf.slack-gandalf.svc.cluster.local:3001
             # Same $(VAR) composition as deployment-backend.yaml's DATABASE_URL
             # — admin is a read-only consumer of the same agentfarm Postgres
             # cluster (see apps/admin/lib/db.ts).
