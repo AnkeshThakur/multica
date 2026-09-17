@@ -175,7 +175,7 @@ func avatarKeyAndSignatureFromServedURL(raw string) (key, sig string, ok bool) {
 		}
 		rest = u.Path
 	}
-	rest, ok := strings.CutPrefix(rest, avatarURLPathPrefix)
+	rest, ok = strings.CutPrefix(rest, avatarURLPathPrefix)
 	if !ok {
 		return "", "", false
 	}
