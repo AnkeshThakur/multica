@@ -184,6 +184,29 @@ func TestNormalizeStoredAvatarURL_RecoversObjectURL(t *testing.T) {
 	}
 }
 
+// TestAcceptAvatarURL_PreservesCurrentObjectForStaleServedURL covers a secret
+// rotation between an agent GET and a later PUT. The stale endpoint signature
+// is not trusted to authorize a new key; it is accepted only because its key
+// resolves to the avatar object already stored for this entity.
+func TestAcceptAvatarURL_PreservesCurrentObjectForStaleServedURL(t *testing.T) {
+	withAvatarStorage(t, &mockStorageNoCdn{}, "")
+
+	current := "https://cdn.example.com/" + testAvatarKey
+	stale := avatarURLPathPrefix + "signature-from-before-rotation/" + testAvatarKey
+	w := httptest.NewRecorder()
+	req := httptest.NewRequest(http.MethodPut, "/api/agents/agent-id", nil)
+	got, ok := testHandler.acceptAvatarURL(w, req, stale, current)
+	if !ok || got != current {
+		t.Fatalf("acceptAvatarURL(stale endpoint) = (%q, %v), want (%q, true)", got, ok, current)
+	}
+
+	other := "workspaces/11111111-1111-1111-1111-111111111111/other.png"
+	forged := avatarURLPathPrefix + "signature-from-before-rotation/" + other
+	if got, ok := testHandler.acceptAvatarURL(httptest.NewRecorder(), req, forged, current); ok || got != "" {
+		t.Fatalf("acceptAvatarURL(forged endpoint) = (%q, %v), want (empty, false)", got, ok)
+	}
+}
+
 func serveAvatarRequest(t *testing.T, sig, key string) *httptest.ResponseRecorder {
 	t.Helper()
 	r := chi.NewRouter()

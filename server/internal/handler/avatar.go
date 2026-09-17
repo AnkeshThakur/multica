@@ -166,21 +166,29 @@ func avatarURLPath(key string) string {
 // previously emitted, verifying the signature. Accepts both the site-relative
 // and the PublicURL-absolute shape, because a client that round-trips a
 // resolved response back into avatar_url can persist either.
-func avatarKeyFromServedURL(raw string) (string, bool) {
+func avatarKeyAndSignatureFromServedURL(raw string) (key, sig string, ok bool) {
 	rest := raw
 	if !strings.HasPrefix(rest, "/") {
 		u, err := url.Parse(raw)
 		if err != nil {
-			return "", false
+			return "", "", false
 		}
 		rest = u.Path
 	}
 	rest, ok := strings.CutPrefix(rest, avatarURLPathPrefix)
 	if !ok {
-		return "", false
+		return "", "", false
 	}
-	sig, key, ok := strings.Cut(rest, "/")
+	sig, key, ok = strings.Cut(rest, "/")
 	if !ok || key == "" {
+		return "", "", false
+	}
+	return key, sig, true
+}
+
+func avatarKeyFromServedURL(raw string) (string, bool) {
+	key, sig, ok := avatarKeyAndSignatureFromServedURL(raw)
+	if !ok {
 		return "", false
 	}
 	if !avatarKeySignatureValid(key, sig) {
@@ -252,9 +260,23 @@ func (h *Handler) normalizeStoredAvatarURL(raw string) string {
 // accepted without re-validation: clients round-trip whole objects, and a
 // value that is already persisted grants nothing new.
 func (h *Handler) acceptAvatarURL(w http.ResponseWriter, r *http.Request, raw, current string) (string, bool) {
-	value := h.normalizeStoredAvatarURL(strings.TrimSpace(raw))
+	raw = strings.TrimSpace(raw)
+	value := h.normalizeStoredAvatarURL(raw)
 	if h.Storage == nil || value == strings.TrimSpace(current) {
 		return value, true
+	}
+	// A GET response contains a signed endpoint URL while the database retains
+	// its raw object URL. If JWT_SECRET rotated between that GET and this PUT,
+	// the old signature cannot verify, but it is still safe to preserve the
+	// existing value when its embedded key maps to that exact current object.
+	// This is deliberately narrower than accepting an invalid signature: a
+	// caller cannot use it to replace an avatar with an arbitrary storage key.
+	if key, _, isServedPath := avatarKeyAndSignatureFromServedURL(raw); isServedPath {
+		if h.Storage.ObjectURL(key) == strings.TrimSpace(current) {
+			return current, true
+		}
+		writeError(w, http.StatusForbidden, "avatar URL signature is invalid or does not match the current avatar")
+		return "", false
 	}
 	// Not one of our storage objects (emoji marker, data: URI, third-party
 	// profile URL) — nothing to authorize, and nothing this endpoint will
