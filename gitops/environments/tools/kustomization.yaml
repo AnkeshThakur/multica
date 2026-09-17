@@ -39,6 +39,6 @@ images:
   - name: ghcr.io/g2crowd/agentfarm-backend-prod
     newTag: "88366476"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
-    newTag: "bf5c9e11"
+    newTag: "88366476"
   - name: ghcr.io/g2crowd/agentfarm-admin-prod
     newTag: "bf5c9e11"
