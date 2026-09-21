@@ -68,6 +68,9 @@ spec:
             # reachable or multi-tenant deploy, including the tools cluster.
             - name: APP_ENV
               value: production
+            # AgentFarm deployments do not send Multica first-party self-host telemetry.
+            - name: DO_NOT_TRACK
+              value: "true"
             - name: PORT
               value: "8080"
             # DB connection: endpoint/port/master_username/attribute.master_password
