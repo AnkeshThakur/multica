@@ -43,4 +43,4 @@ images:
     newTag: "e522108e"
   - name: ghcr.io/g2crowd/agentfarm-web-prod
     newName: ghcr.io/g2crowd/agentfarm-web-dev
-    newTag: "1599d178"
+    newTag: "e522108e"
