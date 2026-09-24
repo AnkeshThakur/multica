@@ -1,0 +1,31 @@
+docker/agentrunner-runtime/playwright-cli.config.json
+  s_50a30fda73df17::t_861c5391603ba9 1-6
+docker/agentrunner-runtime/README.md
+  s_50a30fda73df17::t_861c5391603ba9 17-19
+  s_50a30fda73df17::t_61b9f56e0c98fb 10-16,20-30
+docker/agentrunner-runtime/playwright-cli.sh
+  s_50a30fda73df17::t_861c5391603ba9 1-2
+  s_50a30fda73df17::t_3d843147af4b70 3-11
+docker/agentrunner-runtime/Dockerfile
+  s_50a30fda73df17::t_08db0acd6ed7b2 39-40
+  s_50a30fda73df17::t_aeaf34c9728b08 12,31-38,41-43,48,96-99
+  s_50a30fda73df17::t_edc2477557b7d4 44
+  s_50a30fda73df17::t_f3eff6dd2dc1c8 86-90
+  s_50a30fda73df17::t_861c5391603ba9 45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "a920360099b2a4aae13ac0f1c45f2baa9cdd1187",
+  "prompts": {},
+  "sessions": {
+    "s_50a30fda73df17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0d2c6-c0ae-70e3-a8a5-f39de96c8f27",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
