@@ -9,6 +9,7 @@
 
 ARG BASE_IMAGE=ghcr.io/g2crowd/agent-runtime-base
 ARG BASE_TAG=latest
+ARG PLAYWRIGHT_CLI_VERSION=0.1.20
 
 FROM ${BASE_IMAGE}:${BASE_TAG}
 
@@ -26,6 +27,24 @@ RUN apt-get update \
       openssl \
       unzip \
  && rm -rf /var/lib/apt/lists/*
+
+# ── Playwright CLI + headless Chromium ──────────────────────────────────────
+# Agents use the token-efficient Playwright CLI rather than downloading a
+# browser at task time. Keep the browser outside $HOME: AgentRunner mounts an
+# EFS PVC at /home/agent, which would otherwise hide a build-time browser cache
+# and make every pod download Chromium again. The CLI package and its bundled
+# Playwright revision are pinned together; install Chromium through that exact
+# dependency so the executable revision cannot drift from the driver.
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+RUN NPM_CONFIG_PREFIX=/usr PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install -g "@playwright/cli@${PLAYWRIGHT_CLI_VERSION}" \
+ && /usr/bin/playwright-cli install-browser chromium --with-deps \
+ && npm cache clean --force \
+ && chmod -R a+rX "${PLAYWRIGHT_BROWSERS_PATH}" \
+ && rm -rf /var/lib/apt/lists/*
+COPY docker/agentrunner-runtime/playwright-cli.config.json /etc/playwright-cli/config.json
+# /usr/local/bin precedes npm's /usr/bin on PATH. The wrapper selects the
+# bundled Chromium because playwright-cli otherwise defaults to Chrome.
+COPY --chmod=755 docker/agentrunner-runtime/playwright-cli.sh /usr/local/bin/playwright-cli
 
 # ── AWS CLI v2 ───────────────────────────────────────────────────────────────
 # How agents read and write S3 from a session (AIPLAT-169). The pod resolves an
@@ -64,11 +83,19 @@ RUN chmod -R a+r /etc/multica/skill-templates/
 # ── Smoke test script (lives in scripts/ alongside other agentfarm scripts) ──
 COPY --chmod=755 scripts/smoke-test-agentrunner.sh /opt/agentfarm/scripts/smoke-test-agentrunner.sh
 
+# playwright-cli keeps its per-user control daemon under this path. Ensure it
+# is writable before switching users; at runtime the existing EFS permission
+# init container applies the same ownership rule to the mounted .cache tree.
+RUN install -d -o agent -g agent -m 755 /home/agent/.cache/ms-playwright
+
 USER agent
 ENV HOME=/home/agent
 
 # ── Build-time smoke test ────────────────────────────────────────────────────
 RUN multica --version | head -1 \
- && aws --version
+ && aws --version \
+ && playwright-cli --help >/dev/null \
+ && playwright-cli open about:blank >/dev/null \
+ && playwright-cli close >/dev/null
 
 ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/entrypoint.sh"]

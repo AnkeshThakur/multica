@@ -7,7 +7,27 @@ Headless agent-runner image for the agentfarm platform. Layers on top of
 
 `ghcr.io/g2crowd/agentrunner-runtime:<tag>` — multi-arch (`linux/amd64` +
 `linux/arm64`). Inherits every tool from the base; layers on bun, uv, yq,
-netcat-openbsd, the agentfarm bootstrap, agent templates, and opencode config.
+netcat-openbsd, Playwright CLI with headless Chromium, the agentfarm bootstrap,
+agent templates, and opencode config.
+
+## Browser automation
+
+`playwright-cli` is available to every runtime (Claude, Codex, OpenCode, Pi,
+and Hermes). Chromium and its Linux dependencies are baked into the image, so
+agents do not download a browser at task time. The image wrapper selects this
+bundled Chromium instead of the CLI's Chrome-channel default. The CLI is
+headless and uses an in-memory browser profile by default:
+
+```bash
+playwright-cli open http://localhost:3000
+playwright-cli snapshot
+playwright-cli screenshot --filename=artifacts/ui.png
+playwright-cli close
+```
+
+The browser cache is baked at `/ms-playwright`, outside the EFS-mounted
+`$HOME`; browser binaries therefore remain present after the runtime mounts the
+workspace volume. Use `playwright-cli --help` for the full command set.
 
 ## Runtime env
 
