@@ -1,0 +1,21 @@
+gitops/base/ingress.yaml
+  s_4b3aa82615431f::t_75f5ef0ce63d11 33-39
+gitops/environments/development/patches/ingress.yaml
+  s_4b3aa82615431f::t_62cd258bbbae37 21-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "d97d657f2b45c84c72aa245a853c8a0f7c57fdeb",
+  "prompts": {},
+  "sessions": {
+    "s_4b3aa82615431f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1fcd8d70-b465-49f0-939d-232b8a56a7e6",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

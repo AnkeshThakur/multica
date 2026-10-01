@@ -1,0 +1,30 @@
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_a3a37c990ecdc0::t_da729440012631 8
+  s_a3a37c990ecdc0::t_f75115f36613cc 27,30,32
+  s_92662cd55173c1::t_4c0519372bd629 53,55-60,62-65,67,70,73,76
+  s_a3a37c990ecdc0::t_abedeae885513e 87,179,181,200,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "bcd03d173238c80899bebea44f2af7c0c538a9a9",
+  "prompts": {},
+  "sessions": {
+    "s_92662cd55173c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47971e93-2d80-47bc-aaca-a9536ffa9ae8",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    },
+    "s_a3a37c990ecdc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9122383e-f2c7-4ab5-8cb5-b673d68a6652",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

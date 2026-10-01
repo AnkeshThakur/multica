@@ -1,0 +1,19 @@
+gitops/base/rds-cluster.yaml
+  s_bd8217285319f6::t_31e5fb30cd9586 22-28,31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "e2a1f331f0cf1443f216ecb427be7818e602fc8f",
+  "prompts": {},
+  "sessions": {
+    "s_bd8217285319f6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_17ba8e6ccffeovhKbdH7tB1JzR",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+gitops/base/agent-feedback/cronjob-agent-feedback.yaml
+  s_5137b0766bdb72::t_885b1ea5dd2880 90-95
+  s_5137b0766bdb72::t_23c66d5fc12b49 78-80,87-89
+  s_5137b0766bdb72::t_a7332e68fe60e4 86,102-103
+Dockerfile.agent-feedback
+  s_5137b0766bdb72::t_b5c38507c41867 22,26-28,38,41-43
+  s_5137b0766bdb72::t_885b1ea5dd2880 19,21,23-25,29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "52357568bf8cdb1798f6db705fcd9cf853daa974",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}

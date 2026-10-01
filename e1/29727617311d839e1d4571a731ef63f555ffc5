@@ -1,0 +1,17 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "e129727617311d839e1d4571a731ef63f555ffc5",
+  "prompts": {},
+  "sessions": {
+    "s_81ca1c6507c878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a381-346d-78a3-974a-6131e68a0435",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

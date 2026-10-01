@@ -1,0 +1,24 @@
+gitops/base/agent-runtime/pdb.yaml
+  s_010d7eef3e6f44::t_44827cdfd0edf4 1-15
+gitops/base/agent-runtime/kustomization.yaml
+  s_010d7eef3e6f44::t_14c0242c72db04 9
+gitops/base/agent-runtime/deployment.yaml
+  s_010d7eef3e6f44::t_78d04dbac04756 16-23
+  s_010d7eef3e6f44::t_4e90c067d444f5 71-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "1909c5147c6a3c6ad7eaf849712ddbb485458ef5",
+  "prompts": {},
+  "sessions": {
+    "s_010d7eef3e6f44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67669f40-aa49-42f3-befa-adc075e21008",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

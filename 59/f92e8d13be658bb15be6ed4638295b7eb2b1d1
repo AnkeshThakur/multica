@@ -1,0 +1,19 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_3452c77d743b46::t_ae19b0a84b497a 451,463-476
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "59f92e8d13be658bb15be6ed4638295b7eb2b1d1",
+  "prompts": {},
+  "sessions": {
+    "s_3452c77d743b46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a06c4d-0a1b-7913-aef7-ac21b5a26d79",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}

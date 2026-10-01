@@ -1,0 +1,20 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_ac1f74a436facd::t_13557705603b49 359-363,367-370,374-376,381-386,395-425
+  s_ac1f74a436facd::t_16d0ae9ae8feab 377-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "8f9534bc12bed304d933984c29f3b8d0a43f1108",
+  "prompts": {},
+  "sessions": {
+    "s_ac1f74a436facd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a12d7b28-fe48-41c2-aa80-ca75373ec9dd",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

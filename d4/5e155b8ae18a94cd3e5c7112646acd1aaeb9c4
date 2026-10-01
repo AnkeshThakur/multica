@@ -1,0 +1,27 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_13c253355332b8::t_2161d9ef5d8b5e 11-16,18-20
+docker/agentrunner-runtime/gh-platform-bot-wrapper.sh
+  s_13c253355332b8::t_5db297be622160 3-5,7-9,17-37,40
+docker/agentrunner-runtime/git-credential-platform-bot.sh
+  s_13c253355332b8::t_38b2ba592bb98b 3-4,6-10,12-14,16-21,28,43-65,75,87-111,116,122
+gitops/base/agent-runtime/deployment.yaml
+  s_13c253355332b8::t_ae3e37e047b08e 29-33,35,37-42,46,48,50
+gitops/base/agent-runtime/external-secret.yaml
+  s_13c253355332b8::t_dbfc5d91f6dd4e 23-24,26-28,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "d45e155b8ae18a94cd3e5c7112646acd1aaeb9c4",
+  "prompts": {},
+  "sessions": {
+    "s_13c253355332b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b3ae3f8-d665-4330-bab9-2bf96a65ae4e",
+        "model": "unknown"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

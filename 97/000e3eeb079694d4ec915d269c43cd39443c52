@@ -1,0 +1,19 @@
+scripts/migrate-claude-runtime-agents-to-codex.sh
+  s_81ca1c6507c878::t_fcacf26af47e68 23-26,87-91,100-102,138-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "97000e3eeb079694d4ec915d269c43cd39443c52",
+  "prompts": {},
+  "sessions": {
+    "s_81ca1c6507c878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a381-346d-78a3-974a-6131e68a0435",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
