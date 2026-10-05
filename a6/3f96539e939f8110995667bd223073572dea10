@@ -1,0 +1,24 @@
+.github/workflows/ci.yml
+  s_b4ec721de8f7eb::t_d488e75ea9d537 289-295
+scripts/sync-pipeline.test.sh
+  s_b4ec721de8f7eb::t_ab1868ecd16aff 223-228
+  s_b4ec721de8f7eb::t_a547df3dfc1680 1-124,179-183,192-194,196-222,229-235
+  s_b4ec721de8f7eb::t_cddb3feafa2a91 125-178
+  s_b4ec721de8f7eb::t_d838b29f4ef7f5 184-191,195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "a63f96539e939f8110995667bd223073572dea10",
+  "prompts": {},
+  "sessions": {
+    "s_b4ec721de8f7eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ffe14d6e-15bb-4469-97d9-a6f1a0c0594c",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

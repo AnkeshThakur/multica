@@ -1,0 +1,20 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_48012aee2e51a3::t_213fd7de29f67e 56-57
+  s_48012aee2e51a3::t_2cddfbc7a60662 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "1e41c6d83f48ddf1d76f384e25313cd25a037cb0",
+  "prompts": {},
+  "sessions": {
+    "s_48012aee2e51a3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5adcefc7-c3f7-4b22-97fc-0f83da29cfba",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": null
+    }
+  }
+}

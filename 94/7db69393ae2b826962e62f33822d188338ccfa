@@ -1,0 +1,21 @@
+scripts/upstream-sync.sh
+  s_dfd44b9574babd::t_22790fc4c01436 190-196,198-202,208-214
+scripts/sync-pipeline.test.sh
+  s_dfd44b9574babd::t_61dd967d184696 86,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "947db69393ae2b826962e62f33822d188338ccfa",
+  "prompts": {},
+  "sessions": {
+    "s_dfd44b9574babd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23409a24-7022-4137-af14-faa9480cdb76",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

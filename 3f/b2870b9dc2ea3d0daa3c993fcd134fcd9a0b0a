@@ -1,0 +1,24 @@
+scripts/sync-pipeline.test.sh
+  s_53889c34d5b884::t_5605ed98f1749e 327-328,331-336,340-341,351-352,355-357,359-362,367-380
+  s_53889c34d5b884::t_b4f409348b2837 306-326,329-330,337-339,342-350,353-354,358,363-366,381-387
+scripts/upstream-sync.sh
+  s_53889c34d5b884::t_d781650f6d1377 20-44
+scripts/sync-tick.sh
+  s_53889c34d5b884::t_3a396c0d24a1ce 87-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3fb2870b9dc2ea3d0daa3c993fcd134fcd9a0b0a",
+  "prompts": {},
+  "sessions": {
+    "s_53889c34d5b884": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79c4cc68-b4a5-4085-b55f-4c609a2e6186",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
