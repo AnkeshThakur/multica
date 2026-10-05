@@ -1,0 +1,24 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_81ca1c6507c878::t_7a0ab248c246d7 103-106
+docker/agentrunner-runtime/entrypoint.sh
+  s_81ca1c6507c878::t_7a0ab248c246d7 11-17
+scripts/migrate-anthropic-agents-to-codex.sh
+  s_81ca1c6507c878::t_0d25476fc156dc 1-56,58-107
+  s_81ca1c6507c878::t_7ef20ded910ce6 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "a657a9d16e5e5a764204a27becb8ac3fe799e640",
+  "prompts": {},
+  "sessions": {
+    "s_81ca1c6507c878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a381-346d-78a3-974a-6131e68a0435",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

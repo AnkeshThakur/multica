@@ -1,0 +1,21 @@
+docker/entrypoint.sh
+  s_b9dd0261935369::t_0f5e46f7a016d3 4-12
+Dockerfile
+  s_b9dd0261935369::t_c4607df228ce03 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "5ac840b6a13d56d9a2763cac762951cde53cdf37",
+  "prompts": {},
+  "sessions": {
+    "s_b9dd0261935369": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "645ab1e2-7d64-459a-b6d8-82cabc069455",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

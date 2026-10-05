@@ -1,0 +1,36 @@
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_98851e67494d83::t_cd683fae75fbc4 98-100,109,111
+  s_98851e67494d83::t_13ea622148d3aa 8
+  s_98851e67494d83::t_fd9ee7328101a5 25-26
+docker/agentrunner-runtime/entrypoint.sh
+  s_98851e67494d83::t_1fb414864c9a69 7-8
+  s_98851e67494d83::t_fb255a4f268fd3 12-13
+gitops/README.md
+  s_98851e67494d83::t_eb1e3eb2d10525 168-169
+  s_98851e67494d83::t_4b704aface1264 153
+  s_98851e67494d83::t_446a7b0e227ac8 257
+  s_98851e67494d83::t_aa9101cbd1547a 290-291
+  s_98851e67494d83::t_c6e1ed83d9596c 227-228
+  s_98851e67494d83::t_7c08613c75a997 194-198
+docker/agentrunner-runtime/README.md
+  s_98851e67494d83::t_d553a22096874e 19
+  s_98851e67494d83::t_4ada69ca5db27d 20-21
+  s_98851e67494d83::t_5300627c79e0ab 28
+  s_98851e67494d83::t_aa08e4e91d5ea0 52-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.1",
+  "base_commit_sha": "aec0980b1cf92a6f684ec71b880a15538f4ce525",
+  "prompts": {},
+  "sessions": {
+    "s_98851e67494d83": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3c811342-d724-4b2b-a252-e468fc8eb1f4",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
