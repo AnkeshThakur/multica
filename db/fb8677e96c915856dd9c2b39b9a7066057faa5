@@ -1,0 +1,21 @@
+docs/engineering/sandbox-api.md
+  s_308da2ebaa7b76::t_2b2f658d4f8a78 42-45
+docs/plans/2026-10-06-opensandbox-direct-api.md
+  s_308da2ebaa7b76::t_f05e397f5edd7b 32-33,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "dbfb8677e96c915856dd9c2b39b9a7066057faa5",
+  "prompts": {},
+  "sessions": {
+    "s_308da2ebaa7b76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a10fce-1df7-79a3-8b46-f01abc1e4fca",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
