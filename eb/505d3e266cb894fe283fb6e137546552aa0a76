@@ -1,0 +1,25 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_9ea176714c41ce::t_5a9fa39e9a1ae3 22
+docker/agentrunner-runtime/docker-bake.hcl
+  s_9ea176714c41ce::t_43efc2aae391f6 1,8-13,15-21,27
+gitops/environments/development/agent-runtime/kustomization.yaml
+  s_9ea176714c41ce::t_1b419e2295b27e 7
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_9ea176714c41ce::t_2265b8dc32b842 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "eb505d3e266cb894fe283fb6e137546552aa0a76",
+  "prompts": {},
+  "sessions": {
+    "s_9ea176714c41ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36c90a4e-f8a9-4064-824d-722b24e63efe",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

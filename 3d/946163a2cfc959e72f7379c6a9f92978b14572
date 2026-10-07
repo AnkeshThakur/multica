@@ -1,0 +1,19 @@
+.github/workflows/dev.yml
+  s_5137b0766bdb72::t_3b804411f0c7ae 218-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "3d946163a2cfc959e72f7379c6a9f92978b14572",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+apps/agent-feedback/src/agent_feedback/collector.py
+  s_5137b0766bdb72::t_6fbade8a56f46d 9,41,51-56,58
+  s_5137b0766bdb72::t_863e12b836c7ae 57
+apps/agent-feedback/docs/architecture.md
+  s_5137b0766bdb72::t_6c9dc123c9b6aa 19-21,23-25,30-35
+  s_5137b0766bdb72::t_fc04cfdc877441 17-18,22,26-27
+apps/agent-feedback/tests/test_collector.py
+  s_5137b0766bdb72::t_0d180ae66d56a5 19-27,35,58-60,64-67
+  s_5137b0766bdb72::t_863e12b836c7ae 61-63
+apps/agent-feedback/README.md
+  s_5137b0766bdb72::t_fc04cfdc877441 16-21
+  s_5137b0766bdb72::t_6c9dc123c9b6aa 63-69
+apps/agent-feedback/src/agent_feedback/state.py
+  s_5137b0766bdb72::t_7d5cbf2b9ed026 40-60,100-114,120-168,180-182,184-236
+  s_5137b0766bdb72::t_863e12b836c7ae 115-119,169-179,183,405,415,419-422
+  s_5137b0766bdb72::t_b2afe2956ddf96 37-39
+  s_5137b0766bdb72::t_056fa28bcb1061 397-404,406,427-432
+  s_5137b0766bdb72::t_79ceb984589865 237-238
+apps/agent-feedback/tests/test_state.py
+  s_5137b0766bdb72::t_b5c542200c47c4 11,63-96,104-111
+  s_5137b0766bdb72::t_863e12b836c7ae 97-103
+  s_5137b0766bdb72::t_77ce001dddbd97 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "be1518c22c0dd72698260695e262fbbec75a99d4",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

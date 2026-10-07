@@ -1,0 +1,19 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_86702b4c705600::t_de4ad30c7293df 61-75,86-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "384776ce4f20c8b091a88bcf735125ae6ee0e41b",
+  "prompts": {},
+  "sessions": {
+    "s_86702b4c705600": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27971373-38c8-49d1-a469-0b1ed897a8af",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

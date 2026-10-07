@@ -1,0 +1,27 @@
+.github/workflows/release.yml
+  s_d182316cb06085::t_01907d0f8000fb 17,85,124,188,241,305,354
+.github/workflows/ci.yml
+  s_d182316cb06085::t_895b6a6332c50c 24,168,203,310,372,429,447,535,561,741
+.github/workflows/dev.yml
+  s_d182316cb06085::t_205422c49edc57 122,175
+.github/workflows/mobile-verify.yml
+  s_d182316cb06085::t_10f0fd98d74374 48
+.github/workflows/publish.yml
+  s_d182316cb06085::t_9f9bcba271de40 164,183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "eb984511bed6f406b2f193d1002bf1bee5766e16",
+  "prompts": {},
+  "sessions": {
+    "s_d182316cb06085": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9403305-33c8-4a1d-9624-0975d7de396d",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Patrick Arnett <parnett@g2.com>"
+    }
+  }
+}

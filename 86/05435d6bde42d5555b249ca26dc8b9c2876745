@@ -1,0 +1,19 @@
+docs/engineering/sandbox-api.md
+  s_308da2ebaa7b76::t_f4a681a24788f2 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "8605435d6bde42d5555b249ca26dc8b9c2876745",
+  "prompts": {},
+  "sessions": {
+    "s_308da2ebaa7b76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a10fce-1df7-79a3-8b46-f01abc1e4fca",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+gitops/base/agent-runtime/iam-agentrunner.yaml
+  s_65cac9144928ce::t_a6c6a8c0387f5a 93-102
+  s_65cac9144928ce::t_6c6f4cde48c87a 134-162
+docs/agentrunner-aws-access.md
+  s_65cac9144928ce::t_4632627de6e364 80,95-104
+  s_65cac9144928ce::t_be498f49100e7f 209-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "5e5de7d039e021c59f06f313cb436107b1fc731e",
+  "prompts": {},
+  "sessions": {
+    "s_65cac9144928ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "863feb57-c75a-4e3f-82af-1f917565c9d5",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}
