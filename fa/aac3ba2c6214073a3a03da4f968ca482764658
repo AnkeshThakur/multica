@@ -1,0 +1,30 @@
+docs/agentrunner-aws-access.md
+  s_0ba345c99e25d0::t_3b8b5d5fed70bb 147-149
+  s_0ba345c99e25d0::t_4f44c863f0c2fc 48-50,54-55,66-76
+  s_0ba345c99e25d0::t_3aee3a24cb62f7 81-84,88-90
+  s_0ba345c99e25d0::t_ec2f0536712afc 105-107,110-111
+  s_0ba345c99e25d0::t_f06d5d68a111bb 7-9
+  s_0ba345c99e25d0::t_1901010432a4a7 191-192,196-198,200,203
+gitops/base/agent-runtime/kustomization.yaml
+  s_0ba345c99e25d0::t_ad274111a45ca0 7
+gitops/base/agent-runtime/service-account.yaml
+  s_0ba345c99e25d0::t_bd03eb67e32e96 10-14,19
+gitops/base/agent-runtime/iam-agentrunner.yaml
+  s_0ba345c99e25d0::t_c69d9a19c713a5 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "faaac3ba2c6214073a3a03da4f968ca482764658",
+  "prompts": {},
+  "sessions": {
+    "s_0ba345c99e25d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8e1e2771-4baf-4055-916f-fd82d3f854e5",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

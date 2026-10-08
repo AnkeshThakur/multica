@@ -1,0 +1,20 @@
+docs/plans/2026-07-31-001-analytics-metabase-dashboard-plan.md
+  s_e3e3c9b64c4fd3::t_f4526b3929c1e3 304-312
+  s_e3e3c9b64c4fd3::t_177541a65b1983 1-303,313-319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "7e181c7fbb54c44ca22c054a7f18b397cea61edd",
+  "prompts": {},
+  "sessions": {
+    "s_e3e3c9b64c4fd3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a6216a6f-a0e6-469a-8c59-0dd5b3858fe6",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Tomas Caraccia <tcaraccia@g2.com>"
+    }
+  }
+}

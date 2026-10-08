@@ -1,0 +1,27 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_506eb383248144::t_72769e4900d977 105-112
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_506eb383248144::t_d5044f680287ab 11-12
+gitops/base/agent-runtime/onepassword-external-secret.yaml
+  s_506eb383248144::t_8fe4b3e5fd3b1e 1-44
+gitops/base/agent-runtime/kustomization.yaml
+  s_506eb383248144::t_8d31ae25ec05aa 9-10
+gitops/base/agent-runtime/secret-store.yaml
+  s_506eb383248144::t_b88f65fd47ccdf 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "ade48175839e0074036d5dad5b3679a2eacb1b9f",
+  "prompts": {},
+  "sessions": {
+    "s_506eb383248144": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9cf211e-6b90-42f6-be5c-9ad40c2ebb91",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

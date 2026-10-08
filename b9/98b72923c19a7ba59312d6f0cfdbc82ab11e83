@@ -1,0 +1,55 @@
+server/internal/integrations/openviking/lifecycle_test.go
+  s_b1dc683175e95a::t_8d35e028ec2f9c 23-34,50,62,74-75
+  s_b1dc683175e95a::t_a5b7648e402f66 9
+  s_497d65f882000c::t_8c90cd968cada1 76
+server/cmd/server/main.go
+  s_b1dc683175e95a::t_6eacd4a6c949be 609,625,677
+server/internal/metrics/openviking.go
+  s_b1dc683175e95a::t_6eacd4a6c949be 1-44
+server/internal/integrations/openviking/capture_worker.go
+  s_b1dc683175e95a::t_cde5a6389781ad 55,71,104,152-162,175,180,183,187,190,198,202,216,219-223,227,242-246,248
+  s_b1dc683175e95a::t_b0803539476bf2 170-172
+server/internal/integrations/openviking/lifecycle.go
+  s_b1dc683175e95a::t_f596b30b780979 68-69,75,88,107
+  s_b1dc683175e95a::t_cde5a6389781ad 30-33,41,45-46,49-54,67,111-115
+  s_b1dc683175e95a::t_ad487b539ec85a 116
+server/internal/integrations/openviking/provisioning_worker_test.go
+  s_b1dc683175e95a::t_8d35e028ec2f9c 162-164,166,181-182
+  s_497d65f882000c::t_50862b90960f0a 183
+server/cmd/server/router.go
+  s_b1dc683175e95a::t_6eacd4a6c949be 221,1266,1272,1281
+server/internal/metrics/registry.go
+  s_b1dc683175e95a::t_6eacd4a6c949be 31,62-63,83
+server/internal/integrations/openviking/capture_worker_test.go
+  s_b1dc683175e95a::t_8d35e028ec2f9c 135-137,139,151-153,183-185,187,193-194
+  s_497d65f882000c::t_b18033488a42bb 195
+server/internal/metrics/openviking_test.go
+  s_b1dc683175e95a::t_6eacd4a6c949be 1-23
+server/internal/integrations/openviking/provisioning_worker.go
+  s_b1dc683175e95a::t_b0803539476bf2 171-173
+  s_b1dc683175e95a::t_cde5a6389781ad 58,75,104,152-162,176,181,188-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b998b72923c19a7ba59312d6f0cfdbc82ab11e83",
+  "prompts": {},
+  "sessions": {
+    "s_497d65f882000c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cdec-9b42-7fe2-8215-c10efd27b9c0",
+        "model": "gpt-5.6-luna"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    },
+    "s_b1dc683175e95a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a944-75c9-75a2-8d31-e5eede6f862e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    }
+  }
+}

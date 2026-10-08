@@ -1,0 +1,24 @@
+apps/agent-feedback/src/agent_feedback/multica.py
+  s_5137b0766bdb72::t_4c5aa103e0b49f 59-60,87-88
+  s_5137b0766bdb72::t_6a93b2e42f49e4 51,79-86,89-92
+gitops/base/agent-feedback/cronjob-agent-feedback.yaml
+  s_5137b0766bdb72::t_6a93b2e42f49e4 84-88
+apps/agent-feedback/tests/test_workspace_discovery.py
+  s_5137b0766bdb72::t_6a93b2e42f49e4 43-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "807aa8170dc698435268e23444227c1ece96ae59",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
