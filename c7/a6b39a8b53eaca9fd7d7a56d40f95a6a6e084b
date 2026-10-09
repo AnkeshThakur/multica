@@ -1,0 +1,25 @@
+apps/agent-feedback/src/agent_feedback/state.py
+  s_5137b0766bdb72::t_add602ac108e33 33,446-469
+apps/agent-feedback/tests/test_analyzer.py
+  s_5137b0766bdb72::t_add602ac108e33 1-40
+apps/agent-feedback/config.example.toml
+  s_5137b0766bdb72::t_add602ac108e33 17-24
+apps/agent-feedback/src/agent_feedback/analyzer.py
+  s_5137b0766bdb72::t_add602ac108e33 1-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "c7a6b39a8b53eaca9fd7d7a56d40f95a6a6e084b",
+  "prompts": {},
+  "sessions": {
+    "s_5137b0766bdb72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a060b6-b5d1-7941-838e-4b7c7f243a66",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

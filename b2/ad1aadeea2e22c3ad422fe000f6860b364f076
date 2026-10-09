@@ -1,0 +1,21 @@
+docs/onepassword-vault-setup.md
+  s_70ff087d291585::t_b1f5ca84ff7dbc 15-16,22-27,46-49,52
+gitops/base/agent-runtime/external-secret.yaml
+  s_70ff087d291585::t_f545d4c460f278 2-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "b2ad1aadeea2e22c3ad422fe000f6860b364f076",
+  "prompts": {},
+  "sessions": {
+    "s_70ff087d291585": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11128-61d1-74e0-b47e-a634f4d3bcd8",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

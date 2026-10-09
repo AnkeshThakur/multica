@@ -1,0 +1,78 @@
+server/internal/daemon/config.go
+  s_71c35f71c5e4ee::t_761a1c2b02447c 37,139,334-340,666
+server/cmd/multica/cmd_repo.go
+  s_71c35f71c5e4ee::t_a007e96975ed77 65,84,382,426
+  s_71c35f71c5e4ee::t_dd94541f523bfc 68-69,381,418-425
+  s_71c35f71c5e4ee::t_d0c743cf4adb37 63-64
+  s_71c35f71c5e4ee::t_4e0cd4cdc225c2 427
+server/cmd/multica/cmd_repo_test.go
+  s_71c35f71c5e4ee::t_b5baa9a1594992 288-310
+server/internal/daemon/repocache/cache.go
+  s_71c35f71c5e4ee::t_33dce159df4c33 883,1047-1048,1213-1214,1219-1221,1287,1427,1431,1437-1443
+  s_71c35f71c5e4ee::t_7c1bb78832a8db 1598
+  s_71c35f71c5e4ee::t_761a1c2b02447c 74-88,103,127,151,1188,1199-1201,1230-1234,1241-1242,1246-1248,1301-1309
+  s_71c35f71c5e4ee::t_d017cbba5f88fd 1249,1299-1300,1310,1314-1329,1578-1590,1594-1597,1599-1603,1607,1619-1620,1622,1626,1631-1638
+  s_71c35f71c5e4ee::t_621b937509fa12 1185-1186,1250-1253
+  s_71c35f71c5e4ee::t_6a66b9e4498dcb 1208-1212,1215-1218,1243,1330,1444,2432-2437
+  s_71c35f71c5e4ee::t_ed4b460596fc53 1237-1238,1569,1591-1593,1604-1606,1608-1618
+  s_71c35f71c5e4ee::t_404b62c94c6c35 1274-1276,1647
+  s_71c35f71c5e4ee::t_80e2a9b7290d0c 1244-1245,1331,1445
+server/internal/daemon/health_test.go
+  s_71c35f71c5e4ee::t_6a66b9e4498dcb 688
+server/internal/daemon/repocache/checkout_materialization_test.go
+  s_71c35f71c5e4ee::t_aa302c898d55c4 44
+  s_71c35f71c5e4ee::t_7c1bb78832a8db 127-155
+  s_71c35f71c5e4ee::t_33dce159df4c33 90
+  s_71c35f71c5e4ee::t_c7d8092e6c9641 1-43,45-89,91-126
+server/internal/daemon/health.go
+  s_71c35f71c5e4ee::t_a007e96975ed77 124
+  s_71c35f71c5e4ee::t_d0c743cf4adb37 123
+  s_71c35f71c5e4ee::t_6a9450e3bf5606 496-502,504-506,508-540,544-549,551-552,555-561,563-565
+  s_71c35f71c5e4ee::t_761a1c2b02447c 121-122,133-134,148-153,159,162-164,486-487,490-493,495,541-543
+server/internal/daemon/config_test.go
+  s_71c35f71c5e4ee::t_b5baa9a1594992 145-150,152-166
+  s_71c35f71c5e4ee::t_dcc9556eb53121 151
+server/internal/daemon/repocache/cache_test.go
+  s_71c35f71c5e4ee::t_aa302c898d55c4 1317-1318,1320-1321,1331-1337,1339,1341-1343,1348-1351
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_71c35f71c5e4ee::t_a007e96975ed77 272
+docker/agentrunner-runtime/skill-templates/multica-repo-workspace/SKILL.md
+  s_71c35f71c5e4ee::t_a007e96975ed77 57
+server/internal/daemon/daemon.go
+  s_71c35f71c5e4ee::t_761a1c2b02447c 8771
+server/internal/daemon/repo_checkout_operation.go
+  s_71c35f71c5e4ee::t_ed4b460596fc53 120
+  s_71c35f71c5e4ee::t_6a66b9e4498dcb 55,90-94
+  s_71c35f71c5e4ee::t_a007e96975ed77 63-70,73-74,78-82
+  s_71c35f71c5e4ee::t_dd94541f523bfc 1-54,56-62,71-72,75-77,83-89,95-119,121-126
+CLI_AND_DAEMON.md
+  s_71c35f71c5e4ee::t_404b62c94c6c35 299
+  s_71c35f71c5e4ee::t_dd94541f523bfc 269
+  s_71c35f71c5e4ee::t_c7d8092e6c9641 295-296,298,300
+  s_71c35f71c5e4ee::t_a007e96975ed77 297
+server/internal/daemon/repo_checkout_operation_test.go
+  s_71c35f71c5e4ee::t_7f8de8dc78628a 208-212
+  s_71c35f71c5e4ee::t_b5baa9a1594992 1-87,93,102-115,125-130,137-143,145-179,225-240
+  s_71c35f71c5e4ee::t_dcc9556eb53121 144
+  s_71c35f71c5e4ee::t_1f0f79cfc3a1bb 180-183,185-190,192-207,213-224
+  s_71c35f71c5e4ee::t_c7d8092e6c9641 88-92,94-101
+  s_71c35f71c5e4ee::t_a007e96975ed77 116-124,131-136
+  s_71c35f71c5e4ee::t_119f13d1c0f821 191
+  s_71c35f71c5e4ee::t_97fde80dffedb5 184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "ac564d4d077bad176239f93fed7414fb13365655",
+  "prompts": {},
+  "sessions": {
+    "s_71c35f71c5e4ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f5fa-89b1-75d1-a462-42292f4f6d7c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

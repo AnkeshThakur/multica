@@ -1,0 +1,76 @@
+scripts/upstream-sync.sh
+  s_b4ec721de8f7eb::t_03f663622ac471 385
+  s_b4ec721de8f7eb::t_d2326adc47e5df 13-17
+  s_b4ec721de8f7eb::t_7c23ce8fc99ea5 290-324
+scripts/smoke-test-agentrunner.sh
+  s_b4ec721de8f7eb::t_9a4e212c17bf52 174-192,195,198-233
+  s_b4ec721de8f7eb::t_24834a29e345ef 341-347
+  s_b4ec721de8f7eb::t_21bd4ff9df4030 36-41
+  s_b4ec721de8f7eb::t_be22679694fa2b 284
+  s_b4ec721de8f7eb::t_f2f236c0cbb05d 193-194,196-197
+  s_b4ec721de8f7eb::t_deb34233acb3c8 262-266,269-272
+  s_b4ec721de8f7eb::t_7139e87ab4c5da 70-71,74-93
+  s_b4ec721de8f7eb::t_253f165ef7ced0 123-126
+  s_b4ec721de8f7eb::t_83613effe3b612 437-439
+  s_3fc2fa930a13b7::t_2bb82bf8392deb 234,440
+scripts/sync-tick.sh
+  s_b4ec721de8f7eb::t_f3822f3e2f09f8 1239-1242,1244-1249
+  s_b4ec721de8f7eb::t_312f922527764b 1182
+  s_b4ec721de8f7eb::t_38928bc9e576fd 92-99
+  s_b4ec721de8f7eb::t_f8f493f0265773 553,556
+  s_b4ec721de8f7eb::t_9f6694c66d28aa 1100-1102
+  s_b4ec721de8f7eb::t_d1139733321a6e 481-499
+  s_b4ec721de8f7eb::t_1d70503af48ab9 294
+  s_b4ec721de8f7eb::t_30abc5e311da66 45-77
+  s_b4ec721de8f7eb::t_d7add90fb63706 1243
+  s_b4ec721de8f7eb::t_a90d0191958950 580-594
+  s_b4ec721de8f7eb::t_2b0fc82b76ee78 119-125
+  s_b4ec721de8f7eb::t_52d701a54890c7 326-330,337-338,347-350,352
+  s_b4ec721de8f7eb::t_47588f2a4ff7bf 1205,1216-1219
+  s_b4ec721de8f7eb::t_a04b926d02ca94 791,795-800
+  s_b4ec721de8f7eb::t_080ccd4993d464 145
+  s_b4ec721de8f7eb::t_f0c1bbdb9874ee 971,973
+  s_b4ec721de8f7eb::t_0f9bc01ca44e62 1120,1123-1138
+  s_b4ec721de8f7eb::t_db88d333c122c2 367-371
+  s_b4ec721de8f7eb::t_5f53a93299f8cf 718
+  s_b4ec721de8f7eb::t_681055e3846763 331
+  s_b4ec721de8f7eb::t_4a67e6d4cabe90 567
+  s_b4ec721de8f7eb::t_70fd6d3567c0be 1221-1223
+  s_b4ec721de8f7eb::t_73fad56d98b629 831-832
+  s_b4ec721de8f7eb::t_ae470bbdd63e01 833
+  s_b4ec721de8f7eb::t_0109ce198f54a1 233-246,253-293,295-325,332-336,339-346,351,353-366,372-463,500
+  s_b4ec721de8f7eb::t_2f93812ba90ad8 1258-1259,1262-1263
+  s_b4ec721de8f7eb::t_c864d263c9fc63 778-786
+  s_b4ec721de8f7eb::t_6c66992a398790 247-252
+  s_b4ec721de8f7eb::t_ff223862d9ebb3 464
+  s_b4ec721de8f7eb::t_60928099819d96 501
+scripts/sync-pipeline.test.sh
+  s_b4ec721de8f7eb::t_ab1868ecd16aff 223-228
+  s_b4ec721de8f7eb::t_a547df3dfc1680 1-124,179-183,192-194,196-222,229-235
+  s_b4ec721de8f7eb::t_cddb3feafa2a91 125-178
+  s_b4ec721de8f7eb::t_d838b29f4ef7f5 184-191,195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "6352664121e2656e89c88794da0202b3d54acbbc",
+  "prompts": {},
+  "sessions": {
+    "s_3fc2fa930a13b7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0231729-b7b7-4333-932a-569c060222bd",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    },
+    "s_b4ec721de8f7eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ffe14d6e-15bb-4469-97d9-a6f1a0c0594c",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

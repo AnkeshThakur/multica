@@ -1,0 +1,19 @@
+.github/workflows/git-ai.yaml
+  s_b3dc3b5319ddbc::t_454895fe69d110 5-10,14,16,18,27,31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "ad482dcc52ed0515433f59d2e28e705ff0cc0ae7",
+  "prompts": {},
+  "sessions": {
+    "s_b3dc3b5319ddbc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7f7e7fcf-dd78-443f-aacd-30ede533cdb6",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

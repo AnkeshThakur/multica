@@ -1,0 +1,23 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_7080aedf1b4276::t_3f9bb5691cb0b0 38-40
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_7080aedf1b4276::t_3d26c02027575a 13-14,19-22
+docker/devenv-runtime/agentfarm-bootstrap.sh
+  s_7080aedf1b4276::t_284031722a8424 13-14,19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "15f46c6adbe7989cfcc11239e1dd9e539872262d",
+  "prompts": {},
+  "sessions": {
+    "s_7080aedf1b4276": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2191637b-814b-4ea5-b93e-9ffc95fe62aa",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

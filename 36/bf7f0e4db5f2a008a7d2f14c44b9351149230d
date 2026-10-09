@@ -1,0 +1,19 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_262246bdeef17b::t_db39863076156e 31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "36bf7f0e4db5f2a008a7d2f14c44b9351149230d",
+  "prompts": {},
+  "sessions": {
+    "s_262246bdeef17b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9da9e272-f3d8-482d-b901-8075609de4b3",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
