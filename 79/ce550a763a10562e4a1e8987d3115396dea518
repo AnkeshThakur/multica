@@ -1,0 +1,20 @@
+docs/onepassword-vault-setup.md
+  h_bcae9e5506a814 12,14-19,21-34,39,55-57
+gitops/base/agent-runtime/external-secret.yaml
+  h_bcae9e5506a814 2-4
+gitops/base/agent-runtime/onepassword-external-secret.yaml
+  h_bcae9e5506a814 11-12
+gitops/base/agent-runtime/secret-store.yaml
+  h_bcae9e5506a814 12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "79ce550a763a10562e4a1e8987d3115396dea518",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+apps/admin/package.json
+  s_6e51cd7bceccf0::t_137d11a12b5e16 35
+apps/admin/eslint.config.mjs
+  s_6e51cd7bceccf0::t_f610024f0e3b8b 1,13-20
+  s_6e51cd7bceccf0::t_1ac4862097f279 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "064c8800ebd3fef28d9cd4ef5e44f2f2e3d2129e",
+  "prompts": {},
+  "sessions": {
+    "s_6e51cd7bceccf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6751b7f9-7b36-42c3-bcd7-4a8658baead0",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

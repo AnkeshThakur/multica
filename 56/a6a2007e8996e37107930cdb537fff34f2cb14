@@ -1,0 +1,21 @@
+scripts/upstream-sync.sh
+  s_6c92c6eab6df82::t_3a4b0f9a5de14d 64-84,86-112
+  s_6c92c6eab6df82::t_7e5e8c51cb3cf3 141-149
+  s_6c92c6eab6df82::t_c10f032fb6e026 166-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "56a6a2007e8996e37107930cdb537fff34f2cb14",
+  "prompts": {},
+  "sessions": {
+    "s_6c92c6eab6df82": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7d941f94-211f-4702-8de4-badb047d4d67",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

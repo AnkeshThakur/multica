@@ -1,0 +1,19 @@
+gitops/base/rds-cluster-parameter-group.yaml
+  s_bd8217285319f6::t_fe083566b3a429 18-25,27,30-46,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.1",
+  "base_commit_sha": "d7e9b70b0bd9bff4c2872e2bc882004354165a15",
+  "prompts": {},
+  "sessions": {
+    "s_bd8217285319f6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_17ba8e6ccffeovhKbdH7tB1JzR",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

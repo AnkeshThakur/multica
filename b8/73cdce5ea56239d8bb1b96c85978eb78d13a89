@@ -1,0 +1,25 @@
+gitops/base/agent-runtime/kustomization.yaml
+  s_8107e8583ac17f::t_ca53c9f54eacb9 8
+gitops/base/agent-runtime/deployment.yaml
+  s_8107e8583ac17f::t_455799d90bb02b 38-64
+  s_8107e8583ac17f::t_fb079784cd2b22 100-108
+  s_8107e8583ac17f::t_a30d80fbf623df 149-151
+gitops/base/agent-runtime/storage.yaml
+  s_8107e8583ac17f::t_b8b33164fa6cf1 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "b873cdce5ea56239d8bb1b96c85978eb78d13a89",
+  "prompts": {},
+  "sessions": {
+    "s_8107e8583ac17f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8a1201ff-519a-4369-b5cb-a199fa446363",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

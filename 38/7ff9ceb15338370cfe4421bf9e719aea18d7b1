@@ -1,0 +1,89 @@
+server/cmd/migrate/main.go
+  s_b1dc683175e95a::t_cb88812054729c 316-317
+server/migrations/491_openviking_workspace_provisioning.down.sql
+  s_b1dc683175e95a::t_cb88812054729c 1
+server/pkg/db/queries/workspace_delete.sql
+  s_b1dc683175e95a::t_cb88812054729c 677-683
+server/internal/handler/handler.go
+  s_b1dc683175e95a::t_0e1ea0bc3dddaf 33,284-288
+  s_b1dc683175e95a::t_6c4d42aec4bb3e 289
+server/migrations/492_openviking_workspace_provisioning_workspace_index.up.sql
+  s_b1dc683175e95a::t_cb88812054729c 1-2
+server/migrations/491_openviking_workspace_provisioning.up.sql
+  s_b1dc683175e95a::t_cb88812054729c 1-23
+server/migrations/492_openviking_workspace_provisioning_workspace_index.down.sql
+  s_b1dc683175e95a::t_cb88812054729c 1
+server/internal/handler/workspace.go
+  s_b1dc683175e95a::t_a14c1542f4aba2 19,297-309
+  s_b1dc683175e95a::t_191054be80b7ac 310-311
+server/internal/integrations/openviking/plugin.go
+  s_b1dc683175e95a::t_901bf1a4e03f01 1-115
+server/cmd/server/main.go
+  s_b1dc683175e95a::t_1496119d1783be 651-655,674
+  s_b1dc683175e95a::t_e5cfd9f6fe4c1e 25
+docker-compose.selfhost.yml
+  s_b1dc683175e95a::t_1496119d1783be 145-151
+server/internal/integrations/openviking/plugin_test.go
+  s_b1dc683175e95a::t_901bf1a4e03f01 1-76
+server/internal/featureflags/keys.go
+  s_b1dc683175e95a::t_a60fbcd4698ed5 26-36,79-93
+  s_b1dc683175e95a::t_18e3b1aa7ef6f8 94
+server/internal/integrations/openviking/provisioning_worker.go
+  s_b1dc683175e95a::t_96826a0ff4598b 1-279
+server/cmd/server/router.go
+  s_b1dc683175e95a::t_0e1ea0bc3dddaf 34,258-260,446-453,455-457
+  s_b1dc683175e95a::t_6c4d42aec4bb3e 454
+server/internal/integrations/openviking/client.go
+  s_b1dc683175e95a::t_373bfc8e97acb7 64-78
+  s_b1dc683175e95a::t_6c4d42aec4bb3e 146,153
+  s_b1dc683175e95a::t_594368e75e647f 1-63,79-145,147-152,154-184
+deploy/helm/multica/values.yaml
+  s_b1dc683175e95a::t_1496119d1783be 147-153
+.env.example
+  s_b1dc683175e95a::t_1496119d1783be 584-598
+server/internal/service/plugin.go
+  s_b1dc683175e95a::t_96826a0ff4598b 473-498
+server/migrations/493_openviking_workspace_provisioning_due_index.down.sql
+  s_b1dc683175e95a::t_cb88812054729c 1
+server/internal/service/plugin_package.go
+  s_b1dc683175e95a::t_b412296fdc0ffb 71-144
+server/internal/integrations/openviking/client_test.go
+  s_b1dc683175e95a::t_594368e75e647f 1-82
+server/internal/integrations/openviking/config.go
+  s_b1dc683175e95a::t_594368e75e647f 1-35,56-134
+  s_b1dc683175e95a::t_6c4d42aec4bb3e 36-55
+deploy/helm/multica/templates/configmap.yaml
+  s_b1dc683175e95a::t_1496119d1783be 26-29
+server/internal/integrations/openviking/config_test.go
+  s_b1dc683175e95a::t_594368e75e647f 1-39,44-68
+  s_b1dc683175e95a::t_6c4d42aec4bb3e 40-43
+server/migrations/493_openviking_workspace_provisioning_due_index.up.sql
+  s_b1dc683175e95a::t_cb88812054729c 1-3
+server/internal/handler/workspace_delete_manifest_test.go
+  s_b1dc683175e95a::t_cb88812054729c 98
+server/pkg/db/queries/openviking.sql
+  s_b1dc683175e95a::t_c308ba9ea3b582 83-88
+  s_b1dc683175e95a::t_cb88812054729c 1-82
+server/pkg/db/generated/models.go
+  s_b1dc683175e95a::t_d2ecc161992118 1073-1086
+server/pkg/db/generated/openviking.sql.go
+  s_b1dc683175e95a::t_b0f39cc6bb950f 1-262
+server/pkg/db/generated/workspace_delete.sql.go
+  s_b1dc683175e95a::t_bc32e04146ce85 82-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "387ff9ceb15338370cfe4421bf9e719aea18d7b1",
+  "prompts": {},
+  "sessions": {
+    "s_b1dc683175e95a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a944-75c9-75a2-8d31-e5eede6f862e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    }
+  }
+}

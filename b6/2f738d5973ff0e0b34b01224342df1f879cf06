@@ -1,0 +1,27 @@
+gitops/base/oauth-relay-configmap.yaml
+  s_91b4065c6e167c::t_0912826d9e54d9 1-116
+gitops/base/oauth-relay-deployment.yaml
+  s_91b4065c6e167c::t_fe37167edf5c22 1-63
+gitops/base/oauth-relay-service.yaml
+  s_91b4065c6e167c::t_1cabdb51f0df66 1-11
+gitops/base/kustomization.yaml
+  s_91b4065c6e167c::t_1f99ae6bafdc60 37-39
+gitops/base/ingress.yaml
+  s_91b4065c6e167c::t_db14ba3c340343 33-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "b62f738d5973ff0e0b34b01224342df1f879cf06",
+  "prompts": {},
+  "sessions": {
+    "s_91b4065c6e167c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef974d30-a418-4e77-983e-ff19aaa1b505",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

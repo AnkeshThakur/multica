@@ -1,0 +1,42 @@
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_308da2ebaa7b76::t_1d46ae33fc5312 15,72-84
+docs/engineering/sandbox-api.md
+  s_308da2ebaa7b76::t_26ac7423337adb 3,5
+  s_308da2ebaa7b76::t_fc037cde516249 4,6
+  s_308da2ebaa7b76::t_00296ccd593790 1-2,7-53
+docs/plans/2026-10-06-opensandbox-direct-api.md
+  s_308da2ebaa7b76::t_26ac7423337adb 1-68
+  s_308da2ebaa7b76::t_088abce6e27109 69
+gitops/environments/development/agent-runtime-devserver/opensandbox-external-secret.yaml
+  s_308da2ebaa7b76::t_1d46ae33fc5312 1-23
+docker/opensandbox-server/README.md
+  s_308da2ebaa7b76::t_1d0d0d2f4b3ef3 29-32,39-41,59-60
+docs/plans/2026-10-05-opensandbox-skills-integration.md
+  s_308da2ebaa7b76::t_b318d76dbb673c 3,5-8,10-12
+server/internal/daemon/daemon.go
+  s_308da2ebaa7b76::t_0ca5e6fc0ccc3d 10372
+server/internal/daemon/execenv/codex_shell_env.go
+  s_308da2ebaa7b76::t_e8da316e039743 49-53,70
+server/pkg/db/generated/models.go
+  s_308da2ebaa7b76::t_f75fbf45a9cc6e 1512-1519
+server/pkg/db/generated/task_token.sql.go
+  s_308da2ebaa7b76::t_095a9b78fab9a8 15-17,73
+server/pkg/db/queries/task_token.sql
+  s_308da2ebaa7b76::t_86f9cb9b108aa3 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "9b5e4451cca11c673d6c6f6cae573e60204d1b94",
+  "prompts": {},
+  "sessions": {
+    "s_308da2ebaa7b76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a10fce-1df7-79a3-8b46-f01abc1e4fca",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

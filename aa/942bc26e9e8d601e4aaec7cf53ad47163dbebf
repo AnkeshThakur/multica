@@ -1,0 +1,45 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_c6d608d4fb20b2::t_b00f87d6f1b327 65-86
+CLI_AND_DAEMON.md
+  s_c6d608d4fb20b2::t_0acfd7066c0e0e 186-202
+  s_c6d608d4fb20b2::t_2a115296154e5c 177
+apps/docs/content/docs/environment-variables.mdx
+  s_c6d608d4fb20b2::t_1af5ef6159e2d8 182
+server/internal/daemon/config.go
+  s_c6d608d4fb20b2::t_c7ce198079593e 119-120
+  s_c6d608d4fb20b2::t_f744307c85fc2e 519
+  s_c6d608d4fb20b2::t_65430b9617813a 85
+  s_c6d608d4fb20b2::t_073e42971ed1d0 121-126
+  s_c6d608d4fb20b2::t_dbea1adbca8b97 441-448
+  s_c6d608d4fb20b2::t_bd2c23b28ff01c 648-670
+server/cmd/multica/cmd_daemon.go
+  s_c6d608d4fb20b2::t_696104ff1870df 111
+  s_c6d608d4fb20b2::t_50b17db6e848ea 325-327
+  s_c6d608d4fb20b2::t_76e5bd82fb67f1 351,353-359
+  s_c6d608d4fb20b2::t_9b916f89020445 91
+server/internal/daemon/daemon.go
+  s_c6d608d4fb20b2::t_0e7845790aa8b5 1677-1693
+  s_c6d608d4fb20b2::t_5fe88362c98bbe 1608-1642
+server/internal/daemon/workspace_allowlist_test.go
+  s_c6d608d4fb20b2::t_52e3129af22c51 1-137
+server/internal/daemon/client.go
+  s_c6d608d4fb20b2::t_56d7291e471df5 328-331
+server/internal/daemon/config_test.go
+  s_c6d608d4fb20b2::t_c399b27c278ae8 860-904
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.9",
+  "base_commit_sha": "aa942bc26e9e8d601e4aaec7cf53ad47163dbebf",
+  "prompts": {},
+  "sessions": {
+    "s_c6d608d4fb20b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dcc0004e-d01f-4ca5-a7ac-ee5f9101270b",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

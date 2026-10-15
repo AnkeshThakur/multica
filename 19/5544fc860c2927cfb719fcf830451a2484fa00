@@ -1,0 +1,19 @@
+gitops/base/agent-runtime/deployment.yaml
+  s_f6f38230384a4b::t_5f047cfad3e712 41-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "195544fc860c2927cfb719fcf830451a2484fa00",
+  "prompts": {},
+  "sessions": {
+    "s_f6f38230384a4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afab849f-fe32-427b-8a8c-42a3ef5c6c29",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

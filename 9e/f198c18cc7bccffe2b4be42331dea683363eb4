@@ -1,0 +1,48 @@
+server/internal/handler/workspace_test.go
+  s_b1dc683175e95a::t_8a2b74e4b2b954 15-16,84-123
+  s_b1dc683175e95a::t_7d0f4dc96c9abc 124-125
+server/internal/integrations/openviking/provisioning_worker.go
+  s_b1dc683175e95a::t_37d8f8a6f2f0e7 268-270
+server/cmd/server/main.go
+  s_b1dc683175e95a::t_8bf41736e82849 757-758
+  s_b1dc683175e95a::t_8c5efd155c61a6 759
+server/internal/service/plugin_package.go
+  s_b1dc683175e95a::t_dc354c1dc3ecfe 88-90,203-205,312-318
+  s_b1dc683175e95a::t_cce84ed8a91344 319-321
+server/internal/handler/workspace.go
+  s_b1dc683175e95a::t_8bf41736e82849 302
+server/internal/integrations/openviking/provisioning_worker_test.go
+  s_b1dc683175e95a::t_37d8f8a6f2f0e7 1-285
+server/internal/integrations/openviking/client.go
+  s_b1dc683175e95a::t_fc1b7564db5b37 106-107,125-126,131-140
+  s_b1dc683175e95a::t_4a67f41bc830f6 141-142
+server/internal/service/plugin.go
+  s_b1dc683175e95a::t_dc354c1dc3ecfe 375-377,438-440
+server/internal/integrations/openviking/client_test.go
+  s_b1dc683175e95a::t_fc1b7564db5b37 84-102
+  s_b1dc683175e95a::t_594368e75e647f 83
+server/cmd/server/router.go
+  s_b1dc683175e95a::t_8bf41736e82849 1251-1274
+server/pkg/db/queries/plugin.sql
+  s_b1dc683175e95a::t_dc354c1dc3ecfe 15-22
+server/internal/handler/handler.go
+  s_b1dc683175e95a::t_8bf41736e82849 290-294
+server/pkg/db/generated/plugin.sql.go
+  s_b1dc683175e95a::t_9c18b2958fe889 1238-1253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9ef198c18cc7bccffe2b4be42331dea683363eb4",
+  "prompts": {},
+  "sessions": {
+    "s_b1dc683175e95a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a944-75c9-75a2-8d31-e5eede6f862e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    }
+  }
+}

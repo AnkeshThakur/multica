@@ -1,0 +1,31 @@
+server/cmd/server/sandbox_live_recovery_test.go
+  s_8e2583619986b3::t_dae72d08ba6dfd 28,30-31,36-43,46,48,51-81,83-86,88,91-105,108-125,131-154,156-174,177-186,188-235,237-250,252-262
+  s_8e2583619986b3::t_9354f5fba92fa4 1-27,29,32-35,44-45,47,49-50,82,87,89-90,106-107,126-130,155,175-176,187,236,251,263-264
+  s_8e2583619986b3::t_9150c496784e5b 265-271
+docs/engineering/sandbox-api.md
+  s_8e2583619986b3::t_fc1d7b05efff72 86-88,93-104
+  s_8e2583619986b3::t_cfa5c4b2e5f61f 105-109
+  s_8e2583619986b3::t_aa5432e3e46b5c 110
+scripts/run-sandbox-live-test.py
+  s_8e2583619986b3::t_a5e98e0173686e 23-24,61
+scripts/verify-sandbox-gitops.sh
+  s_8e2583619986b3::t_ca8bcdd7637b13 22
+  s_8e2583619986b3::t_9ffe1901ae9324 4-10,15,23,27-28,30-31,49
+  s_8e2583619986b3::t_27e961ab3695c1 16-19,35-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "2a536e20fe9862667390987866f6d4f5e45fb2da",
+  "prompts": {},
+  "sessions": {
+    "s_8e2583619986b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a10c4d-7c15-78c0-8624-109ba3f6784d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

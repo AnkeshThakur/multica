@@ -1,0 +1,19 @@
+.dockerignore
+  s_ba3570adddadae::t_9ae96307920a6d 38-39,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "ce0fc55f8a1d75ee1a5ff6999fc5ec2c8ec55958",
+  "prompts": {},
+  "sessions": {
+    "s_ba3570adddadae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d2d8bec1-0b61-4c29-bb45-cd92d022a6d1",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
