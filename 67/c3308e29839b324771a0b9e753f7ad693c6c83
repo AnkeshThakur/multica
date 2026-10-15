@@ -1,0 +1,21 @@
+gitops/environments/development/patches/deployment-web.yaml
+  s_97822ed4c6d0c3::t_7b7f8624a78691 1-13
+gitops/environments/development/kustomization.yaml
+  s_97822ed4c6d0c3::t_bb30606b7048e2 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "67c3308e29839b324771a0b9e753f7ad693c6c83",
+  "prompts": {},
+  "sessions": {
+    "s_97822ed4c6d0c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8357ada5-c348-4a98-9df4-5274e9165d56",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

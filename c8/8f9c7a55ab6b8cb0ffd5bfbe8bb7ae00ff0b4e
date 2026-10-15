@@ -1,0 +1,50 @@
+gitops/environments/development/opensandbox-broker-external-secret.yaml
+  s_89dfc268a3347c::t_18a3d85b9a7b4c 4,14
+gitops/environments/development/kustomization.yaml
+  s_89dfc268a3347c::t_e15894d9df213a 14
+server/internal/handler/opensandbox_broker.go
+  s_89dfc268a3347c::t_4293efbb742054 88-89
+  s_89dfc268a3347c::t_5d46103c7a1fc5 23-24,26,62-64,206,211,338,343
+  s_89dfc268a3347c::t_e718fa290b5b78 1-17,19-22,25,27-30,33-36,40-53,57-61,65-67,71-82,136-144,155-164,167,169-180,185-205,207-210,212-223,228-230,234-266,268-277,287-288,295-310,312-317,319,324-326,328-337,339-342,344-398,410-456
+  s_89dfc268a3347c::t_280bb50a1df3ee 31-32,278-286,290,321,399,402,406,409
+  s_89dfc268a3347c::t_3b0fc5be92a3c1 37-39,54-56,68-70
+  s_89dfc268a3347c::t_c78fb829bc5a83 135,145-154,267,289,291-294,311,318,320,322-323
+  s_89dfc268a3347c::t_11da082fa7f2d8 405
+  s_89dfc268a3347c::t_c9cafd9585010f 18,400-401,403-404,407-408
+  s_89dfc268a3347c::t_bd6263ea385482 83-87,90-134,165-166,168,181
+  s_89dfc268a3347c::t_ebe6ec6588f111 327
+  s_89dfc268a3347c::t_e721ce24873a77 224-227,231-233
+  s_89dfc268a3347c::t_e9eab2ee0108af 182-184
+server/internal/handler/handler.go
+  s_89dfc268a3347c::t_0488cd6074c506 226-228
+  s_89dfc268a3347c::t_8f5b8138ba41e1 223-225
+gitops/environments/development/patches/deployment-backend.yaml
+  s_89dfc268a3347c::t_155608626b5666 16-22
+server/cmd/server/router.go
+  s_89dfc268a3347c::t_7b89a680ce3300 449-458
+  s_89dfc268a3347c::t_f60c27b8760a44 1720-1723
+server/internal/handler/opensandbox_broker_test.go
+  s_89dfc268a3347c::t_32bf3a3d82a42d 1-30,72-126
+  s_89dfc268a3347c::t_cae6a179ac8ffa 53,62-63,65
+  s_89dfc268a3347c::t_d5c0529d065477 31-52,54-61,64,66-71
+server/go.mod
+  s_89dfc268a3347c::t_e8cc1fc60bec58 6
+server/go.sum
+  s_89dfc268a3347c::t_685d6d3696d7a8 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "c88f9c7a55ab6b8cb0ffd5bfbe8bb7ae00ff0b4e",
+  "prompts": {},
+  "sessions": {
+    "s_89dfc268a3347c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a110ef-5e13-7d93-a717-71111c83b3d0",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

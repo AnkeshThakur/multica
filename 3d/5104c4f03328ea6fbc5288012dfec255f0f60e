@@ -1,0 +1,1270 @@
+.env.example
+  h_bcae9e5506a814 69-71,648-657
+.github/workflows/ci.yml
+  h_bcae9e5506a814 836-843
+.upstream-sync-cursor
+  h_bcae9e5506a814 2-3
+AGENTS.md
+  h_bcae9e5506a814 1,3,5,7-9,11,13-22,24-27,29,31,33-36,38,40-46,48,50,52-61,63-119
+CLI_AND_DAEMON.md
+  h_bcae9e5506a814 601-604
+Dockerfile
+  h_bcae9e5506a814 22,36
+Dockerfile.web
+  h_bcae9e5506a814 57-61
+SELF_HOSTING.md
+  h_bcae9e5506a814 15-24
+apps/docs/content/docs/assigning-issues.ja.mdx
+  h_bcae9e5506a814 45,47
+apps/docs/content/docs/assigning-issues.ko.mdx
+  h_bcae9e5506a814 45,47
+apps/docs/content/docs/assigning-issues.mdx
+  h_bcae9e5506a814 49,51
+apps/docs/content/docs/assigning-issues.zh.mdx
+  h_bcae9e5506a814 49,51
+apps/docs/content/docs/comments.ja.mdx
+  h_bcae9e5506a814 63
+apps/docs/content/docs/comments.ko.mdx
+  h_bcae9e5506a814 63
+apps/docs/content/docs/comments.mdx
+  h_bcae9e5506a814 63
+apps/docs/content/docs/comments.zh.mdx
+  h_bcae9e5506a814 63
+apps/docs/content/docs/developers/contributing.ja.mdx
+  h_bcae9e5506a814 92,121,189
+apps/docs/content/docs/developers/contributing.ko.mdx
+  h_bcae9e5506a814 92,121,189
+apps/docs/content/docs/developers/contributing.mdx
+  h_bcae9e5506a814 106,135,203
+apps/docs/content/docs/developers/contributing.zh.mdx
+  h_bcae9e5506a814 92,121,189
+apps/docs/content/docs/developers/conventions.ja.mdx
+  h_bcae9e5506a814 65,194,311
+apps/docs/content/docs/developers/conventions.ko.mdx
+  h_bcae9e5506a814 65,194,311
+apps/docs/content/docs/developers/conventions.mdx
+  h_bcae9e5506a814 65,205,322
+apps/docs/content/docs/developers/conventions.zh.mdx
+  h_bcae9e5506a814 65,205,322
+apps/docs/content/docs/dingtalk-bot-integration.ja.mdx
+  h_bcae9e5506a814 57-68
+apps/docs/content/docs/dingtalk-bot-integration.ko.mdx
+  h_bcae9e5506a814 57-68
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_bcae9e5506a814 57-68
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_bcae9e5506a814 57-68
+apps/docs/content/docs/environment-variables.ja.mdx
+  h_bcae9e5506a814 253,307,314-317
+apps/docs/content/docs/environment-variables.ko.mdx
+  h_bcae9e5506a814 253,307,314-317
+apps/docs/content/docs/environment-variables.mdx
+  h_bcae9e5506a814 253,307,314-317
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_bcae9e5506a814 253,307,314-317
+apps/docs/content/docs/inbox.ja.mdx
+  h_bcae9e5506a814 48
+apps/docs/content/docs/inbox.ko.mdx
+  h_bcae9e5506a814 48
+apps/docs/content/docs/inbox.mdx
+  h_bcae9e5506a814 48
+apps/docs/content/docs/inbox.zh.mdx
+  h_bcae9e5506a814 48
+apps/docs/content/docs/install-agent-runtime.ja.mdx
+  h_bcae9e5506a814 58,105
+apps/docs/content/docs/install-agent-runtime.ko.mdx
+  h_bcae9e5506a814 58,105
+apps/docs/content/docs/install-agent-runtime.mdx
+  h_bcae9e5506a814 58,105
+apps/docs/content/docs/install-agent-runtime.zh.mdx
+  h_bcae9e5506a814 58,105
+apps/docs/content/docs/issues.ja.mdx
+  h_bcae9e5506a814 43-52,66-67,77,79,81-86,88,90,95
+apps/docs/content/docs/issues.ko.mdx
+  h_bcae9e5506a814 43-52,66-67,77,79,81-86,88,90,95
+apps/docs/content/docs/issues.mdx
+  h_bcae9e5506a814 43-52,77,79,81-84,86,88,92-93
+apps/docs/content/docs/issues.zh.mdx
+  h_bcae9e5506a814 43-52,77,79,81-86,88,90,95
+apps/mobile/AGENTS.md
+  h_bcae9e5506a814 1-92
+apps/mobile/CLAUDE.md
+  h_bcae9e5506a814 1
+apps/mobile/README.md
+  h_bcae9e5506a814 3
+apps/mobile/app/(app)/[workspace]/(tabs)/my-issues.tsx
+  h_bcae9e5506a814 8-9,41,43,94,104,165,324,326,329,332,335-336,338
+apps/mobile/app/(app)/[workspace]/issues-filter.tsx
+  h_bcae9e5506a814 110
+apps/mobile/app/(app)/[workspace]/more/issues.tsx
+  h_bcae9e5506a814 48,50,117,176,339,341,344,347,350-351,353
+apps/mobile/app/(app)/[workspace]/search.tsx
+  h_bcae9e5506a814 130,162,174,268,280
+apps/mobile/components/inbox/detail-label.tsx
+  h_bcae9e5506a814 80,92
+apps/mobile/components/inbox/inbox-row.tsx
+  h_bcae9e5506a814 31,69
+apps/mobile/components/issue/activity-row.tsx
+  h_bcae9e5506a814 95
+apps/mobile/components/issue/attribute-row.tsx
+  h_bcae9e5506a814 83,121
+apps/mobile/components/issue/comment-card.tsx
+  h_bcae9e5506a814 36-39,133-142,190-195,204,209,247-248,265-267,510-521
+apps/mobile/components/issue/comment-context-menu.tsx
+  h_bcae9e5506a814 25,33,38,55-60,189-193,217
+apps/mobile/components/issue/create-form-attribute-row.tsx
+  h_bcae9e5506a814 58,81
+apps/mobile/components/issue/custom-status-chip.tsx
+  h_bcae9e5506a814 2-3,28-33
+apps/mobile/components/issue/issue-row.tsx
+  h_bcae9e5506a814 64
+apps/mobile/components/issue/mention-suggestion-bar.tsx
+  h_bcae9e5506a814 362,385
+apps/mobile/components/issue/pickers/mention-picker-body.tsx
+  h_bcae9e5506a814 271
+apps/mobile/components/issue/pickers/status-picker-body.tsx
+  h_bcae9e5506a814 56
+apps/mobile/components/project/project-related-issues.tsx
+  h_bcae9e5506a814 1,6,14-15,28-29,61,64-65,81,84,87,90,92
+apps/mobile/components/ui/status-icon.tsx
+  h_bcae9e5506a814 14-17,21-26,38-45,47,153,159,165,169-171,174,176,178,180,182,186
+apps/mobile/data/api.test.ts
+  h_bcae9e5506a814 1-40
+apps/mobile/data/api.ts
+  h_bcae9e5506a814 789-801
+apps/mobile/data/mutations/issues.test.ts
+  h_bcae9e5506a814 1-121
+apps/mobile/data/mutations/issues.ts
+  h_bcae9e5506a814 28-32,34-35,47,323-342,349-353,355-356,358-368,507,518
+apps/mobile/data/realtime/issue-ws-updaters.test.ts
+  h_bcae9e5506a814 9,12,38-62,320-346
+apps/mobile/data/realtime/issue-ws-updaters.ts
+  h_bcae9e5506a814 157,161,164,170,176,182-214,336-341,343,672-674
+apps/mobile/data/realtime/use-issue-realtime.test.ts
+  h_bcae9e5506a814 1-129
+apps/mobile/data/realtime/use-issue-realtime.ts
+  h_bcae9e5506a814 8-9,47,146-153,173-176,178-182
+apps/mobile/data/schemas.ts
+  h_bcae9e5506a814 95-96
+apps/mobile/docs/markdown-rendering-adr.md
+  h_bcae9e5506a814 258
+apps/mobile/global.css
+  h_bcae9e5506a814 9
+apps/mobile/lib/format-activity.ts
+  h_bcae9e5506a814 15,39
+apps/mobile/lib/group-issues-by-status.test.ts
+  h_bcae9e5506a814 3-4,34-37,41-45,49,54,57-58,63,69-72,75,77-78,83-106
+apps/mobile/lib/group-issues-by-status.ts
+  h_bcae9e5506a814 2-4,6-7,10,14-15,17,19,21-34
+apps/mobile/lib/issue-status.test.ts
+  h_bcae9e5506a814 14,17-38,70-71,75,82,87-88,107,114-115,124,138,159,196-197,199,227,248,254
+apps/mobile/lib/issue-status.ts
+  h_bcae9e5506a814 4-6,17,26,30-36,46-55,58,67,76,86-92,102,108-119,123,128-129,135,144-148,155,159,168,172,186,196,228,237,259-262,267,271,275-278,299-314,319,346-354,361
+apps/mobile/lib/theme.ts
+  h_bcae9e5506a814 10
+apps/mobile/lib/use-issue-statuses.ts
+  h_bcae9e5506a814 16,18
+apps/mobile/tailwind.config.js
+  h_bcae9e5506a814 7
+apps/web/features/landing/components/features-section.tsx
+  h_bcae9e5506a814 26,28,140-148,152,254,270
+apps/web/features/landing/i18n/en.ts
+  h_bcae9e5506a814 296-337
+apps/web/features/landing/i18n/ja.ts
+  h_bcae9e5506a814 272-313
+apps/web/features/landing/i18n/ko.ts
+  h_bcae9e5506a814 271-312
+apps/web/features/landing/i18n/zh.ts
+  h_bcae9e5506a814 296-337
+apps/web/package.json
+  h_bcae9e5506a814 3
+deploy/helm/multica/templates/configmap.yaml
+  h_bcae9e5506a814 10,24
+deploy/helm/multica/values.yaml
+  h_bcae9e5506a814 113-114,139-141
+docker-compose.selfhost.yml
+  h_bcae9e5506a814 73,114
+docker/agent-runtime-base/docker-bake.hcl
+  h_bcae9e5506a814 39
+docs/issue-status-lifecycle-rollout.md
+  h_bcae9e5506a814 1-180
+docs/maintenance-jobs.md
+  h_bcae9e5506a814 1-230
+packages/core/agents/use-agent-activity.test.ts
+  h_bcae9e5506a814 1,21,30-31,73-74,90,118-168
+packages/core/agents/use-agent-activity.ts
+  h_bcae9e5506a814 16-17,51-60,66-71,79-81,154-155,168-172,212-213,217-218,220-231
+packages/core/api/agent-activity.test.ts
+  h_bcae9e5506a814 1-45
+packages/core/api/client.test.ts
+  h_bcae9e5506a814 13-27
+packages/core/api/client.ts
+  h_bcae9e5506a814 242,1365-1375,2397-2400,3717,3725,3729
+packages/core/api/issue-table-category-compatibility.test.ts
+  h_bcae9e5506a814 1-32
+packages/core/api/schemas.test.ts
+  h_bcae9e5506a814 580-612,1223-1239,2141-2142,2153-2155,2168-2173
+packages/core/api/schemas.ts
+  h_bcae9e5506a814 2,486,488,502,513,517-518,521,758-761,917-919,964,982-983,1025,1147,1223,1379-1380,1805-1817
+packages/core/config/index.ts
+  h_bcae9e5506a814 39-42,58,74,90-91
+packages/core/issue-statuses/archive.test.ts
+  h_bcae9e5506a814 1-39
+packages/core/issue-statuses/archive.ts
+  h_bcae9e5506a814 1-29
+packages/core/issue-statuses/index.ts
+  h_bcae9e5506a814 6-7,12
+packages/core/issue-statuses/mutations.test.tsx
+  h_bcae9e5506a814 24-25,27,36,90-103,119,139,157,174,272,309,372
+packages/core/issue-statuses/mutations.ts
+  h_bcae9e5506a814 175-176,187
+packages/core/issue-statuses/queries.test.ts
+  h_bcae9e5506a814 21-32,40-46,52,61,67-68,99-100,103-105,132,167,172-179
+packages/core/issue-statuses/queries.ts
+  h_bcae9e5506a814 3-11,16-19,59,69,77-78,116-117,119-120,125-126,129-131,135,142-143,146-152,157-160,164-165,191-193,195,204-207,211-212,215-218
+packages/core/issues/cache-coordinator.test.ts
+  h_bcae9e5506a814 154,164,168,176,181,211,328-329,417-418,425-427,510,525,538,559-560,563-564,566,595,598,614-616,618,665
+packages/core/issues/cache-helpers.test.ts
+  h_bcae9e5506a814 33,77-78,88-89,94-95,101-102,110-111,114-116,120,127,134-135,140,147,153,172,179,181-183,188,192,194-196,204-205,214,217,239-240,246,250,253,255,257
+packages/core/issues/comment-deletion.test.ts
+  h_bcae9e5506a814 1-128
+packages/core/issues/comment-deletion.ts
+  h_bcae9e5506a814 1-103
+packages/core/issues/config/index.ts
+  h_bcae9e5506a814 1-8
+packages/core/issues/config/status.ts
+  h_bcae9e5506a814 1,4-6,9-10,12,15-25,35-54,65-66,68
+packages/core/issues/index.ts
+  h_bcae9e5506a814 17-18
+packages/core/issues/mutations.test.tsx
+  h_bcae9e5506a814 4,10,112,138,165-166,173,222-223,232,384,430-431,500-502,508,526,636-637,642,681-682,691,751-752,794,796,1157,1229-1307
+packages/core/issues/mutations.ts
+  h_bcae9e5506a814 51-52,935-940,942-952
+packages/core/issues/queries.ts
+  h_bcae9e5506a814 244-246,249-251
+packages/core/issues/status-behavior.test.ts
+  h_bcae9e5506a814 9,11,50,54,61,65-66,70,73,76-77,80-82,90-97,113,142,158,165,171,177-178
+packages/core/issues/status-category.ts
+  h_bcae9e5506a814 1-6,8,11-12,16,19,21-23,25-27,34-37,40-41,44-45,57,59,84-88,102,110,112,123-124,129-148,150-153,155-158,163,165-167
+packages/core/issues/status-columns.test.ts
+  h_bcae9e5506a814 1-41
+packages/core/issues/stores/surface-view-store.test.tsx
+  h_bcae9e5506a814 83,92,109,114
+packages/core/issues/stores/surface-view-store.ts
+  h_bcae9e5506a814 9,84,86-87,89
+packages/core/issues/stores/view-store-status.test.ts
+  h_bcae9e5506a814 8,26,30,42,53,72-95
+packages/core/issues/stores/view-store.ts
+  h_bcae9e5506a814 7,192,274,276,285,322-323,337,374,483,485,487,489,491,665,696-710,743-744
+packages/core/issues/ws-updaters.test.ts
+  h_bcae9e5506a814 104,216,224,325,341,552,605,619,645-646,665,686,710,756,798,811,820,833,967,970-971,974,1033,1072-1073
+packages/core/package.json
+  h_bcae9e5506a814 42
+packages/core/paths/tab-presentation.test.ts
+  h_bcae9e5506a814 42
+packages/core/paths/tab-presentation.ts
+  h_bcae9e5506a814 35
+packages/core/platform/auth-initializer.tsx
+  h_bcae9e5506a814 97-103
+packages/core/realtime/use-realtime-sync-comment.test.tsx
+  h_bcae9e5506a814 74
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_bcae9e5506a814 4,286-290
+packages/core/realtime/use-realtime-sync.ts
+  h_bcae9e5506a814 832-843
+packages/core/search/cancelled-rank.ts
+  h_bcae9e5506a814 159
+packages/core/types/activity.ts
+  h_bcae9e5506a814 36-41
+packages/core/types/agent.ts
+  h_bcae9e5506a814 205-208
+packages/core/types/api.ts
+  h_bcae9e5506a814 133-135,340-345,348,357-358
+packages/core/types/comment.ts
+  h_bcae9e5506a814 43-46
+packages/core/types/index.ts
+  h_bcae9e5506a814 1,5
+packages/core/types/issue-status.ts
+  h_bcae9e5506a814 6-9,13-14,17-20,36-37,40,52,64,69-70,76-77
+packages/core/types/issue.ts
+  h_bcae9e5506a814 4,6-12,31,96-97,172-173
+packages/views/agents/components/agents-page.test.tsx
+  h_bcae9e5506a814 199-200
+packages/views/agents/components/sparkline.test.tsx
+  h_bcae9e5506a814 1-22
+packages/views/agents/components/sparkline.tsx
+  h_bcae9e5506a814 6,25,30-31,36,123-133,137,140,142,147-156
+packages/views/agents/components/tabs/activity-tab.render.test.tsx
+  h_bcae9e5506a814 6,21,24,28-48,50,59,76-77,86-120
+packages/views/agents/components/tabs/activity-tab.tsx
+  h_bcae9e5506a814 230,243-249,267,285-310,376,391-400
+packages/views/editor/extensions/mention-suggestion.test.tsx
+  h_bcae9e5506a814 6,61,148-150,655,986,988,1007,1025,1065
+packages/views/editor/extensions/mention-suggestion.tsx
+  h_bcae9e5506a814 206,266,474,529,536,547,563
+packages/views/inbox/components/inbox-detail-label.test.tsx
+  h_bcae9e5506a814 22
+packages/views/inbox/components/inbox-detail-label.tsx
+  h_bcae9e5506a814 57,71
+packages/views/inbox/components/inbox-filter-menu.test.tsx
+  h_bcae9e5506a814 13-16,38,40,42-43,45,97,99
+packages/views/inbox/components/inbox-filter-menu.tsx
+  h_bcae9e5506a814 290
+packages/views/inbox/components/inbox-list-item.test.tsx
+  h_bcae9e5506a814 352,381,410
+packages/views/inbox/components/inbox-list-item.tsx
+  h_bcae9e5506a814 62,183
+packages/views/issues/actions/__tests__/use-issue-actions.test.tsx
+  h_bcae9e5506a814 5,58-66,68-69,78
+packages/views/issues/actions/issue-actions-menu-items.tsx
+  h_bcae9e5506a814 111,181,200
+packages/views/issues/actions/run-confirm-gate.test.ts
+  h_bcae9e5506a814 26-27,30-31,48,52,56,60,62,106,132
+packages/views/issues/actions/run-confirm-gate.ts
+  h_bcae9e5506a814 3,31,36-37,48,52,62,65,67,78,104
+packages/views/issues/blocked-trigger-copy.test.ts
+  h_bcae9e5506a814 60-74
+packages/views/issues/blocked-trigger-copy.ts
+  h_bcae9e5506a814 26-31,45-46,66-67
+packages/views/issues/components/batch-action-toolbar.tsx
+  h_bcae9e5506a814 134-135
+packages/views/issues/components/board-column.tsx
+  h_bcae9e5506a814 11,21-22,80-81,124-129,237
+packages/views/issues/components/board-view.tsx
+  h_bcae9e5506a814 3-4,22,68,136,152,260-261,275,540-541,554,609-612,682,863
+packages/views/issues/components/comment-card-deleted.test.tsx
+  h_bcae9e5506a814 1-153
+packages/views/issues/components/comment-card.tsx
+  h_bcae9e5506a814 42-43,164-166,173-177,615,630-631,654-660,781,902-908,915,970-972,996-1000,1018-1020,1035-1036,1085-1120,1147,1224,1234,1379,1408-1435
+packages/views/issues/components/create-renderers.test.tsx
+  h_bcae9e5506a814 3,8-12,21,122-134,139-144,156,162,168,179
+packages/views/issues/components/custom-status-chip.test.tsx
+  h_bcae9e5506a814 24,39,54,56-58
+packages/views/issues/components/custom-status-chip.tsx
+  h_bcae9e5506a814 5,29,32-33,56,58
+packages/views/issues/components/filter-chips-bar.tsx
+  h_bcae9e5506a814 185,358
+packages/views/issues/components/gantt-view.test.tsx
+  h_bcae9e5506a814 2-6
+packages/views/issues/components/gantt-view.tsx
+  h_bcae9e5506a814 6,12,300-301,303,325,380-381,417,462-465,480-481
+packages/views/issues/components/hidden-columns-panel.tsx
+  h_bcae9e5506a814 4,15-17,33-34,59,63-65,70-71
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_bcae9e5506a814 46-103
+packages/views/issues/components/inline-comment-run.tsx
+  h_bcae9e5506a814 215-218,220-222
+packages/views/issues/components/issue-chip.test.tsx
+  h_bcae9e5506a814 16,70,100
+packages/views/issues/components/issue-chip.tsx
+  h_bcae9e5506a814 61,94
+packages/views/issues/components/issue-detail.test.tsx
+  h_bcae9e5506a814 343,1765,1989-2011
+packages/views/issues/components/issue-detail.tsx
+  h_bcae9e5506a814 65-66,284-285,538,557,626,709,713,789-791,1168-1170,1935-1945,1986,2527-2528,2720,2792,3003-3004
+packages/views/issues/components/issue-hover-card.test.tsx
+  h_bcae9e5506a814 23,257,264
+packages/views/issues/components/issue-hover-card.tsx
+  h_bcae9e5506a814 121,194
+packages/views/issues/components/issues-cold-load-loop.test.tsx
+  h_bcae9e5506a814 75-95,98-101
+packages/views/issues/components/issues-header.status-filter.test.tsx
+  h_bcae9e5506a814 28-31,52,63-65,71,140,154
+packages/views/issues/components/issues-header.tsx
+  h_bcae9e5506a814 1149,1162,1346,1552
+packages/views/issues/components/issues-page.test.tsx
+  h_bcae9e5506a814 120-143,149,153,267,279,289,317,738
+packages/views/issues/components/issues-page.tsx
+  h_bcae9e5506a814 13,33,38-54
+packages/views/issues/components/list-row.tsx
+  h_bcae9e5506a814 122
+packages/views/issues/components/list-view.test.tsx
+  h_bcae9e5506a814 6-7,76,118,122,126,204,210-213,218,229,320,322-344,351,354
+packages/views/issues/components/list-view.tsx
+  h_bcae9e5506a814 3-5,23,64-67,69,74,90-91,107-108,202-203,216,270-273,337,385,400,475,506-508,512,620,632
+packages/views/issues/components/pickers/status-picker.test.tsx
+  h_bcae9e5506a814 31,82,101,111-112
+packages/views/issues/components/pickers/status-picker.tsx
+  h_bcae9e5506a814 49,91,114
+packages/views/issues/components/resolved-thread-bar.tsx
+  h_bcae9e5506a814 5,25,33,60-62
+packages/views/issues/components/source-context-comment-list.tsx
+  h_bcae9e5506a814 85-89
+packages/views/issues/components/source-context-viewer.test.tsx
+  h_bcae9e5506a814 2-6,15
+packages/views/issues/components/source-context-viewer.tsx
+  h_bcae9e5506a814 6-7,58,164-165
+packages/views/issues/components/status-heading.tsx
+  h_bcae9e5506a814 3-5,14-16,20-21
+packages/views/issues/components/status-icon.test.tsx
+  h_bcae9e5506a814 3-4,7-9,12-32
+packages/views/issues/components/status-icon.tsx
+  h_bcae9e5506a814 2-8,153,163-189,198,206,211-212,216,218-223,226,234-238
+packages/views/issues/components/swimlane-view.test.tsx
+  h_bcae9e5506a814 104,394,451,454,458,599,640,809-810,815,899-900,907-908,915-916,937-938,945,947-948,1306,1309,1320,1330,1399,1412
+packages/views/issues/components/swimlane-view.tsx
+  h_bcae9e5506a814 3-6,42,53,250,613,633-634,658-662,695-696,874,891-892,903,910,936,938,942-943,948,951-952,1067,1142,1273-1278,1281-1283,1298-1302,1312,1394,1424,1577,1593,1645-1646,1699,1730,1749,1759-1762,1774-1777,1823,1848-1849
+packages/views/issues/components/thread-minimap.tsx
+  h_bcae9e5506a814 4,452-456,485-488
+packages/views/issues/components/thread-utils.ts
+  h_bcae9e5506a814 2,35-38,46
+packages/views/issues/hooks/issue-delete-mutations.test.tsx
+  h_bcae9e5506a814 136,195
+packages/views/issues/hooks/use-issue-timeline.ts
+  h_bcae9e5506a814 43,68,207-212
+packages/views/issues/surface/issue-surface.test.tsx
+  h_bcae9e5506a814 27-30,191-208,876
+packages/views/issues/surface/issue-surface.tsx
+  h_bcae9e5506a814 4-6,63-75
+packages/views/issues/surface/status-table-test-api.ts
+  h_bcae9e5506a814 1-5,44-45,109-110,206-207,236-244,247,257-273,288,305-310,326-334,354
+packages/views/issues/surface/use-issue-group-branches.category.test.tsx
+  h_bcae9e5506a814 20,22,57-58,73-74,85-86,100-101,120,122,129-130,135-136,147-148
+packages/views/issues/surface/use-issue-status-branches.category.test.tsx
+  h_bcae9e5506a814 13,47-49,75-76,81,83-84,86,99,111,122,124-127,131,153,177,179,210,232,238-239,241-242
+packages/views/issues/surface/use-issue-status-branches.test.tsx
+  h_bcae9e5506a814 12,96
+packages/views/issues/surface/use-issue-status-branches.ts
+  h_bcae9e5506a814 15-18,27,44,48,52,70-72,75,80,83,85,94,100,108-110,117,125-126,158,166,168-169,190,199,201-205,215,222,228,252,266,273,279,297-298,327,334-335,342,369,374,388,394,402,407,426
+packages/views/issues/surface/use-issue-surface-catalog.test.tsx
+  h_bcae9e5506a814 25,36,144,175,190,199,216
+packages/views/issues/surface/use-issue-surface-controller.test.tsx
+  h_bcae9e5506a814 318
+packages/views/issues/surface/use-issue-surface-controller.ts
+  h_bcae9e5506a814 8,19,85-86,237,344-347,357-359,361,363,372,628,721
+packages/views/issues/surface/use-issue-surface-data.ts
+  h_bcae9e5506a814 10,12,50,64-65,102,129,337-339,341,344,346-349
+packages/views/issues/utils/drag-utils.test.ts
+  h_bcae9e5506a814 98,103,111-121,123-124,129-131,135-136,143,157
+packages/views/issues/utils/drag-utils.ts
+  h_bcae9e5506a814 61-62,150,168,174
+packages/views/issues/utils/sort.test.ts
+  h_bcae9e5506a814 86-110,114-130,135-136
+packages/views/issues/utils/sort.ts
+  h_bcae9e5506a814 1-2,9-16,31-44,48-49,51-56,86-92
+packages/views/issues/utils/status-label.ts
+  h_bcae9e5506a814 4-7,9,31-35,37
+packages/views/issues/utils/status-options.test.tsx
+  h_bcae9e5506a814 4,38,58,86,95,104,107
+packages/views/issues/utils/status-options.ts
+  h_bcae9e5506a814 4-8,10-13,19,24,31-32,55,58,62-63,65-72,79
+packages/views/layout/app-sidebar.test.tsx
+  h_bcae9e5506a814 2-6
+packages/views/layout/app-sidebar.tsx
+  h_bcae9e5506a814 2,294,379-380,920-922
+packages/views/layout/help-launcher.tsx
+  h_bcae9e5506a814 52
+packages/views/layout/issue-page-refresh.test.tsx
+  h_bcae9e5506a814 1-70
+packages/views/layout/refreshable-page-icon.test.tsx
+  h_bcae9e5506a814 1-50
+packages/views/layout/refreshable-page-icon.tsx
+  h_bcae9e5506a814 1-34
+packages/views/layout/tab-presentation.test.tsx
+  h_bcae9e5506a814 6,103-124,137
+packages/views/layout/tab-presentation.tsx
+  h_bcae9e5506a814 5,270-271,295-300,329-330
+packages/views/locales/en/agents.json
+  h_bcae9e5506a814 750-753
+packages/views/locales/en/issues.json
+  h_bcae9e5506a814 116-121,507-508,528,535
+packages/views/locales/en/settings.json
+  h_bcae9e5506a814 4,12-13,19-24,33,37-47,54,56-60,65-70,72-77,83
+packages/views/locales/ja/agents.json
+  h_bcae9e5506a814 628-631
+packages/views/locales/ja/issues.json
+  h_bcae9e5506a814 114-119,498-499,518,525
+packages/views/locales/ja/settings.json
+  h_bcae9e5506a814 4,12-13,19-24,33,37-47,54,56-60,65-70,72-77,83
+packages/views/locales/ko/agents.json
+  h_bcae9e5506a814 636-639
+packages/views/locales/ko/issues.json
+  h_bcae9e5506a814 114-119,498-499,518,525
+packages/views/locales/ko/settings.json
+  h_bcae9e5506a814 4,12-13,19-24,33,37-47,54,56-60,65-70,72-77,83
+packages/views/locales/zh-Hans/agents.json
+  h_bcae9e5506a814 735-738
+packages/views/locales/zh-Hans/issues.json
+  h_bcae9e5506a814 114-119,498-499,518,525
+packages/views/locales/zh-Hans/settings.json
+  h_bcae9e5506a814 4,12-13,19-24,33,37-47,54,56-60,65-70,72-77,83
+packages/views/modals/create-issue.tsx
+  h_bcae9e5506a814 324,638-639,1212-1213
+packages/views/modals/issue-picker-modal.tsx
+  h_bcae9e5506a814 4-5,39,133-134
+packages/views/modals/run-confirm.test.tsx
+  h_bcae9e5506a814 21
+packages/views/my-issues/components/my-issues-page.tsx
+  h_bcae9e5506a814 11,22-30,43-54,64
+packages/views/onboarding/steps/step-welcome.tsx
+  h_bcae9e5506a814 11,303,365,387
+packages/views/search/search-command.test.tsx
+  h_bcae9e5506a814 2-6,13
+packages/views/search/search-command.tsx
+  h_bcae9e5506a814 41,233,245-246,351,954-955
+packages/views/settings/components/issue-statuses-tab.test.tsx
+  h_bcae9e5506a814 5-6,8,11,14-23,47-49,76,98-101,107-277,284-286,294,324-326,337,342,345,360-424
+packages/views/settings/components/issue-statuses-tab.tsx
+  h_bcae9e5506a814 3,7-9,18,28,35-37,39-44,52-58,85,110-112,114-115,117-118,126,132,134,145-148,162-164,169-170,178-183,190-192,208-210,214,216,219-224,239-241,244-262,269,274,277,282,288,292-293,297,300-302,304,315,320,324-327,329,335-339,344-349,357-358,373-398,406,409,412,415-417,420-421,424,427-429,434,443,445,448-450,456,459,461,469,483-484,487,495-496,503-511,542,546,551,557,559-560,562,568,581-582,594,602,618-684,686-688,690-759,761-762,764-777,783-802,805,807,810,812,816-819,821,824-826,828,834,838-839,844-849,854-855,859,861
+scripts/helm-config.test.sh
+  h_bcae9e5506a814 40-46
+scripts/selfhost-config.test.sh
+  h_bcae9e5506a814 62-68
+server/cmd/maintenance/main.go
+  h_bcae9e5506a814 1-294
+server/cmd/maintenance/main_test.go
+  h_bcae9e5506a814 1-222
+server/cmd/migrate/README.md
+  h_bcae9e5506a814 3,5-10,15,24,26,38,41-47,50-51
+server/cmd/migrate/channel_chat_route_rollback_test.go
+  h_bcae9e5506a814 15,26-29
+server/cmd/migrate/main.go
+  h_bcae9e5506a814 14,143-145,311-315,345,419-421,768-774,837-863
+server/cmd/migrate/migrate_agent_runtime_last_seen_at_index_retirement_test.go
+  h_bcae9e5506a814 16
+server/cmd/migrate/migrate_assignee_frequency_renumber_test.go
+  h_bcae9e5506a814 15,22
+server/cmd/migrate/migrate_chat_session_delete_indexes_test.go
+  h_bcae9e5506a814 1-166
+server/cmd/migrate/migrate_comment_content_search_indexes_retirement_test.go
+  h_bcae9e5506a814 13,18
+server/cmd/migrate/migrate_comment_search_index_strategy_test.go
+  h_bcae9e5506a814 14,17-19,21,59,143,161
+server/cmd/migrate/migrate_concurrent_test.go
+  h_bcae9e5506a814 60-72,344,389-393,395,401-422,425-427,522
+server/cmd/migrate/migrate_delegated_failure_pending_index_retirement_test.go
+  h_bcae9e5506a814 14
+server/cmd/migrate/migrate_invalid_index_test.go
+  h_bcae9e5506a814 16,101,250,379,545
+server/cmd/migrate/migrate_issue_last_activity_index_retirement_test.go
+  h_bcae9e5506a814 15
+server/cmd/migrate/migrate_issue_properties_bigm_index_test.go
+  h_bcae9e5506a814 8,36,126,267,272,333-347
+server/cmd/migrate/migrate_mul5999_index_retry_test.go
+  h_bcae9e5506a814 11,13,18,40-108,115,150,162,170-173,176,186-187,191-193,196-198,201,220,222-224,228-229,233,252
+server/cmd/migrate/migrate_redundant_indexes_test.go
+  h_bcae9e5506a814 18
+server/cmd/migrate/migrate_report_notice_test.go
+  h_bcae9e5506a814 1-63
+server/cmd/migrate/migrate_source_context_test.go
+  h_bcae9e5506a814 15
+server/cmd/migrate/status_category_expand_test.go
+  h_bcae9e5506a814 1-126
+server/cmd/multica/cmd_autopilot.go
+  h_bcae9e5506a814 224,231,242-249
+server/cmd/multica/cmd_autopilot_test.go
+  h_bcae9e5506a814 68-115
+server/cmd/multica/cmd_comment_receipt_test.go
+  h_bcae9e5506a814 1-135
+server/cmd/multica/cmd_issue.go
+  h_bcae9e5506a814 273-276,2162-2165,2274-2283
+server/cmd/multica/cmd_issue_test.go
+  h_bcae9e5506a814 13,4828-4888
+server/cmd/multica/cmd_issue_timeline.go
+  h_bcae9e5506a814 278-280
+server/cmd/server/delegated_subscriber_test.go
+  h_bcae9e5506a814 12,458-460,463-467,469-493,495-506,508-526,528-546,551-556,560-569,651
+server/cmd/server/dingtalk_reactions_integration_test.go
+  h_bcae9e5506a814 1-150
+server/cmd/server/main.go
+  h_bcae9e5506a814 27,32,310-313,685-688,693,724-726,821-829,863-873
+server/cmd/server/maintenance_test.go
+  h_bcae9e5506a814 1-29
+server/cmd/server/notification_listeners.go
+  h_bcae9e5506a814 89-92,94,96-138,155-159,169,389-402,445,799-817
+server/cmd/server/router.go
+  h_bcae9e5506a814 727-743,878,891,2085-2090
+server/cmd/server/runtime_sweeper.go
+  h_bcae9e5506a814 709-717
+server/cmd/server/shutdown.go
+  h_bcae9e5506a814 26-28,67
+server/cmd/server/shutdown_test.go
+  h_bcae9e5506a814 23,37
+server/cmd/server/triage_session_test.go
+  h_bcae9e5506a814 1-231
+server/cmd/server/workspace_scope_guard_test.go
+  h_bcae9e5506a814 52-56
+server/internal/analytics/client_test.go
+  h_bcae9e5506a814 71-74,76-77,88-91,93-101,111-115
+server/internal/daemon/agent_command_names_test.go
+  h_bcae9e5506a814 13-14,33-34
+server/internal/daemon/agent_version_refresh_test.go
+  h_bcae9e5506a814 943,999,1473,1480-1490,1496
+server/internal/daemon/agents_probe.go
+  h_bcae9e5506a814 9,14,154-174,248-256,337-354,357-421,423-424,427-488
+server/internal/daemon/agents_probe_dsh_test.go
+  h_bcae9e5506a814 4-6,10,12,15-52,54-157,165-168,170-177,180-189,191-207,213-220,229-447,449-451,453-454,457-465,467-476,480-486
+server/internal/daemon/agents_refresh.go
+  h_bcae9e5506a814 72-74,83-232,235-236,240-254,551,583-590,605,634-706,836-853
+server/internal/daemon/agents_refresh_test.go
+  h_bcae9e5506a814 7-8,11-12,21-206,893-896,899,932-933,935-947
+server/internal/daemon/client.go
+  h_bcae9e5506a814 775-779,782,794,863,940-952,961-966
+server/internal/daemon/client_test.go
+  h_bcae9e5506a814 425-426,428-429,434-438
+server/internal/daemon/config.go
+  h_bcae9e5506a814 11-12,999-1252,1270-1272
+server/internal/daemon/config_test.go
+  h_bcae9e5506a814 1274-1278
+server/internal/daemon/cursor_background_watchdog_test.go
+  h_bcae9e5506a814 232-233
+server/internal/daemon/cursor_terminal_boundary_test.go
+  h_bcae9e5506a814 127-128,225-226,269-270,286-288,290
+server/internal/daemon/cursor_uncaptured_watchdog_test.go
+  h_bcae9e5506a814 18-19
+server/internal/daemon/daemon.go
+  h_bcae9e5506a814 56-64,143,148-149,404-439,491-495,657-659,672-675,706,722,725,1737-1755,1777-1786,1788-1790,1792,1794-1802,1807-1808,1811,1813-1814,1816,1819,1822-1823,1825-1826,1829-1833,2056,2346-2361,2364-2431,2456-2477,2479,2481,2489-2491,2501-2505,2507,2522-2528,2601-2661,2694-2696,2741-2742,2766-2768,2772,2779,4000-4052,4415,5424-5428,7133-7136,7141
+server/internal/daemon/daemon_legacy_fallback_test.go
+  h_bcae9e5506a814 81-82,99,104,117-121
+server/internal/daemon/daemon_test.go
+  h_bcae9e5506a814 3532-3533,3550-3554
+server/internal/daemon/dsh_bundle_paths_test.go
+  h_bcae9e5506a814 1-351
+server/internal/daemon/dsh_install_wait_test.go
+  h_bcae9e5506a814 1-134
+server/internal/daemon/dsh_profile.go
+  h_bcae9e5506a814 1-365
+server/internal/daemon/dsh_profile_test.go
+  h_bcae9e5506a814 1-616
+server/internal/daemon/dsh_startup_bootstrap_test.go
+  h_bcae9e5506a814 1-135
+server/internal/daemon/exec_fixture_test.go
+  h_bcae9e5506a814 1-30
+server/internal/daemon/execenv/exec_fixture_test.go
+  h_bcae9e5506a814 1-31
+server/internal/daemon/execenv/gitroot_lock_test.go
+  h_bcae9e5506a814 103,141,184,187-201,231,262,277
+server/internal/daemon/execenv/isolation_test.go
+  h_bcae9e5506a814 15,23-38,40-50,60-63,293,298-300,306
+server/internal/daemon/execenv/isolation_unix_test.go
+  h_bcae9e5506a814 41
+server/internal/daemon/execenv/local_worktree_test.go
+  h_bcae9e5506a814 6,22-31,38-43,51-53,57-80,144-147,149,154,170-177,195,219-228,236-255,270,296,314,335,396,467,469,471,473-474,477,480,484,486,508,545,582,673,681-684,690-692,720,748,770,777-779,782,802,842-852,861-871,873,876-878,884-885,887,890-892,894-897,900-902,906-908,912-916,928-932,934,941,965,989-996,1002,1040,1066,1097,1128,1157,1211,1220,1239,1256,1286,1311,1355,1394-1397,1399,1405-1416,1437-1442,1444-1449,1458,1521,1577,1622,1642-1644,1656,1696-1697,1705,1742-1744,1766-1770,1772,1805-1806,1843-1846
+server/internal/daemon/execenv/openclaw_config_cache_test.go
+  h_bcae9e5506a814 29,145
+server/internal/daemon/execenv/openclaw_config_timeout_test.go
+  h_bcae9e5506a814 68,121,160,177
+server/internal/daemon/execenv/openclaw_process_tree_test.go
+  h_bcae9e5506a814 47,81,110,114,129,134,222,228,273,292,331,348,350,373,413,415,448,457,463
+server/internal/daemon/execenv/openclaw_shim_test.go
+  h_bcae9e5506a814 90,282,368,425,472
+server/internal/daemon/execenv/reply_instructions.go
+  h_bcae9e5506a814 252-260,262-264,269-270,272,281-282
+server/internal/daemon/execenv/reply_instructions_shell_test.go
+  h_bcae9e5506a814 1-146
+server/internal/daemon/execenv/reply_instructions_test.go
+  h_bcae9e5506a814 32,36,88,95,143,148,306-309
+server/internal/daemon/execenv/runtime_config_issue_status_legacy_test.go
+  h_bcae9e5506a814 1-54
+server/internal/daemon/execenv/runtime_config_issue_status_test.go
+  h_bcae9e5506a814 6-7,16-18,53-57,64,85-86,97-184
+server/internal/daemon/execenv/runtime_config_sections.go
+  h_bcae9e5506a814 7,293-295,304-318,331,336-341,343,346,360-363,391-398,408-409,412-413,718,734,736
+server/internal/daemon/execenv/runtime_config_test.go
+  h_bcae9e5506a814 204-206,235-236
+server/internal/daemon/gc.go
+  h_bcae9e5506a814 18,576,586-588,610,655-679,681-687
+server/internal/daemon/gc_repo_evict_test.go
+  h_bcae9e5506a814 56-57,84-85,110-111,133-134,160-161,190-191,212-213,235-236
+server/internal/daemon/gc_test.go
+  h_bcae9e5506a814 1066-1169
+server/internal/daemon/leader_workdir_reuse_test.go
+  h_bcae9e5506a814 15,368,675-677,713,756,758,785-786,807-809,812-813,841-865
+server/internal/daemon/local_directory_test.go
+  h_bcae9e5506a814 467-468
+server/internal/daemon/local_skills.go
+  h_bcae9e5506a814 14,109-112,176,252-256,258,279-294
+server/internal/daemon/local_skills_test.go
+  h_bcae9e5506a814 7,30-46,360-362,375-379,381,405-406,419-420,429-535
+server/internal/daemon/reconcile_test.go
+  h_bcae9e5506a814 13-14,31-32,56-57,60-61,68-71,81,86,96-97,127-128,157-158,181-182,205-206,234-237,240,243-244,249-252,260-261
+server/internal/daemon/runtime_gone_test.go
+  h_bcae9e5506a814 752-755,757,766,773-774
+server/internal/daemon/runtime_isolation_test.go
+  h_bcae9e5506a814 255,260,304
+server/internal/daemon/runtime_not_executable_test.go
+  h_bcae9e5506a814 37-39,135,138,141,145-146,157,239
+server/internal/daemon/runtime_probe_batch_test.go
+  h_bcae9e5506a814 312-315
+server/internal/daemon/runtime_probe_concurrency_test.go
+  h_bcae9e5506a814 5,15-18,27,29-30,39-45
+server/internal/daemon/wakeup_proxy_test.go
+  h_bcae9e5506a814 43,73-76
+server/internal/daemon/wakeup_test.go
+  h_bcae9e5506a814 328-329,428-637
+server/internal/daemon/workdir_race_test.go
+  h_bcae9e5506a814 186,423,521,572,607-612,641-651,654-659,664-676,679-689,691-697,700,703,705-707,709,711-714,719,721-727,750-753,762,764,779
+server/internal/daemon/wsrpc_test.go
+  h_bcae9e5506a814 17-18,58-59,70-71,103-104,124-125,127,129-133,141,158-159,188-189,203-204
+server/internal/dispatch/reason.go
+  h_bcae9e5506a814 42-51,73-84
+server/internal/featureflags/keys.go
+  h_bcae9e5506a814 26-32,68-71
+server/internal/handler/activity.go
+  h_bcae9e5506a814 49-50,55-57,63,160,168,311
+server/internal/handler/admission.go
+  h_bcae9e5506a814 60,65,124-125,132-133
+server/internal/handler/agent.go
+  h_bcae9e5506a814 337-338,2644-2649,2865-2870
+server/internal/handler/agent_activity_outcomes_test.go
+  h_bcae9e5506a814 1-83
+server/internal/handler/agent_builder_test.go
+  h_bcae9e5506a814 609,625-631,871-876,891,1375-1378
+server/internal/handler/agent_task_usage_response_test.go
+  h_bcae9e5506a814 196-213,216-217,219
+server/internal/handler/autopilot_subscriber_test.go
+  h_bcae9e5506a814 228,261-269
+server/internal/handler/chat_title_test.go
+  h_bcae9e5506a814 30-32
+server/internal/handler/comment.go
+  h_bcae9e5506a814 44-48,122,288-292,303,317,817,884,912,1001,1042,1061,1073,1092,1108,1122,1855,1865-1921,2591,2601-2607,2611,2618,2632,2711-2712,2730-2732,2967-2977,2993-2997,3140,3302-3303,3490,3492-3497,3600-3603,3607-3608,3614-3616,3623,3625-3626,3631-3647,3649-3657,3665-3832,3872-3873,3962-3963,4012-4016
+server/internal/handler/comment_cap_thread_test.go
+  h_bcae9e5506a814 66,104,162,204-205,207,238,256,295,320,359,402,436,500
+server/internal/handler/comment_create_attachment_test.go
+  h_bcae9e5506a814 1-344
+server/internal/handler/comment_delete_test.go
+  h_bcae9e5506a814 1-475
+server/internal/handler/comment_duplicate_enqueue_race_test.go
+  h_bcae9e5506a814 12-13,75-84,89-165,441
+server/internal/handler/comment_touch_issue_test.go
+  h_bcae9e5506a814 184-186,293-294,317-318,322-325,327,374,376-379,383,455
+server/internal/handler/config.go
+  h_bcae9e5506a814 84-90,109
+server/internal/handler/config_test.go
+  h_bcae9e5506a814 560-578
+server/internal/handler/daemon.go
+  h_bcae9e5506a814 1037-1039,1648-1652,1662,1665-1672,2163-2171,2662,2666,3364,3368,3532,4355-4357,5564,5568-5593,5649-5650,5663,5666-5667,5693-5696,5698-5699
+server/internal/handler/daemon_claim_cancelled_session_test.go
+  h_bcae9e5506a814 292-294,475-477,551-553,694-696
+server/internal/handler/daemon_claim_channel_type_test.go
+  h_bcae9e5506a814 235-238
+server/internal/handler/daemon_claim_issue_status_test.go
+  h_bcae9e5506a814 5,7,27-43,75-76,78-80,82-92,134-180
+server/internal/handler/daemon_comment_delivery_test.go
+  h_bcae9e5506a814 114-119,122-124,127,129,131-134,136,139-141,143,335-345,350-357,363,501,531,799-806,819
+server/internal/handler/daemon_test.go
+  h_bcae9e5506a814 994-997,1020-1021,4510-4511,4513-4519,4524-4525,4541-4554,4562-4565,4570,4575-4576,4578-4579,4581-4582,4589-4611,4650-4653,4662,4665-4666,4670-4671
+server/internal/handler/fail_task_successor_test.go
+  h_bcae9e5506a814 512-518,520,522-523,525,528-530
+server/internal/handler/file.go
+  h_bcae9e5506a814 5,19,486-487,567-584,1458-1463,1465-1470,1516-1592,1594
+server/internal/handler/file_test.go
+  h_bcae9e5506a814 628-637,639-643,645-650
+server/internal/handler/github.go
+  h_bcae9e5506a814 1922-1926
+server/internal/handler/github_test.go
+  h_bcae9e5506a814 2223,2228
+server/internal/handler/inbox_test.go
+  h_bcae9e5506a814 70-80
+server/internal/handler/issue.go
+  h_bcae9e5506a814 45-47,121,123-136,144-147,151-154,217-218,287-288,313,328-329,1284-1287,1554-1565,1648,2376,2383,2462,2469,3451-3457,3881-3884,3984,4206-4208
+server/internal/handler/issue_child_done.go
+  h_bcae9e5506a814 13,109,445,759,816
+server/internal/handler/issue_child_done_batch_stage_test.go
+  h_bcae9e5506a814 89-92,128-130
+server/internal/handler/issue_child_done_resolver_test.go
+  h_bcae9e5506a814 71,73,186,190,282,335,337,401,447,470
+server/internal/handler/issue_limit_validation_test.go
+  h_bcae9e5506a814 164-173,175-180
+server/internal/handler/issue_sort_test.go
+  h_bcae9e5506a814 13-34,191-310
+server/internal/handler/issue_status.go
+  h_bcae9e5506a814 7,37,50-51,56,63,65,82,92,165-172,194,199,201,225-226,232,239,266,333-340,352,374-385,401-403,418-434,507-509,511-513,516,519,545-547,579-581,587-591,598-603,626-627,630,641,645-654,656-659,701-705
+server/internal/handler/issue_status_compatibility_test.go
+  h_bcae9e5506a814 1-246
+server/internal/handler/issue_status_icon_test.go
+  h_bcae9e5506a814 1-95
+server/internal/handler/issue_status_migration_test.go
+  h_bcae9e5506a814 1-132
+server/internal/handler/issue_status_reorder_test.go
+  h_bcae9e5506a814 9,14-15,22-25,73,79,107,143-147,167,190-193,196,198-199,202-203,245,263-349
+server/internal/handler/issue_status_test.go
+  h_bcae9e5506a814 40-42,89-90,96-98,121-161,214-219,341-371,376-377,391-392,414-416,418-419,443,507,654,666-668,670,679-712,801-802,804,820-821,838,850,854,986-989,994,998,1125-1126,1140-1141,1145-1148,1154,1170,1186,1190-1191,1206,1225,1228,1231,1235-1236,1270-1271,1284-1285,1305,1320-1321,1326,1345-1346,1363-1364,1392-1393,1450-1452,1459,1474,1483,1529-1531,1539-1541,1545,1564,1596,1621,1660,1681-1682,1723-1726,1732,1737-1738,1743,1828,1832,1836,1846,1881,1910,1937
+server/internal/handler/issue_table_concrete_status_test.go
+  h_bcae9e5506a814 1-113
+server/internal/handler/issue_table_group.go
+  h_bcae9e5506a814 62,74,76,84,88-89,94-99,101-105,112,118,120,128,130,134,140-151,162-165,172-185,200-205,218-220,226-231,236,239-241,249,294-302,304-309,311-322,327,330,339,342-343,346,431,453-495,501-507,557,560-562,567-570,588-598,624,628-629,727-735,773-776,999,1020,1175-1198
+server/internal/handler/issue_table_query.go
+  h_bcae9e5506a814 84-91,94-98,114-115
+server/internal/handler/issue_table_rows.go
+  h_bcae9e5506a814 355-362
+server/internal/handler/issue_table_status_category_test.go
+  h_bcae9e5506a814 16-17,33,55,77-114,121,140-141,143-144,154,158,188-189,203,224-225,232,239,256-258,293,311-313,315-317,368-369,379,408,538,552,556,567
+server/internal/handler/issue_table_status_order_test.go
+  h_bcae9e5506a814 1-38
+server/internal/handler/issue_triage_guard.go
+  h_bcae9e5506a814 1-81
+server/internal/handler/issue_triage_guard_test.go
+  h_bcae9e5506a814 1-201
+server/internal/handler/issue_triage_no_run_test.go
+  h_bcae9e5506a814 1-576
+server/internal/handler/issue_trigger_backlog_category_test.go
+  h_bcae9e5506a814 14-15,25,47,57-58,61
+server/internal/handler/lark.go
+  h_bcae9e5506a814 404
+server/internal/handler/plugin_action.go
+  h_bcae9e5506a814 509,518-521
+server/internal/handler/plugin_hook_test.go
+  h_bcae9e5506a814 15-16,361,364,369,372-373,376,381-394,401-420
+server/internal/handler/plugin_test.go
+  h_bcae9e5506a814 62-65,79,256,308,318,324
+server/internal/handler/quick_action.go
+  h_bcae9e5506a814 871-883
+server/internal/handler/reaction.go
+  h_bcae9e5506a814 5,10,74-75,94-104,106-110,163-164,183-194,196-199
+server/internal/handler/resource_label_cascade_test.go
+  h_bcae9e5506a814 302-305,308
+server/internal/handler/search_timeout_test.go
+  h_bcae9e5506a814 72-74,77
+server/internal/handler/skill_import_archive.go
+  h_bcae9e5506a814 108,110-111,114,118,121-124,154,156-157,160,179,182-185,205-230
+server/internal/handler/skill_import_archive_directory_markers_test.go
+  h_bcae9e5506a814 1-53
+server/internal/handler/skill_import_archive_test.go
+  h_bcae9e5506a814 122-160,179-189,217-273
+server/internal/handler/source_context.go
+  h_bcae9e5506a814 170-171,173-175,180-182,189-191,221-223,230-232,267
+server/internal/handler/subscriber_revoke_race_test.go
+  h_bcae9e5506a814 75,111-118
+server/internal/handler/task_lifecycle.go
+  h_bcae9e5506a814 216-222
+server/internal/handler/timeline_hardcap_test.go
+  h_bcae9e5506a814 57,103-119,165,169,210,213,217-218,221,227-229,245,278,329,379,429,475,497,500
+server/internal/handler/webhook_status_resolver_test.go
+  h_bcae9e5506a814 69,71
+server/internal/handler/workspace.go
+  h_bcae9e5506a814 817-821,826
+server/internal/handler/workspace_delete_fence_test.go
+  h_bcae9e5506a814 85-86,94,118,136,150
+server/internal/handler/workspace_delete_lock_test.go
+  h_bcae9e5506a814 44-46
+server/internal/handler/workspace_delete_manifest_test.go
+  h_bcae9e5506a814 71,93
+server/internal/handler/workspace_delete_task_discovery_test.go
+  h_bcae9e5506a814 287-297,308,312,398,437,576-578,586,621
+server/internal/integrations/dingtalk/ack.go
+  h_bcae9e5506a814 5,15,18-34,36-45,50,54-55,57,61,64-82,84-91,95-99,101-115,119-136,138,141-153,155-158,161-167,172-190,192,195-219
+server/internal/integrations/dingtalk/ack_archive_test.go
+  h_bcae9e5506a814 1-114
+server/internal/integrations/dingtalk/ack_batch.go
+  h_bcae9e5506a814 1-160
+server/internal/integrations/dingtalk/ack_batch_test.go
+  h_bcae9e5506a814 1-394
+server/internal/integrations/dingtalk/ack_failure_boundaries_test.go
+  h_bcae9e5506a814 1-99
+server/internal/integrations/dingtalk/ack_test.go
+  h_bcae9e5506a814 5-7,17,21-33,35,37-52,54-67,69-73,75-84,86-93,96-137,140-147
+server/internal/integrations/dingtalk/emotion.go
+  h_bcae9e5506a814 1-67
+server/internal/integrations/dingtalk/inbound.go
+  h_bcae9e5506a814 119-121,123-130,166-169,172-173,184-189,197-202,213-227,241-247,317,337,381-384,403,408-415,803
+server/internal/integrations/dingtalk/inbound_boundary_test.go
+  h_bcae9e5506a814 50,55
+server/internal/integrations/dingtalk/inbound_contract_test.go
+  h_bcae9e5506a814 11-12
+server/internal/integrations/dingtalk/inbound_matrix_test.go
+  h_bcae9e5506a814 257-259,276-280
+server/internal/integrations/dingtalk/inbound_optional_metadata_test.go
+  h_bcae9e5506a814 1-31
+server/internal/integrations/dingtalk/inbound_quote_aliases_test.go
+  h_bcae9e5506a814 1-95
+server/internal/integrations/dingtalk/inbound_test.go
+  h_bcae9e5506a814 35,75-112,515,551,565,576-578,586,588,599,602,614-616,999-1001,1041
+server/internal/integrations/dingtalk/markdown.go
+  h_bcae9e5506a814 4,6,10-13,17-21,31,54-127,134-139,175,177-178,180-187,195,200
+server/internal/integrations/dingtalk/markdown_test.go
+  h_bcae9e5506a814 9-23,25-33,142,159-160,170-204
+server/internal/integrations/dingtalk/outbound.go
+  h_bcae9e5506a814 5,16,24,42,46-49,56,59-60,64-90,111-128,130,135,147,155-172,174,187-189,192-200,204-245
+server/internal/integrations/dingtalk/outbound_boundary_test.go
+  h_bcae9e5506a814 1-44
+server/internal/integrations/dingtalk/outbound_db_test.go
+  h_bcae9e5506a814 1-227
+server/internal/integrations/dingtalk/outbound_image_quote_test.go
+  h_bcae9e5506a814 1-78
+server/internal/integrations/dingtalk/outbound_layout_test.go
+  h_bcae9e5506a814 1-48
+server/internal/integrations/dingtalk/outbound_payload_test.go
+  h_bcae9e5506a814 1-81
+server/internal/integrations/dingtalk/outbound_quote.go
+  h_bcae9e5506a814 1-51
+server/internal/integrations/dingtalk/outbound_quote_regression_test.go
+  h_bcae9e5506a814 1-122
+server/internal/integrations/dingtalk/outbound_quote_test.go
+  h_bcae9e5506a814 1-33
+server/internal/integrations/dingtalk/outbound_send.go
+  h_bcae9e5506a814 8,13,16-18,28-29,34-35,53-54,59-66,68-69,73,81-190,235,240-241
+server/internal/integrations/dingtalk/outbound_send_test.go
+  h_bcae9e5506a814 10,24,27-29,41,52-61,94-110,126-235,406-436
+server/internal/integrations/dingtalk/outbound_test.go
+  h_bcae9e5506a814 5-11,13,18-20,27-30,44-79,81,138-310
+server/internal/integrations/dingtalk/reaction_interest_test.go
+  h_bcae9e5506a814 1-348
+server/internal/integrations/dingtalk/replier.go
+  h_bcae9e5506a814 111-118,155,157,238-259,298-299,306-307,314-333
+server/internal/integrations/dingtalk/replier_links_test.go
+  h_bcae9e5506a814 1-85
+server/internal/integrations/dingtalk/replier_test.go
+  h_bcae9e5506a814 4-7,14,19,22,31,69-180
+server/internal/integrations/dingtalk/reply_boundaries_test.go
+  h_bcae9e5506a814 1-102
+server/internal/integrations/dingtalk/reply_source.go
+  h_bcae9e5506a814 1-127
+server/internal/integrations/dingtalk/reply_source_test.go
+  h_bcae9e5506a814 1-117
+server/internal/integrations/dingtalk/resolvers.go
+  h_bcae9e5506a814 9,51,104-125,348-363,374,391,411,451-452,486,526-533
+server/internal/integrations/dingtalk/resolvers_test.go
+  h_bcae9e5506a814 49-57,67,72,414-463
+server/internal/integrations/dingtalk/token.go
+  h_bcae9e5506a814 46
+server/internal/integrations/lark/install_session_redis_store.go
+  h_bcae9e5506a814 1-187
+server/internal/integrations/lark/install_session_store.go
+  h_bcae9e5506a814 1-170
+server/internal/integrations/lark/install_session_store_test.go
+  h_bcae9e5506a814 1-507
+server/internal/integrations/lark/registration.go
+  h_bcae9e5506a814 61-66,268-277,306-308
+server/internal/integrations/lark/registration_service.go
+  h_bcae9e5506a814 67-73,107-113,115-123,132-135,140-162,212-215,250-257,276,278-284,287-294,297-353,356-359,361-362,456-477,487,517,521-532,534-552,554,596,607,650,683,687,700,708,726,752,764,771,774,847-858
+server/internal/integrations/lark/registration_service_test.go
+  h_bcae9e5506a814 91-117,126,130,134,136,140,149-192,196-199,202,204-206,208-209,211-212,216-233,239-262,371-375,436-441,443,460-531
+server/internal/integrations/lark/registration_test.go
+  h_bcae9e5506a814 226-251,253
+server/internal/integrations/wecom/inbound_media_test.go
+  h_bcae9e5506a814 53-56,67
+server/internal/integrations/wecom/installation_probe_db_test.go
+  h_bcae9e5506a814 285-289,316-344
+server/internal/integrations/wecom/markdown_test.go
+  h_bcae9e5506a814 5,7,313-334,343-379,382,384-386,411-417,430
+server/internal/integrations/wecom/media_download.go
+  h_bcae9e5506a814 75-82,106,120,124
+server/internal/integrations/wecom/media_download_test.go
+  h_bcae9e5506a814 227-229,231-232,235,245
+server/internal/integrations/wecom/media_ingest_test.go
+  h_bcae9e5506a814 104-107,111
+server/internal/integrations/wecom/media_upload_test.go
+  h_bcae9e5506a814 95
+server/internal/integrations/wecom/outbound.go
+  h_bcae9e5506a814 181,287-292,308
+server/internal/integrations/wecom/outbound_whitespace_test.go
+  h_bcae9e5506a814 1-121
+server/internal/integrations/wecom/relay_outbound.go
+  h_bcae9e5506a814 1251-1258,1319
+server/internal/integrations/wecom/relay_settle_budget_test.go
+  h_bcae9e5506a814 72,107
+server/internal/integrations/wecom/trace_test.go
+  h_bcae9e5506a814 507-511,524-526,539,547-555,563
+server/internal/integrations/wecom/ws_frame.go
+  h_bcae9e5506a814 723-743
+server/internal/issueguard/duplicate.go
+  h_bcae9e5506a814 45-59,79,86,116,123
+server/internal/issuestatus/issuestatus.go
+  h_bcae9e5506a814 3-5,7-10,26,37-47,66-80,98,105-106,112-123,125,128,131-218,231-232,279-281,302-303,311,320-327,332,350,380,397,400,421-450,452-460,505,509,620,644-657,688,694-695,697,700-707,710,713-720,736-743,750-751,755-757,771-772,775
+server/internal/issuestatus/issuestatus_test.go
+  h_bcae9e5506a814 6,18-52,56-60,103,121-123,151-152,154,202-203,233,237-246,249-297,300,317-321,357,379,383-384,390,394-395,399,403-404,414,478,532,534,538-539,568,622,636-637,641-642,648,652-653,666-678
+server/internal/issuestatus/lifecycle_test.go
+  h_bcae9e5506a814 1-66
+server/internal/issuestatus/mixed_categories_test.go
+  h_bcae9e5506a814 1-44
+server/internal/maintenance/http.go
+  h_bcae9e5506a814 1-159
+server/internal/maintenance/http_test.go
+  h_bcae9e5506a814 1-151
+server/internal/maintenance/job.go
+  h_bcae9e5506a814 1-367
+server/internal/maintenance/job_test.go
+  h_bcae9e5506a814 1-556
+server/internal/maintenance/status_category.go
+  h_bcae9e5506a814 1-200
+server/internal/migrations/issue_triage_state_migration_test.go
+  h_bcae9e5506a814 1-113
+server/internal/migrations/triage_status_key_reservation_test.go
+  h_bcae9e5506a814 1-223
+server/internal/selfhosttelemetry/client.go
+  h_bcae9e5506a814 1-85
+server/internal/selfhosttelemetry/client_test.go
+  h_bcae9e5506a814 1-129
+server/internal/selfhosttelemetry/collector.go
+  h_bcae9e5506a814 1-87
+server/internal/selfhosttelemetry/config.go
+  h_bcae9e5506a814 1-32
+server/internal/selfhosttelemetry/event.go
+  h_bcae9e5506a814 1-125
+server/internal/selfhosttelemetry/event_test.go
+  h_bcae9e5506a814 1-208
+server/internal/selfhosttelemetry/postgres_test.go
+  h_bcae9e5506a814 1-417
+server/internal/selfhosttelemetry/store.go
+  h_bcae9e5506a814 1-201
+server/internal/selfhosttelemetry/worker.go
+  h_bcae9e5506a814 1-242
+server/internal/selfhosttelemetry/worker_test.go
+  h_bcae9e5506a814 1-444
+server/internal/service/agent_ready.go
+  h_bcae9e5506a814 7,76-78,86-107,161-182,192-224,242-243,251-256,262-264,281-299
+server/internal/service/autopilot.go
+  h_bcae9e5506a814 335-361,369,852,1101-1102
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_bcae9e5506a814 69-71
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_bcae9e5506a814 51-55
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_bcae9e5506a814 233-247,385-393
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  h_bcae9e5506a814 205-212
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_bcae9e5506a814 41-50
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  h_bcae9e5506a814 186
+server/internal/service/builtin_skills_test.go
+  h_bcae9e5506a814 441-442,691,693,698,813-818
+server/internal/service/channel_media_reconciler_test.go
+  h_bcae9e5506a814 410-411
+server/internal/service/delegated_failure_mixed_categories_test.go
+  h_bcae9e5506a814 1-55
+server/internal/service/delegated_failure_recovery_test.go
+  h_bcae9e5506a814 5,10,15-16,21-267,556-657,1173-1235
+server/internal/service/duplicate_pending_task_test.go
+  h_bcae9e5506a814 75,80,102-158
+server/internal/service/issue.go
+  h_bcae9e5506a814 731-735,739,781-783,816,861
+server/internal/service/issue_trigger.go
+  h_bcae9e5506a814 107-110,114-125
+server/internal/service/main_test.go
+  h_bcae9e5506a814 1-100
+server/internal/service/plugin_event_dispatch_test.go
+  h_bcae9e5506a814 240-243
+server/internal/service/plugin_storage_db_test.go
+  h_bcae9e5506a814 26
+server/internal/service/reason_code_test.go
+  h_bcae9e5506a814 8,78-143
+server/internal/service/resolve_originator_test.go
+  h_bcae9e5506a814 21-22,25,351-362
+server/internal/service/source_context.go
+  h_bcae9e5506a814 149-152,346,412-414
+server/internal/service/source_context_cleanup_budget_test.go
+  h_bcae9e5506a814 11,21-38,77,160
+server/internal/service/source_context_test.go
+  h_bcae9e5506a814 582,1008-1011,1013-1023,1030,1032-1045,1059-1064
+server/internal/service/task.go
+  h_bcae9e5506a814 741-753,1126,1134,1152,1192,1200,1248-1249,1252,1257-1259,1348-1357,1385-1386,1392-1393,1407-1408,1416,1422,1425-1426,1429-1432,4873-4887,5229-5236,5241,5368-5376,5518-5532,5549-5559,5574-5585,5678,5694,5711-5715,5739-5741,5778,5781,5783,5927-5934,6089-6092,6135-6151,6404-6424,7442-7443,7445-7446,7461-7462,7476-7478
+server/internal/service/task_cancel_finalize_test.go
+  h_bcae9e5506a814 19
+server/internal/service/task_channel_media_race_test.go
+  h_bcae9e5506a814 452-454,461
+server/internal/service/task_claim_race_test.go
+  h_bcae9e5506a814 19,97
+server/internal/service/task_dedup_head_sha_test.go
+  h_bcae9e5506a814 26,176-183,213,217
+server/internal/service/task_triage_guard.go
+  h_bcae9e5506a814 1-122
+server/internal/service/task_triage_guard_test.go
+  h_bcae9e5506a814 1-43
+server/migrations/468_drop_reference_only_column.down.sql
+  h_bcae9e5506a814 1-11
+server/migrations/468_drop_reference_only_column.up.sql
+  h_bcae9e5506a814 1-16
+server/migrations/469_issue_status_lifecycle_categories.down.sql
+  h_bcae9e5506a814 1-3
+server/migrations/469_issue_status_lifecycle_categories.up.sql
+  h_bcae9e5506a814 1-43
+server/migrations/470_issue_status_icon.down.sql
+  h_bcae9e5506a814 1
+server/migrations/470_issue_status_icon.up.sql
+  h_bcae9e5506a814 1-3
+server/migrations/471_comment_deleted_at.down.sql
+  h_bcae9e5506a814 1-14
+server/migrations/471_comment_deleted_at.up.sql
+  h_bcae9e5506a814 1-11
+server/migrations/472_agent_task_queue_chat_session_index.down.sql
+  h_bcae9e5506a814 1
+server/migrations/472_agent_task_queue_chat_session_index.up.sql
+  h_bcae9e5506a814 1-11
+server/migrations/473_drop_agent_task_queue_chat_with_session_index.down.sql
+  h_bcae9e5506a814 1-6
+server/migrations/473_drop_agent_task_queue_chat_with_session_index.up.sql
+  h_bcae9e5506a814 1-4
+server/migrations/474_dingtalk_bot_identity_workspace_index.down.sql
+  h_bcae9e5506a814 1
+server/migrations/474_dingtalk_bot_identity_workspace_index.up.sql
+  h_bcae9e5506a814 1-4
+server/migrations/475_issue_status_key_not_reserved.down.sql
+  h_bcae9e5506a814 1-2
+server/migrations/475_issue_status_key_not_reserved.up.sql
+  h_bcae9e5506a814 1-12
+server/migrations/476_reserve_triage_status_key.down.sql
+  h_bcae9e5506a814 1
+server/migrations/476_reserve_triage_status_key.up.sql
+  h_bcae9e5506a814 1-12
+server/migrations/477_issue_effective_status_triage.down.sql
+  h_bcae9e5506a814 1
+server/migrations/477_issue_effective_status_triage.up.sql
+  h_bcae9e5506a814 1-9
+server/migrations/478_issue_status_category_expand.down.sql
+  h_bcae9e5506a814 1-4
+server/migrations/478_issue_status_category_expand.up.sql
+  h_bcae9e5506a814 1-46
+server/migrations/479_instance_telemetry_state.down.sql
+  h_bcae9e5506a814 1
+server/migrations/479_instance_telemetry_state.up.sql
+  h_bcae9e5506a814 1-19
+server/migrations/480_instance_telemetry_state_singleton_index.down.sql
+  h_bcae9e5506a814 1
+server/migrations/480_instance_telemetry_state_singleton_index.up.sql
+  h_bcae9e5506a814 1-2
+server/migrations/481_instance_telemetry_state_primary_key.down.sql
+  h_bcae9e5506a814 1
+server/migrations/481_instance_telemetry_state_primary_key.up.sql
+  h_bcae9e5506a814 1-2
+server/migrations/482_agent_task_queue_telemetry_started_index.down.sql
+  h_bcae9e5506a814 1
+server/migrations/482_agent_task_queue_telemetry_started_index.up.sql
+  h_bcae9e5506a814 1-3
+server/migrations/483_issue_triage_state.down.sql
+  h_bcae9e5506a814 1-3
+server/migrations/483_issue_triage_state.up.sql
+  h_bcae9e5506a814 1-34
+server/migrations/484_issue_triage_state_index.down.sql
+  h_bcae9e5506a814 1
+server/migrations/484_issue_triage_state_index.up.sql
+  h_bcae9e5506a814 1-6
+server/migrations/485_maintenance_job.down.sql
+  h_bcae9e5506a814 1-2
+server/migrations/485_maintenance_job.up.sql
+  h_bcae9e5506a814 1-25
+server/migrations/486_maintenance_job_id_index.down.sql
+  h_bcae9e5506a814 1-2
+server/migrations/486_maintenance_job_id_index.up.sql
+  h_bcae9e5506a814 1
+server/migrations/487_maintenance_job_idempotency_index.down.sql
+  h_bcae9e5506a814 1-2
+server/migrations/487_maintenance_job_idempotency_index.up.sql
+  h_bcae9e5506a814 1
+server/migrations/488_maintenance_job_active_index.down.sql
+  h_bcae9e5506a814 1-2
+server/migrations/488_maintenance_job_active_index.up.sql
+  h_bcae9e5506a814 1
+server/migrations/489_issue_triage_state_validate.down.sql
+  h_bcae9e5506a814 1-7
+server/migrations/489_issue_triage_state_validate.up.sql
+  h_bcae9e5506a814 1-8
+server/migrations/490_drop_triage_status_key_reservation.down.sql
+  h_bcae9e5506a814 1-3
+server/migrations/490_drop_triage_status_key_reservation.up.sql
+  h_bcae9e5506a814 1-22
+server/pkg/agent/agent.go
+  h_bcae9e5506a814 212-215,297
+server/pkg/agent/claude.go
+  h_bcae9e5506a814 174,231,367,378-391,552-557,585,1155
+server/pkg/agent/claude_deadlock_test.go
+  h_bcae9e5506a814 38-57,59-61
+server/pkg/agent/claude_test.go
+  h_bcae9e5506a814 33,73,284
+server/pkg/agent/claude_usage_test.go
+  h_bcae9e5506a814 1-192
+server/pkg/agent/codebuddy.go
+  h_bcae9e5506a814 206,238,353,364-379,514-519,543
+server/pkg/agent/codebuddy_test.go
+  h_bcae9e5506a814 387
+server/pkg/agent/codebuddy_usage_test.go
+  h_bcae9e5506a814 1-197
+server/pkg/agent/codex.go
+  h_bcae9e5506a814 104-109,994,1544,2306,2426-2441,3276,3376,3446-3452,3587-3591,3862-3874,3972
+server/pkg/agent/codex_cleanup_unix_test.go
+  h_bcae9e5506a814 16-36,38-39,41-42,44,47-51,55-58,67-68,70-72,74-75,79-83,87-88,91,99-101,109-117,119-122,124-126,128-129
+server/pkg/agent/codex_test.go
+  h_bcae9e5506a814 924-925,1011,2787-2797,3094,3149-3161,3181,3210-3212,3431
+server/pkg/agent/codex_thread_id_race_test.go
+  h_bcae9e5506a814 1-74
+server/pkg/agent/cursor_liveness_test.go
+  h_bcae9e5506a814 177-192,272-281
+server/pkg/agent/dim_test.go
+  h_bcae9e5506a814 105
+server/pkg/agent/dsh.go
+  h_bcae9e5506a814 19-23,257,287,377,455
+server/pkg/agent/grok_test.go
+  h_bcae9e5506a814 667-711
+server/pkg/agent/hermes.go
+  h_bcae9e5506a814 842-844
+server/pkg/agent/launch.go
+  h_bcae9e5506a814 180-181,183-185
+server/pkg/agent/openclaw_stdout.go
+  h_bcae9e5506a814 18-19
+server/pkg/agent/openclaw_stdout_test.go
+  h_bcae9e5506a814 54,97-98,191-192,213,376-377
+server/pkg/agent/opencode.go
+  h_bcae9e5506a814 49-66,366,458-460,528-530,728-730
+server/pkg/agent/opencode_stdin_helper_test.go
+  h_bcae9e5506a814 15-18,73-76
+server/pkg/agent/opencode_usage_test.go
+  h_bcae9e5506a814 1-123
+server/pkg/agent/qwen.go
+  h_bcae9e5506a814 381-387
+server/pkg/agent/qwen_test.go
+  h_bcae9e5506a814 155,337
+server/pkg/agent/qwen_usage_test.go
+  h_bcae9e5506a814 1-24
+server/pkg/agent/run_collect.go
+  h_bcae9e5506a814 40-42,65-67
+server/pkg/agent/run_collect_lifecycle_test.go
+  h_bcae9e5506a814 38,53-57,100-101,103,110,138,143,166-176,190-192,214,250,302,367
+server/pkg/agent/run_collect_quiet_test.go
+  h_bcae9e5506a814 47,54,60-63,65-68,96-109,118-119,154-155,157,160,174,190,193,220-221,232,239,251,309-310,313
+server/pkg/agent/run_collect_test.go
+  h_bcae9e5506a814 54,58-64,71-72,149-161,196,239,279-280,283,302-303,357-358,363-364,375-376,378,383-384
+server/pkg/agent/stream_scanner_test.go
+  h_bcae9e5506a814 44-45
+server/pkg/agent/usage_contract_test.go
+  h_bcae9e5506a814 1-90
+server/pkg/db/generated/agent.sql.go
+  h_bcae9e5506a814 4323,4329,4341,4490-4497,4598,4616-4621,4634-4636,4647-4652,4669-4670,4685-4686,5733,5746-5747,5757-5771,5820-5821,5850
+server/pkg/db/generated/attachment.sql.go
+  h_bcae9e5506a814 329-361,1126-1206,1222-1227
+server/pkg/db/generated/chat.sql.go
+  h_bcae9e5506a814 90-93
+server/pkg/db/generated/comment.sql.go
+  h_bcae9e5506a814 20,50,90,137,149-167,191,236,238,276,330,336-368,371,376-378,381-387,392,418,424,455,461,503,509,551,557,561,602,617,653,665,703,765,779,787,801,830,862,878,891,901,935,976,989,1039,1052-1053,1112,1125,1173,1219,1254,1320,1335,1339-1340,1422,1464,1496,1539,1584,1617,1660,1692,1699,1708,1721,1726,1733,1766,1818,1881-2005,2014-2015,2025-2026,2049-2100,2105-2127,2136,2162,2185,2192-2193,2214,2232,2263,2294
+server/pkg/db/generated/comment_row.go
+  h_bcae9e5506a814 25,51
+server/pkg/db/generated/issue.sql.go
+  h_bcae9e5506a814 178-198,233,306,320,397,486,533,546,550-553,607,613,617-620,685,691,727,733,774,780,830,855,896,925-938,940,989,1002,1058,1483-1511,1556,1602,1652,1708,1765,1810,1855,1922,1943,1989
+server/pkg/db/generated/issue_property.sql.go
+  h_bcae9e5506a814 129,170,284,334
+server/pkg/db/generated/issue_status.sql.go
+  h_bcae9e5506a814 16,23,53,69-70,79,87,91,95,105,118,134,150,176,182,208,214,216,252,265,269,271-281,290-291,314,329,396-397,399,401-402,407-410,417-419,421-426,437-440,442-443,448,451-452,460,464-465,467-468,471,478,492,511
+server/pkg/db/generated/models.go
+  h_bcae9e5506a814 565,765-775,805,902,1035-1056
+server/pkg/db/generated/reaction.sql.go
+  h_bcae9e5506a814 80-95
+server/pkg/db/queries/agent.sql
+  h_bcae9e5506a814 1087-1094,1107,1113,1125,1176-1181,1184,2120-2121,2135-2136,2146-2160,2563-2564,2569-2571
+server/pkg/db/queries/attachment.sql
+  h_bcae9e5506a814 87-93,184-189,198-222
+server/pkg/db/queries/chat.sql
+  h_bcae9e5506a814 336-339
+server/pkg/db/queries/comment.sql
+  h_bcae9e5506a814 111,157,198,205,214,227,232,239,304,330,347,382-383,510-511,532,550,569,579-591,597,601,605-689,693-694,702,786
+server/pkg/db/queries/issue.sql
+  h_bcae9e5506a814 69-82,112-127,332-335,347-350
+server/pkg/db/queries/issue_status.sql
+  h_bcae9e5506a814 2,7-8,11-14,16-17,21-22,27,29-39,55,63,67,78,82,99,109-110,147,155,165-167,169-170,175
+server/pkg/db/queries/reaction.sql
+  h_bcae9e5506a814 43-47
+server/pkg/publicapi/v1/openapi.yaml
+  h_bcae9e5506a814 366-369
+server/pkg/publicapi/v1/types.go
+  h_bcae9e5506a814 76-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "3d5104c4f03328ea6fbc5288012dfec255f0f60e",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

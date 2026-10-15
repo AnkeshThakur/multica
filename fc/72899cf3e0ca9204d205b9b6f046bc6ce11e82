@@ -1,0 +1,19 @@
+apps/admin/components/detail-panel/onepassword-vault-section.tsx
+  s_81991ac9157984::t_87ba710cd6e93e 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "fc72899cf3e0ca9204d205b9b6f046bc6ce11e82",
+  "prompts": {},
+  "sessions": {
+    "s_81991ac9157984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a985-7eff-78e3-9770-ad62e2c25ea6",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

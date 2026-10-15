@@ -1,0 +1,230 @@
+server/internal/sandboxcontrol/file_paths.go
+  s_8e2583619986b3::t_66c56ac9ee493d 1-41
+  s_8e2583619986b3::t_30606efbdbad94 42-43
+server/internal/sandboxapi/contract_test.go
+  s_8e2583619986b3::t_31c8af014bfcf5 1-4,6-10,13-14,19,71,99,116,128
+  s_8e2583619986b3::t_979c2cd53aa2b2 5,15-18,20-26,28-33,42-70,72-98,100-115,117-127
+  s_8e2583619986b3::t_c29a9723094919 34-41
+  s_8e2583619986b3::t_f94e7f116016bc 11-12,27
+server/internal/sandboxapi/handler_test.go
+  s_8e2583619986b3::t_318753ef5da6e3 1-7,9-15,34-35,115,117,190-191
+  s_8e2583619986b3::t_5db0032d088c52 8,16-33,36-114,116,118-189
+  s_8e2583619986b3::t_058320b8483010 192-194
+server/internal/opensandbox/client_test.go
+  s_8e2583619986b3::t_1c67292bd7b249 1-18,36-38,102-104,209-211,226-228,295,372
+  s_8e2583619986b3::t_f7f546115beb74 229-230,238-239,246,253-255,291-294
+  s_8e2583619986b3::t_b6145b976aad13 19-35,39-101,105-151,153-208,212-225,296-322,341-371
+  s_8e2583619986b3::t_825c88535a1ad6 323-340
+  s_8e2583619986b3::t_62e3737c5a033b 152,231-237,240-245,247-252,256-290
+server/internal/sandboxapi/token_test.go
+  s_8e2583619986b3::t_318753ef5da6e3 1-22
+  s_8e2583619986b3::t_38480bfa9b1552 23-48
+scripts/validate-sandbox-api.py
+  s_8e2583619986b3::t_7db048f086c60a 1-3,5-67,71-116,120-132,134-141,199-212,214-230,235,237,239-252
+  s_8e2583619986b3::t_dafbe027b303cb 118-119,133
+  s_8e2583619986b3::t_7a53bf8eeeed09 144,157-159
+  s_8e2583619986b3::t_8f9896a3a95808 68-70
+  s_8e2583619986b3::t_880522981beb11 145-156,197
+  s_8e2583619986b3::t_bc85e558dc8b12 213
+  s_8e2583619986b3::t_d32fa85b341fce 117
+  s_8e2583619986b3::t_2a2ca1e6965f0f 142-143,160-167,169-187,189-196,198,231-232
+  s_8e2583619986b3::t_79592f6a34d3ea 168,188,233-234
+  s_8e2583619986b3::t_9858f4e1650adf 4,236,238
+docs/engineering/sandbox-api.md
+  s_8e2583619986b3::t_bafc66a799af5e 23-24
+  s_8e2583619986b3::t_3140f71cbe2159 100-101
+  s_8e2583619986b3::t_3954484f6c12d2 5-6,33-37,46-53
+  s_8e2583619986b3::t_f1ccb401d4cc0d 10-21
+  s_8e2583619986b3::t_2f276a03952e5a 96-99,102
+  s_8e2583619986b3::t_8906b1c6a7620a 55-65,68
+  s_8e2583619986b3::t_162e0922cafa79 1-4,7-9,22,25-32,38-45,54,66-67,69-86,88-95,103-115
+  s_8e2583619986b3::t_9e6702f8f25a33 116-122
+  s_8e2583619986b3::t_928f29377e5c71 87
+server/cmd/server/sandbox.go
+  s_8e2583619986b3::t_88d5b1b5ce8fb1 1-200
+server/internal/daemon/daemon_test.go
+  s_8e2583619986b3::t_719b17ecd943b4 554-555
+server/internal/handler/handler.go
+  s_8e2583619986b3::t_b3953f013965fd 204
+server/internal/sandboxcontrol/readiness_test.go
+  s_8e2583619986b3::t_5e66d772dc934f 11-40
+  s_8e2583619986b3::t_b5ddc10fd0063e 1-10,41
+server/internal/opensandbox/file_info_test.go
+  s_8e2583619986b3::t_ec7638d4c7ce5c 1-23
+  s_8e2583619986b3::t_f1c16c00f6948d 24-47
+server/internal/sandboxapi/issuer_auth.go
+  s_8e2583619986b3::t_88d5b1b5ce8fb1 1-57
+server/internal/opensandbox/client_live_test.go
+  s_8e2583619986b3::t_c06b6862af8659 1-19,23,41,91,100,120-121
+  s_8e2583619986b3::t_c9fd50b6d88e4a 20-22,24-40,42-47,52-60,82-90,92-99,101-119
+  s_8e2583619986b3::t_be5138a6187eb5 48-51,61-81
+  s_8e2583619986b3::t_d6ab1f545e0dad 122-126
+server/internal/sandboxapi/issuer_auth_test.go
+  s_8e2583619986b3::t_88d5b1b5ce8fb1 1-33
+  s_8e2583619986b3::t_342eb48ddf433e 34-51
+server/internal/daemon/execenv/sandbox_shell_env_test.go
+  s_8e2583619986b3::t_bafc66a799af5e 1-15
+  s_8e2583619986b3::t_aee9e8c915324f 16-19
+server/internal/daemon/sandbox_env_test.go
+  s_8e2583619986b3::t_bafc66a799af5e 1-26
+  s_8e2583619986b3::t_ca7309ef3fe236 27-42
+server/internal/opensandbox/client.go
+  s_8e2583619986b3::t_995ffbafb958d5 1-3,5-24,26,30-38,48,52-54,56-57,63,72-73,105,107-108,121-122,127,144-146,156,209-210,259-263,410
+  s_8e2583619986b3::t_8a75b24c9b20fb 79-81,112,114-119,212-216,219,258,265,271,280,285-288,293-298,300-320,322-323,325,381-383
+  s_8e2583619986b3::t_66c56ac9ee493d 411-412,417,426
+  s_8e2583619986b3::t_72f3fcb5ac0076 4,75-78,82-87,92,103,106,110-111,113,120,217-218,222,230,241,245,266-270,326-327
+  s_8e2583619986b3::t_8382f49c7d9504 25,27-29,39-47,49-51,55,58-62,64-71,74,88-91,93-102,104,109,123-126,128-143,147-155,157-208,211,220-221,223-229,231-240,242-244,246-257,264,272-279,281-284,321,324,328-342,350-380,384-409
+  s_8e2583619986b3::t_bd0ed999035316 289-292,299
+  s_8e2583619986b3::t_b43c615f9fab0d 343-349,413-416,418-425
+gitops/environments/development/opensandbox-external-secret.yaml
+  s_8e2583619986b3::t_490e5ecf959b84 1-22
+server/cmd/server/sandbox_test.go
+  s_8e2583619986b3::t_0c27855064d85f 1-183
+server/internal/opensandbox/types.go
+  s_8e2583619986b3::t_a07953d46a1b4a 1-10,16-18,22-26,29-30,34,40-41,45-47,54-56,59-61,66-68,70-72,79-80,86-89,91-92,94-95,97,105-106,108,110
+  s_8e2583619986b3::t_bb40b324848ccd 96
+  s_8e2583619986b3::t_66c56ac9ee493d 98-104
+  s_8e2583619986b3::t_516bec2dccbd99 11-15,19-21,27-28,31-33,35-39,42-44,48-53,57-58,62-65,69,73-78,81-85,90,93,107,109
+server/internal/daemon/daemon.go
+  s_8e2583619986b3::t_bafc66a799af5e 180-181,10374
+server/cmd/server/main.go
+  s_8e2583619986b3::t_b3953f013965fd 720
+  s_8e2583619986b3::t_5bf45d55879ccc 721-722
+server/internal/daemon/execenv/codex_shell_env.go
+  s_8e2583619986b3::t_3a9507fd99c934 49-52
+  s_8e2583619986b3::t_bafc66a799af5e 69
+scripts/verify-sandbox-gitops.sh
+  s_8e2583619986b3::t_928f29377e5c71 1-12,15-33
+  s_8e2583619986b3::t_3954484f6c12d2 13-14
+server/internal/sandboxcontrol/file_paths_test.go
+  s_8e2583619986b3::t_ec7638d4c7ce5c 1-41
+  s_8e2583619986b3::t_6924add9e8f9c8 42-74
+server/internal/sandboxcontrol/service_test.go
+  s_8e2583619986b3::t_b5ddc10fd0063e 1-593
+  s_8e2583619986b3::t_1462df10971240 594-597
+server/internal/sandboxcontrol/file_transfer_test.go
+  s_8e2583619986b3::t_4d27bad3444cf6 1-15,26,53,75-76
+  s_8e2583619986b3::t_9da5a7ea48f943 16-25,27-52,54-74
+scripts/run-sandbox-live-test.py
+  s_8e2583619986b3::t_2e73b4c2d33dc5 56-57
+  s_8e2583619986b3::t_da00558981b051 1-46,52-55,58-65
+  s_8e2583619986b3::t_54484c4a800892 47-51
+server/internal/sandboxapi/types.go
+  s_8e2583619986b3::t_0fe424bd4a52c2 1-17,21-90
+  s_8e2583619986b3::t_5f03b4478e0533 18-20
+server/internal/sandboxcontrol/service.go
+  s_8e2583619986b3::t_66c56ac9ee493d 1-219,223-228,232-500,508-673
+  s_8e2583619986b3::t_b5ddc10fd0063e 220-222,229-231,501-507
+  s_8e2583619986b3::t_95e6fbe80745b2 674-677
+docker/agentrunner-runtime/skill-templates/sandbox/SKILL.md
+  s_8e2583619986b3::t_6265a709d9fbcd 104-106
+  s_8e2583619986b3::t_ace1a767be1b49 46-47,57,84,93,101-103,124-131
+  s_8e2583619986b3::t_f1ccb401d4cc0d 63-66
+  s_8e2583619986b3::t_d49b9d6abfe967 1-45,48-56,58-62,67-83,85-92,94-100,107-123,132-157
+gitops/environments/development/patches/deployment-backend.yaml
+  s_8e2583619986b3::t_490e5ecf959b84 16-18,21,23,25-41
+  s_8e2583619986b3::t_9e6702f8f25a33 19-20
+  s_8e2583619986b3::t_3954484f6c12d2 22,24
+server/internal/sandboxstore/types.go
+  s_8e2583619986b3::t_2f9226965901b1 1-79
+  s_8e2583619986b3::t_5cb57901135b82 80-85
+gitops/environments/development/kustomization.yaml
+  s_8e2583619986b3::t_490e5ecf959b84 14
+server/internal/sandboxapi/handler.go
+  s_8e2583619986b3::t_196bc0640c1d29 1-24,29-42,47,65,70-71,76-77,86-88,93,103-104,109-110,115,121,126,132-133,138-140,142,157-161,171,175-177,180-181,185,197,201-205,207-208,218-219,222,227
+  s_8e2583619986b3::t_1c218a46b353e4 48-57
+  s_8e2583619986b3::t_ace1a767be1b49 25-28,43-46,58-64,66-69,72-75,78-85,89-92,94-102,105-108,111-114,116-120,122-125,127-131,134-137,141,143-156,162-170,172-174,178-179,182-184,186-196,198-200,206,209-217,220-221,223-226
+server/internal/sandboxapi/token.go
+  s_8e2583619986b3::t_3d4bd99ae4b889 1-74
+  s_8e2583619986b3::t_09db4e071d6595 75-130
+docs/api/sandbox-v1.yaml
+  s_8e2583619986b3::t_4dd76ccf98674c 1-821
+docs/plans/2026-10-05-opensandbox-skills-integration.md
+  s_8e2583619986b3::t_18219c3ba1df09 1-75
+server/cmd/migrate/main.go
+  s_8e2583619986b3::t_bea0b129182764 352-358
+server/cmd/migrate/migrate_sandbox_index_retry_test.go
+  s_8e2583619986b3::t_ec6a9346559ce3 1-65
+server/cmd/server/router.go
+  s_8e2583619986b3::t_cb0af5cfbffa62 2470-2472
+server/cmd/server/sandbox_live_test.go
+  s_8e2583619986b3::t_642b541d4e03ad 1-108
+server/internal/handler/workspace.go
+  s_8e2583619986b3::t_59d2ad3271ab77 1181-1184
+server/internal/handler/workspace_delete_manifest_test.go
+  s_8e2583619986b3::t_c339093a5c6d0c 118-119
+server/internal/handler/workspace_delete_sandbox_test.go
+  s_8e2583619986b3::t_a1787b5a2fd262 1-75
+server/internal/sandboxcontrol/config.go
+  s_8e2583619986b3::t_c0fa83cde5098b 1-102
+server/internal/sandboxcontrol/config_test.go
+  s_8e2583619986b3::t_aa61f0bc43dc7e 1-53
+server/internal/sandboxstore/postgres.go
+  s_8e2583619986b3::t_c46d68c64fa093 1-299
+server/internal/sandboxstore/postgres_test.go
+  s_8e2583619986b3::t_11b62467fff81a 1-362
+server/migrations/564_sandbox_storage.down.sql
+  s_8e2583619986b3::t_c026b0f6b4a8d3 1-2
+server/migrations/564_sandbox_storage.up.sql
+  s_8e2583619986b3::t_6c9a58be3f0830 1-43
+server/migrations/565_sandbox_environment_id.down.sql
+  s_8e2583619986b3::t_0c57175c6eed54 1
+server/migrations/565_sandbox_environment_id.up.sql
+  s_8e2583619986b3::t_70c1412f6f2a8a 1
+server/migrations/566_sandbox_operation_id.down.sql
+  s_8e2583619986b3::t_9d9215d4471e0c 1
+server/migrations/566_sandbox_operation_id.up.sql
+  s_8e2583619986b3::t_3b304a2d3679ce 1
+server/migrations/567_sandbox_operation_idempotency.down.sql
+  s_8e2583619986b3::t_d9b6e55fb3c7d0 1
+server/migrations/567_sandbox_operation_idempotency.up.sql
+  s_8e2583619986b3::t_c07c2ae322d06c 1
+server/migrations/568_sandbox_environment_upstream.down.sql
+  s_8e2583619986b3::t_70ee99ccbd90a1 1
+server/migrations/568_sandbox_environment_upstream.up.sql
+  s_8e2583619986b3::t_5075c07f9141dd 1
+server/migrations/569_sandbox_environment_quota.down.sql
+  s_8e2583619986b3::t_1c0bcbb1f95f53 1
+server/migrations/569_sandbox_environment_quota.up.sql
+  s_8e2583619986b3::t_30a0ee32227041 1
+server/migrations/570_sandbox_operation_pending.down.sql
+  s_8e2583619986b3::t_afb61cb6a7f2d8 1
+server/migrations/570_sandbox_operation_pending.up.sql
+  s_8e2583619986b3::t_33741268b33624 1
+server/migrations/571_sandbox_environment_reconcile.down.sql
+  s_8e2583619986b3::t_3f431b73dd54a3 1
+server/migrations/571_sandbox_environment_reconcile.up.sql
+  s_8e2583619986b3::t_19d7e62f86d0db 1
+server/migrations/572_task_token_sandbox_claim_binding.down.sql
+  s_8e2583619986b3::t_5855e9a076a032 1-3
+server/migrations/572_task_token_sandbox_claim_binding.up.sql
+  s_8e2583619986b3::t_1af2015210c771 1-6
+server/pkg/db/generated/models.go
+  s_8e2583619986b3::t_0d74c1ea16453e 1364-1407,1556-1565
+server/pkg/db/generated/task_token.sql.go
+  s_8e2583619986b3::t_1c084e766d7af0 15-19,52-53,77,93-94
+server/pkg/db/generated/workspace_delete.sql.go
+  s_8e2583619986b3::t_28983d3f43a008 1209-1222
+server/pkg/db/queries/task_token.sql
+  s_8e2583619986b3::t_eba2cd4a73cbe3 2-5
+server/pkg/db/queries/workspace_delete.sql
+  s_8e2583619986b3::t_fd55b7fbd25543 722-729
+server/pkg/db/task_token_test.go
+  s_8e2583619986b3::t_9205e3a2516f6f 1-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "e51f631bb0d840d53abd0c4e15636f32016691a5",
+  "prompts": {},
+  "sessions": {
+    "s_8e2583619986b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a10c4d-7c15-78c0-8624-109ba3f6784d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
