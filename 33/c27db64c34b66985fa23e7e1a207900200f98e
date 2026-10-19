@@ -1,0 +1,22 @@
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_7080aedf1b4276::t_6d8737914506db 1-63
+gitops/environments/development/agentrunner-generator/kustomization.yaml
+  s_7080aedf1b4276::t_827c5e2957a521 1-7,10-42
+  s_7080aedf1b4276::t_2382b425d83528 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "33c27db64c34b66985fa23e7e1a207900200f98e",
+  "prompts": {},
+  "sessions": {
+    "s_7080aedf1b4276": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2191637b-814b-4ea5-b93e-9ffc95fe62aa",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

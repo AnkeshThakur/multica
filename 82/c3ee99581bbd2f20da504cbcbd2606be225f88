@@ -1,0 +1,21 @@
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_ace56e78d95d3c::t_b93cd2a19ebe5b 71-78
+docker/agentrunner-runtime/README.md
+  s_ace56e78d95d3c::t_b93cd2a19ebe5b 40-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "82c3ee99581bbd2f20da504cbcbd2606be225f88",
+  "prompts": {},
+  "sessions": {
+    "s_ace56e78d95d3c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f6d9-c9ba-7092-bd3a-ee357a9731f6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+server/internal/integrations/openviking/lifecycle.go
+  s_b1dc683175e95a::t_b8840c4ce29adf 1-116
+server/internal/integrations/openviking/data_client_test.go
+  s_b1dc683175e95a::t_c8a149a31c4e91 1-7,9-82,84-86
+  s_b1dc683175e95a::t_d30780f14e09b1 8,83
+server/internal/daemon/types.go
+  s_b1dc683175e95a::t_5c2fdeb1ffa897 91-93
+server/internal/integrations/openviking/lifecycle_test.go
+  s_b1dc683175e95a::t_c8a149a31c4e91 1-77
+.env.example
+  s_b1dc683175e95a::t_d3f2dfca9ef2ef 594
+server/internal/daemon/prompt_test.go
+  s_b1dc683175e95a::t_ff1bace7d056b2 78-96
+deploy/helm/multica/values.yaml
+  s_b1dc683175e95a::t_d3f2dfca9ef2ef 151
+server/internal/integrations/openviking/data_client.go
+  s_b1dc683175e95a::t_b8840c4ce29adf 1-151
+server/cmd/server/router.go
+  s_b1dc683175e95a::t_5c2fdeb1ffa897 1261-1266
+server/internal/handler/daemon.go
+  s_b1dc683175e95a::t_5c2fdeb1ffa897 26-27,2244-2249,3351-3366,3464-3483
+  s_b1dc683175e95a::t_ffe5215d82c422 39
+  s_b1dc683175e95a::t_dd6446b9c17f42 3484-3485
+server/internal/daemon/prompt.go
+  s_b1dc683175e95a::t_5c2fdeb1ffa897 72-85
+server/internal/handler/agent.go
+  s_b1dc683175e95a::t_5c2fdeb1ffa897 386-388
+server/internal/handler/handler.go
+  s_b1dc683175e95a::t_5c2fdeb1ffa897 295-297
+docker-compose.selfhost.yml
+  s_b1dc683175e95a::t_d3f2dfca9ef2ef 148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "04bf60786ba878368db69ab18f44dff28c34d242",
+  "prompts": {},
+  "sessions": {
+    "s_b1dc683175e95a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a944-75c9-75a2-8d31-e5eede6f862e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    }
+  }
+}

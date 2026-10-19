@@ -1,0 +1,25 @@
+docker/agentrunner-runtime/README.md
+  s_f1b4c76acd21a5::t_5f73b89db43060 10-11,40-86
+docker/agentrunner-runtime/Dockerfile
+  s_f1b4c76acd21a5::t_054e6efbff0b61 7-8,51-61
+docker/agentrunner-runtime/agentfarm-bootstrap.sh
+  s_f1b4c76acd21a5::t_3835f34edbd346 17,128-129,141-146,149-201,251-260
+docker/agentrunner-runtime/entrypoint.sh
+  s_f1b4c76acd21a5::t_bf639c62d29bff 26-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "723b157bc56b9d6eddaac36c723602b9067b333e",
+  "prompts": {},
+  "sessions": {
+    "s_f1b4c76acd21a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11178-0af0-7f72-a11e-186f42917a35",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+docker/agent-runtime-base/README.md
+  s_949cfa3d96b88e::t_39c87a00c16a77 120-121,123
+  s_949cfa3d96b88e::t_1937e601bc230e 136-141
+  s_949cfa3d96b88e::t_9aaf40669e1abb 61-62
+  s_949cfa3d96b88e::t_2c663c6f22f7ec 51-55
+scripts/upstream-sync.sh
+  s_949cfa3d96b88e::t_190d1504367f95 288-298
+  s_949cfa3d96b88e::t_fef99caa95d787 327-329
+  s_949cfa3d96b88e::t_776ab3be23b5c0 280-287,299-305
+  s_949cfa3d96b88e::t_adc78b494d5437 4-12,20-25,31-33,36-39,48-67,69-70,72,75,77-79,81-85,89-92,94,98,135-136,146,149-150,173-174,181,183-184,189,192,198-199,207-235,242-243,245,265,269,306,311,324-326
+  s_949cfa3d96b88e::t_bb21be3df7954c 101-134
+  s_949cfa3d96b88e::t_96693c71c97ce0 236-239
+  s_949cfa3d96b88e::t_c8ed7e7a2fb9fb 247-263
+.upstream-sync-cursor
+  s_949cfa3d96b88e::t_df6ff1dc107968 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "cb8fc545b2fbccc16547a67fa8dc16d381213b26",
+  "prompts": {},
+  "sessions": {
+    "s_949cfa3d96b88e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "63a5666d-0c51-4c09-8371-10885a5f95a4",
+        "model": "claude-opus-5"
+      },
+      "human_author": null
+    }
+  }
+}

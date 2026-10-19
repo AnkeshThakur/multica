@@ -1,0 +1,148 @@
+.github/workflows/ci.yml
+  h_bcae9e5506a814 762-777
+.upstream-sync-cursor
+  h_bcae9e5506a814 2-3
+CLI_AND_DAEMON.md
+  h_bcae9e5506a814 624-633
+apps/desktop/package.json
+  h_bcae9e5506a814 4
+apps/docs/content/docs/cli.fr.mdx
+  h_bcae9e5506a814 240,242
+apps/docs/content/docs/cli.ja.mdx
+  h_bcae9e5506a814 232,234
+apps/docs/content/docs/cli.ko.mdx
+  h_bcae9e5506a814 232,234
+apps/docs/content/docs/cli.mdx
+  h_bcae9e5506a814 255,257
+apps/docs/content/docs/cli.zh.mdx
+  h_bcae9e5506a814 232,234
+apps/web/features/landing/i18n/en.ts
+  h_bcae9e5506a814 525-545
+apps/web/features/landing/i18n/ja.ts
+  h_bcae9e5506a814 282-302
+apps/web/features/landing/i18n/ko.ts
+  h_bcae9e5506a814 281-301
+apps/web/features/landing/i18n/zh.ts
+  h_bcae9e5506a814 510-530
+apps/web/package.json
+  h_bcae9e5506a814 3
+docker/agent-runtime-base/docker-bake.hcl
+  h_bcae9e5506a814 39
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_bcae9e5506a814 4-5,22-23,32,384,389-391,395-404,407,410-435,437-455,457-535
+packages/core/realtime/use-realtime-sync.ts
+  h_bcae9e5506a814 5,76-77,703-732,950,994-1020,1063-1066,1862-1865
+packages/views/chat/chat-page.test.tsx
+  h_bcae9e5506a814 6,86,89-93,211,238-251,260,264-368
+packages/views/chat/chat-page.tsx
+  h_bcae9e5506a814 14-15,61-62,64-68,71-73,112,116-117,121,128-129,201,220
+packages/views/chat/components/chat-window.tsx
+  h_bcae9e5506a814 191-192,838-839
+packages/views/chat/components/use-chat-controller.test.tsx
+  h_bcae9e5506a814 87-89
+packages/views/chat/components/use-chat-controller.ts
+  h_bcae9e5506a814 12,317-318,320,324,481,487
+packages/views/chat/components/use-chat-controller.workspace.test.tsx
+  h_bcae9e5506a814 1-167
+packages/views/chat/components/use-chat-input-focus.test.ts
+  h_bcae9e5506a814 1,6-21,58-89
+packages/views/chat/components/use-chat-input-focus.ts
+  h_bcae9e5506a814 3,23,30-39
+packages/views/issues/components/execution-log-section.test.tsx
+  h_bcae9e5506a814 450,453-454,456,459,463-465,468-475
+packages/views/issues/components/execution-log-section.tsx
+  h_bcae9e5506a814 11,32-41,48-52,140,209,259,261-266,268-276,279-326,330-364,367-405,410,416-452
+packages/views/issues/components/issue-run-timeline.test.ts
+  h_bcae9e5506a814 6,8,10-11,89,207-208,216-219,225-248,260,275-276,280-346
+packages/views/issues/components/issue-run-timeline.ts
+  h_bcae9e5506a814 71-72,187,232-237,240-244,246,249,258,269-323
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  h_bcae9e5506a814 193-203,209,211-213,215-226,229-243,253,256-257,259-260
+packages/views/issues/components/issue-runs-dialog.tsx
+  h_bcae9e5506a814 3,35,37,39-40,238-249,256-264,280-281,284-295,300,312-321,323-326,329-330,333-360,370-372,377,379,389,431,434,437-439,442,455-458,460-476,481,488,491-492,495-496,499-506,511,514-515,526-533,588-596,600,652-696
+packages/views/issues/surface/issue-surface.test.tsx
+  h_bcae9e5506a814 26,343,358-369,390,410-420
+packages/views/issues/surface/issue-surface.tsx
+  h_bcae9e5506a814 295-297,407-408,410-416,424-431
+packages/views/issues/surface/use-issue-surface-controller.test.tsx
+  h_bcae9e5506a814 10,1063-1065,1553,1561,1568,1572-1659,1748-1763
+packages/views/issues/surface/use-issue-surface-controller.ts
+  h_bcae9e5506a814 130-132,418-430,503-505,534,580-583,645,686,782,797,862,876,887-890
+packages/views/layout/global-shortcuts.chat.test.tsx
+  h_bcae9e5506a814 4-6,81-104
+packages/views/locales/en/issues.json
+  h_bcae9e5506a814 39-41,765-767,797-798
+packages/views/locales/fr/issues.json
+  h_bcae9e5506a814 39-41,765-767,797-798
+packages/views/locales/ja/issues.json
+  h_bcae9e5506a814 38-40,735-737,762-763
+packages/views/locales/ko/issues.json
+  h_bcae9e5506a814 38-40,735-737,762-763
+packages/views/locales/zh-Hans/issues.json
+  h_bcae9e5506a814 38-40,735-737,762-763
+packages/views/runtimes/utils.test.ts
+  h_bcae9e5506a814 320,322-323,329-331,362-368,397-400
+packages/views/runtimes/utils.ts
+  h_bcae9e5506a814 192-195,252,257-261
+server/cmd/multica/cmd_issue.go
+  h_bcae9e5506a814 281-285,655,660,1667-1677,1760-1766,1829-1833,1927-1930,1946-1952,1961-1969,1978-2014
+server/cmd/multica/cmd_issue_test.go
+  h_bcae9e5506a814 3752,3867,3997-4127
+server/internal/daemon/daemon.go
+  h_bcae9e5506a814 34,6831-6835,6839,7285-7290
+server/internal/daemon/execenv/runtime_config_issue_status_test.go
+  h_bcae9e5506a814 36-50
+server/internal/daemon/execenv/runtime_config_sections.go
+  h_bcae9e5506a814 267,286-290
+server/internal/daemon/health.go
+  h_bcae9e5506a814 17,278-285,288-289,292,295-296,299,303,467-477
+server/internal/daemon/health_test.go
+  h_bcae9e5506a814 526-527,540-577
+server/internal/daemon/workdir_junction_windows_test.go
+  h_bcae9e5506a814 1-173
+server/internal/handler/issue_table_facets.go
+  h_bcae9e5506a814 207-213,221-238,315-319,323,330-335,340-343,345,347
+server/internal/handler/issue_table_working_agents_facet_bench_test.go
+  h_bcae9e5506a814 1-86
+server/internal/handler/issue_table_working_agents_facet_test.go
+  h_bcae9e5506a814 5-6,9-11,23,29-31,39-197
+server/internal/metrics/pricing.go
+  h_bcae9e5506a814 27-28,32-37,152-154
+server/internal/metrics/pricing_test.go
+  h_bcae9e5506a814 61,76-91,119-122
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_bcae9e5506a814 22
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_bcae9e5506a814 243-248,424-439,442-445,453-460,468-475
+server/internal/util/path.go
+  h_bcae9e5506a814 10-18,21-54
+server/internal/util/path_other.go
+  h_bcae9e5506a814 38-49
+server/internal/util/path_test.go
+  h_bcae9e5506a814 203-240
+server/internal/util/path_windows.go
+  h_bcae9e5506a814 259-309
+server/internal/util/path_windows_test.go
+  h_bcae9e5506a814 6-8,12-13,157-317
+server/pkg/agent/models.go
+  h_bcae9e5506a814 605-606,650
+server/pkg/agent/thinking.go
+  h_bcae9e5506a814 433-434
+server/pkg/agent/thinking_test.go
+  h_bcae9e5506a814 297-304,312-313,326,352-354,365-372,376
+server/pkg/taskfailure/classify.go
+  h_bcae9e5506a814 46-53,96-102,513-522,543-545
+server/pkg/taskfailure/classify_test.go
+  h_bcae9e5506a814 231-238,282-305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "28172cb75fe62e25575bbdf9068f20726ad699d9",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

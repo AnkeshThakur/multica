@@ -1,0 +1,19 @@
+docs/plans/2026-10-05-opensandbox-skills-integration.md
+  s_8e2583619986b3::t_26e3c1e220f2cf 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "5565dcc2adf6c36a79ac1e79b295dd01a66905b8",
+  "prompts": {},
+  "sessions": {
+    "s_8e2583619986b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a10c4d-7c15-78c0-8624-109ba3f6784d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+scripts/upstream-sync.sh
+  s_b4ec721de8f7eb::t_03f663622ac471 385
+  s_b4ec721de8f7eb::t_d2326adc47e5df 13-17
+  s_b4ec721de8f7eb::t_7c23ce8fc99ea5 290-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "9cea2d03a7fe7daa6259fa9cea1e70b196de4bee",
+  "prompts": {},
+  "sessions": {
+    "s_b4ec721de8f7eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ffe14d6e-15bb-4469-97d9-a6f1a0c0594c",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
