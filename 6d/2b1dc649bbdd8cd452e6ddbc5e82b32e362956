@@ -1,0 +1,16 @@
+server/pkg/agent/pi.go
+  h_bcae9e5506a814 89-100,545
+server/pkg/agent/pi_resume_refused_unix_test.go
+  h_bcae9e5506a814 6,16-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "6d2b1dc649bbdd8cd452e6ddbc5e82b32e362956",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
