@@ -1,0 +1,19 @@
+server/internal/migrations/migrations_lint_test.go
+  s_3eeec188356634::t_0f7b054a810af5 19-29,36-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "1cc5dbc2da5508898852492586ba20fb37501507",
+  "prompts": {},
+  "sessions": {
+    "s_3eeec188356634": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e40b-39c4-74f1-9a3d-f5a9549fe135",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
