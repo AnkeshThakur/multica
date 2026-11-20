@@ -1,0 +1,57 @@
+docs/opensandbox-runner.md
+  s_a644b178f1ea58::t_45deb9cc322372 1-93
+server/cmd/server/main.go
+  s_a644b178f1ea58::t_f0dcacb6d71b95 29,784-808
+server/internal/daemon/runtime_probe_batch_test.go
+  s_a644b178f1ea58::t_509529a0e23d52 752-766
+server/internal/daemon/token_renewal_test.go
+  s_6af722d87e05dc::t_531280f8238176 69-81
+server/internal/handler/handler.go
+  s_6af722d87e05dc::t_8ead0d9fb3fbe8 40,290-294
+server/internal/handler/opensandbox_runner.go
+  s_6af722d87e05dc::t_80177bc83ae4b2 1-84
+server/internal/handler/opensandbox_runner_test.go
+  s_6af722d87e05dc::t_9b76d5c32b2bf0 1-65
+server/internal/handler/workspace_delete_manifest_test.go
+  s_6af722d87e05dc::t_be39bab639576c 110
+server/internal/opensandboxrunner/client.go
+  s_6af722d87e05dc::t_ffdbb4fe0acdfe 1-208
+server/internal/opensandboxrunner/config.go
+  s_a644b178f1ea58::t_ba0fcadb7f1c9b 1-95
+server/internal/opensandboxrunner/config_test.go
+  s_6af722d87e05dc::t_df065f34075a78 1-61
+server/internal/opensandboxrunner/controller.go
+  s_a644b178f1ea58::t_80379a0b835944 1-580
+server/internal/opensandboxrunner/controller_db_test.go
+  s_a644b178f1ea58::t_8c1b4dd0d3f4b7 1-336
+server/internal/runnerlifecycle/reconciler_test.go
+  s_6af722d87e05dc::t_17835bea344b46 18-37
+server/internal/service/runner_admission_test.go
+  s_a644b178f1ea58::t_d0d1fe06323046 107-112
+server/migrations/661_opensandbox_runner.up.sql
+  s_a644b178f1ea58::t_cc13d62858c542 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "dd64c4caf1c9308cee6e1bb53b2f64a0e7580d16",
+  "prompts": {},
+  "sessions": {
+    "s_6af722d87e05dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e950-0930-7d80-867e-d0d77ccb4969",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    },
+    "s_a644b178f1ea58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "447d54c1-8fc9-4d5f-babf-96b861d15afc",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
