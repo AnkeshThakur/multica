@@ -1,0 +1,16 @@
+.github/workflows/dev.yml
+  h_bcae9e5506a814 185-196,259-270
+docker/agentrunner-runtime/docker-bake.hcl
+  h_bcae9e5506a814 18,33-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "4dac15f508154c3b59ab91ad47ad88d370b3286b",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
