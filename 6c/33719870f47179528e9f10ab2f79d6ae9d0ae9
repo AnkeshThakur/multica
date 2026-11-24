@@ -1,0 +1,19 @@
+gitops/environments/development/patches/deployment-backend.yaml
+  s_7d7514b7341711::t_4d09ea716cfd5e 37-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "6c33719870f47179528e9f10ab2f79d6ae9d0ae9",
+  "prompts": {},
+  "sessions": {
+    "s_7d7514b7341711": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ccf-d73e-77a2-8a2b-bebf6416a553",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
