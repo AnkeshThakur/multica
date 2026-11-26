@@ -1,0 +1,19 @@
+server/internal/opensandboxrunner/client.go
+  s_7d7514b7341711::t_f9c59f7a3fc94d 25-28,118-127,194,196,202,216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "7ee404ffc515739f47fb280f5108f7f30170df50",
+  "prompts": {},
+  "sessions": {
+    "s_7d7514b7341711": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ccf-d73e-77a2-8a2b-bebf6416a553",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
