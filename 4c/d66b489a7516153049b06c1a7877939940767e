@@ -1,0 +1,19 @@
+docker/agentrunner-codex-canary/tests/test_codex_wrapper.py
+  s_afccbc60842a56::t_b4a241aadd1196 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "4cd66b489a7516153049b06c1a7877939940767e",
+  "prompts": {},
+  "sessions": {
+    "s_afccbc60842a56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a217d7-b155-7c41-a51b-7e507dfe83a0",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
