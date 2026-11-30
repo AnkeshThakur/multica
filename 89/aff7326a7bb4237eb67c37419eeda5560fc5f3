@@ -1,0 +1,23 @@
+gitops/environments/development/infra/iam-agentrunner.yaml
+  s_6da59ee4bd4721::t_12b08aefd0d1af 2-4,6-9
+  s_6da59ee4bd4721::t_a0445280ddf4c8 86,88
+  s_6da59ee4bd4721::t_ee6ed7168ad72f 41
+docs/agentrunner-aws-access.md
+  s_6da59ee4bd4721::t_f32502100cf237 3-4,6-7,11-14,29-35,57-60,76-77,79-83,107-154,156-158,160-163,165-167,170-172,176-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "89aff7326a7bb4237eb67c37419eeda5560fc5f3",
+  "prompts": {},
+  "sessions": {
+    "s_6da59ee4bd4721": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c8fdb99a-10a3-4ba8-a069-3d58ee2bb6e8",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+docs/opensandbox-fastsandbox-canary.md
+  h_bcae9e5506a814 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "ea4adc0584bcf097fb3fbaf7e7bfeed52ebc0a07",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

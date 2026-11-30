@@ -1,0 +1,23 @@
+gitops/base/agent-runtime/secret-store.yaml
+  s_847954cb191e5c::t_1672b978d57459 12-14
+gitops/base/agent-runtime/onepassword-external-secret.yaml
+  s_847954cb191e5c::t_b802deb8864aac 8-10
+docs/onepassword-vault-setup.md
+  s_847954cb191e5c::t_80479340020ca9 1-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "b211190baee1b37029f3dc7fb1a99cd193651994",
+  "prompts": {},
+  "sessions": {
+    "s_847954cb191e5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "877ec678-4165-4844-81c3-0c13ceb23520",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

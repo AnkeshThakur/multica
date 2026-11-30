@@ -1,0 +1,22 @@
+.dockerignore
+  s_6e51cd7bceccf0::t_ee98425b124e4c 46-50
+  s_6e51cd7bceccf0::t_52f8836e1e9f9f 51
+pnpm-lock.yaml
+  s_6e51cd7bceccf0::t_ed8bb4807967cb 202,217,11793,11796,12132,12301,15196,20171,22130,22708,22712,22737,22741
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "a6f2e14702356f437e187a6bf715108a7a4405ea",
+  "prompts": {},
+  "sessions": {
+    "s_6e51cd7bceccf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6751b7f9-7b36-42c3-bcd7-4a8658baead0",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+packages/core/api/client.test.ts
+  s_b311e9683c1cd6::t_e6900c5759edd0 621-649
+  s_b311e9683c1cd6::t_8ff5ac3f2e7d76 380,394-396
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_b311e9683c1cd6::t_5a44b0e8f86d9c 306
+packages/core/api/schemas.ts
+  s_b311e9683c1cd6::t_bf03b6d7e9d6c9 94-98,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.10",
+  "base_commit_sha": "8ddc850079f5f350a6851763d7c53f586d98bad0",
+  "prompts": {},
+  "sessions": {
+    "s_b311e9683c1cd6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "25366748-22c4-4cc8-8c3d-036e1277dfea",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

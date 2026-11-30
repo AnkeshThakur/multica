@@ -1,0 +1,18 @@
+docker/agentrunner-codex/Dockerfile
+  h_bcae9e5506a814 29
+docker/agentrunner-codex/config.toml
+  h_bcae9e5506a814 4-5
+docs/opensandbox-runner.md
+  h_bcae9e5506a814 78,88-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "af8200fc7690211a3ccbe51c90d418ee779c6ee4",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

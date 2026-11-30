@@ -1,0 +1,14 @@
+gitops/environments/development/patches/deployment-backend.yaml
+  h_bcae9e5506a814 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "bd684b75f8934d71974b6345d8db067f2411f4db",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

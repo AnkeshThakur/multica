@@ -1,0 +1,77 @@
+.github/workflows/opensandbox-provider-dev.yml
+  s_7d7514b7341711::t_2d7ca1906b1f43 1-86
+docker/agentrunner-runtime/Dockerfile
+  s_7d7514b7341711::t_7db2f3ab09ecda 82,101-102
+docker/agentrunner-runtime/opensandbox-template-entrypoint.sh
+  s_7d7514b7341711::t_d7c98bd487b1dd 1-27
+docker/opensandbox-provider/.gitattributes
+  s_7d7514b7341711::t_4237b6c6997a6f 1
+docker/opensandbox-provider/fastsandbox-proxy-auth.patch
+  s_7d7514b7341711::t_35f434b6c4fa43 1-337
+docker/opensandbox-provider/native-checkpoint-multipart.patch
+  s_7d7514b7341711::t_2ec95e9a25d411 1-484
+docs/opensandbox-fastsandbox-canary.md
+  s_7d7514b7341711::t_c4bfa475cc8645 1-197
+docs/opensandbox-runner.md
+  s_7d7514b7341711::t_a6ce09a1bc189c 3-14,23-26,44-45,52-59,106-109
+gitops/environments/development/patches/deployment-backend.yaml
+  s_7d7514b7341711::t_7af469568ff073 36-39
+server/cmd/server/private_project_routes_test.go
+  s_7d7514b7341711::t_c12e386754fbe1 86
+server/internal/daemon/config.go
+  s_7d7514b7341711::t_77827622427c1f 516-524
+server/internal/daemon/config_test.go
+  s_7d7514b7341711::t_bcee05f493d2f3 452-463
+server/internal/handler/daemon.go
+  s_7d7514b7341711::t_12ce93111f4f02 1599,1728,1748,1753-1760,1912-1914
+server/internal/migrations/migrations_lint_test.go
+  s_7d7514b7341711::t_33681871ae9f74 29
+server/internal/opensandboxrunner/client.go
+  s_7d7514b7341711::t_da3d5540b1eb98 9,14,82-85,103-105,134-140,142-145,148,229-319
+server/internal/opensandboxrunner/config.go
+  s_7d7514b7341711::t_adc61a5d037a39 10,12,18-27,44-67,104-106,122-125
+server/internal/opensandboxrunner/controller.go
+  s_7d7514b7341711::t_b3b7e3a794ce3a 23-38,72-74,83,100-103,110,117,154-158,188,192-196,198-199,203,210-217,288-293,317-319,328-330,385,390,450-455
+server/internal/opensandboxrunner/controller_db_test.go
+  s_7d7514b7341711::t_08994f9e7dee4f 42,44
+server/internal/opensandboxrunner/fast.go
+  s_7d7514b7341711::t_a56d0d76b75b08 1-375
+server/internal/opensandboxrunner/fast_client_test.go
+  s_7d7514b7341711::t_93f1b6b970bd2a 1-49
+server/internal/opensandboxrunner/fast_db_test.go
+  s_7d7514b7341711::t_fb4e21e492ae55 1-228
+server/internal/runnerlifecycle/reconciler.go
+  s_7d7514b7341711::t_e27ba94d7afd4e 648-651,690
+server/migrations/697_opensandbox_fast_runner.down.sql
+  s_7d7514b7341711::t_778f32950ec063 1-20
+server/migrations/697_opensandbox_fast_runner.up.sql
+  s_7d7514b7341711::t_a19f7ebc08c91e 1-13
+server/pkg/db/generated/agent.sql.go
+  s_7d7514b7341711::t_c21f88545bbcc5 1585-1595
+server/pkg/db/generated/models.go
+  s_7d7514b7341711::t_690cce3e594bc0 1523-1541
+server/pkg/db/generated/runtime.sql.go
+  s_7d7514b7341711::t_0c41010f382e95 756-760,1251-1255
+server/pkg/db/queries/agent.sql
+  s_7d7514b7341711::t_19820794e35533 868-878
+server/pkg/db/queries/runtime.sql
+  s_7d7514b7341711::t_2ab8d08b5d2780 638-642,675-679
+server/pkg/protocol/messages.go
+  s_7d7514b7341711::t_c54ae0b1c06101 510-511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "d05730999781248451f396b81bb16fd60c369d7d",
+  "prompts": {},
+  "sessions": {
+    "s_7d7514b7341711": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ccf-d73e-77a2-8a2b-bebf6416a553",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

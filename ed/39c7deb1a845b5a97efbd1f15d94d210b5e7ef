@@ -1,0 +1,43 @@
+docs/openviking-integration.md
+  s_b1dc683175e95a::t_a60fbcd4698ed5 1-57,59,63-71,74-102,109-113
+  s_b1dc683175e95a::t_901bf1a4e03f01 103-108
+  s_b1dc683175e95a::t_b2984bc2923ec5 58,60-62,72-73
+AGENTFARM_MCP_LAYER.md
+  s_a21e09b8e6ad80::t_14e50a13ed117a 1-251,254-266
+  s_b1dc683175e95a::t_b2984bc2923ec5 252-253
+OPENVIKING_INTEGRATION_TODO.md
+  s_b1dc683175e95a::t_9cabd49c8b22fe 1-15,20-22,29-32,39-41,48-57,59,61-64,66-69
+  s_b1dc683175e95a::t_87120cf8969a46 44-46
+  s_b1dc683175e95a::t_b2984bc2923ec5 58
+  s_b1dc683175e95a::t_1496119d1783be 23
+  s_b1dc683175e95a::t_a60fbcd4698ed5 16-19
+  s_b1dc683175e95a::t_e33056e3e16edd 60
+  s_b1dc683175e95a::t_901bf1a4e03f01 33-34
+  s_b1dc683175e95a::t_bd57f89462f18e 42-43,47
+  s_b1dc683175e95a::t_cbfe9b3f7dff45 24
+  s_b1dc683175e95a::t_7660ac1c1de50c 25-28,35-38,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ed39c7deb1a845b5a97efbd1f15d94d210b5e7ef",
+  "prompts": {},
+  "sessions": {
+    "s_a21e09b8e6ad80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c92e-76c6-78e2-9df5-3bdda5d8e775",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    },
+    "s_b1dc683175e95a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a944-75c9-75a2-8d31-e5eede6f862e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "vaibhav-sharma-21 <vsharma2@g2.com>"
+    }
+  }
+}

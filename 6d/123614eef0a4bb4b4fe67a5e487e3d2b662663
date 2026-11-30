@@ -1,0 +1,23 @@
+docker/agent-runtime-base/Dockerfile
+  s_207af315913ff9::t_377359f9bb14bf 189-196
+  s_207af315913ff9::t_26ff3e1aa5bdaf 202-215,222-224
+docker/agent-runtime-base/README.md
+  s_207af315913ff9::t_702101db5a15d3 45-53
+  s_207af315913ff9::t_74265cafc089ba 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "6d123614eef0a4bb4b4fe67a5e487e3d2b662663",
+  "prompts": {},
+  "sessions": {
+    "s_207af315913ff9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e3f4111-2c24-47ac-aefb-0b5378cb8dde",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Jack Shuff <jshuff@g2.com>"
+    }
+  }
+}

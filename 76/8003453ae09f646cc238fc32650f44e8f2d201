@@ -1,0 +1,27 @@
+gitops/environments/development/agent-runtime-devserver/secret-store.yaml
+  s_506eb383248144::t_d6df12540250c8 11-12
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_506eb383248144::t_714a8b0f543c9b 11-13
+gitops/environments/development/kustomization.yaml
+  s_506eb383248144::t_693d5331ea28a3 13
+gitops/environments/development/agent-runtime-devserver/external-secret.yaml
+  s_506eb383248144::t_48c50d739a2120 5-7
+gitops/environments/development/onepassword-sa-token-external-secret.yaml
+  s_506eb383248144::t_7601449aa22a5e 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "768003453ae09f646cc238fc32650f44e8f2d201",
+  "prompts": {},
+  "sessions": {
+    "s_506eb383248144": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9cf211e-6b90-42f6-be5c-9ad40c2ebb91",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": null
+    }
+  }
+}

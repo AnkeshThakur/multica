@@ -1,0 +1,24 @@
+packages/views/modals/create-issue.test.tsx
+  s_5a7d915801aca2::t_bc376ff99e8350 3
+  s_5a7d915801aca2::t_2548f821b02960 90-102
+  s_5a7d915801aca2::t_763a19bf4e8833 31
+  s_5a7d915801aca2::t_3bf7810a287b90 341-342
+  s_5a7d915801aca2::t_531dd7e2df35b0 296
+  s_5a7d915801aca2::t_7c3de89082b336 393
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.9",
+  "base_commit_sha": "52e52e838a7655d923d89ca009e31d33930663ae",
+  "prompts": {},
+  "sessions": {
+    "s_5a7d915801aca2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d92d4c83-0210-4f4c-91b2-cf2534d6c841",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Ankesh <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+docker/agentrunner-runtime/entrypoint.sh
+  s_a406f6edc1c59c::t_2cfe82db08f4bc 229-266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "f916c9314f838a498347e03ec64c2269bdee7570",
+  "prompts": {},
+  "sessions": {
+    "s_a406f6edc1c59c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc3cf37a-8117-4fce-8791-029705b53c55",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
