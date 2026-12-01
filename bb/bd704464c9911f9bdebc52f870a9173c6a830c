@@ -1,0 +1,69 @@
+docs/opensandbox-fastsandbox-canary.md
+  s_c80ed65f2f1639::t_1c9bca4c3c25d4 40-59
+packages/core/api/client.ts
+  s_c80ed65f2f1639::t_55780a631b72ad 39,2527-2540
+packages/core/runtimes/opensandbox-client.test.ts
+  s_c80ed65f2f1639::t_3a88341f1a6bfc 18-30
+packages/core/runtimes/opensandbox-schema.ts
+  s_c80ed65f2f1639::t_26455959d543f7 10,18-22
+packages/core/runtimes/opensandbox.ts
+  s_c80ed65f2f1639::t_ae615c80839180 14-19,23
+packages/views/locales/en/runtimes.json
+  s_c80ed65f2f1639::t_7072f6a11a78f7 3
+packages/views/locales/es/runtimes.json
+  s_c80ed65f2f1639::t_549df429720554 3
+packages/views/locales/fr/runtimes.json
+  s_c80ed65f2f1639::t_e0bc6989dd8b84 3
+packages/views/locales/ja/runtimes.json
+  s_c80ed65f2f1639::t_b75c414471c760 3
+packages/views/locales/ko/runtimes.json
+  s_c80ed65f2f1639::t_bf39d80be32e1f 3
+packages/views/locales/ru/runtimes.json
+  s_c80ed65f2f1639::t_b04c1f77b0607c 3
+packages/views/locales/zh-Hans/runtimes.json
+  s_c80ed65f2f1639::t_6e421d8825eb65 3
+packages/views/locales/zh-Hant/runtimes.json
+  s_c80ed65f2f1639::t_901c9a43ffd1b1 3
+packages/views/runtimes/components/opensandbox-dialog.test.tsx
+  s_c80ed65f2f1639::t_bc3cf0749fe002 30-40,49
+packages/views/runtimes/components/opensandbox-dialog.tsx
+  s_c80ed65f2f1639::t_314611f9050124 7,11-12,28-30,48-57,61,70
+server/cmd/server/router.go
+  s_c80ed65f2f1639::t_b745571283c300 1989
+server/internal/handler/opensandbox_runner.go
+  s_c80ed65f2f1639::t_7f211e9a616d20 4,6,54-60,66-89
+server/internal/handler/opensandbox_runner_test.go
+  s_c80ed65f2f1639::t_e2b5c0afe17470 59-65
+server/internal/opensandboxrunner/config.go
+  s_c80ed65f2f1639::t_97e9dcaf0fdc93 15-24,35,76-90
+server/internal/opensandboxrunner/config_test.go
+  s_c80ed65f2f1639::t_59b5965bb5e167 62-79
+server/internal/opensandboxrunner/controller.go
+  s_c80ed65f2f1639::t_dfae7dde9cfd71 20-21,27,89,93-107,110,118-130,135-138,148
+server/internal/opensandboxrunner/controller_db_test.go
+  s_c80ed65f2f1639::t_01cd9cac035caf 91,95,189,223,262,308
+server/internal/opensandboxrunner/fast_db_test.go
+  s_c80ed65f2f1639::t_068d00d9d7c921 103,105,276,306,341-363
+server/migrations/758_opensandbox_runner_size.down.sql
+  s_c80ed65f2f1639::t_495512b397a936 1
+server/migrations/758_opensandbox_runner_size.up.sql
+  s_c80ed65f2f1639::t_6ebd1e5b70ab14 1
+server/pkg/db/generated/models.go
+  s_c80ed65f2f1639::t_d8c71181fa0dd7 1665
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "bbbd704464c9911f9bdebc52f870a9173c6a830c",
+  "prompts": {},
+  "sessions": {
+    "s_c80ed65f2f1639": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230ec-2281-7790-a27e-84d7ede3b569",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
