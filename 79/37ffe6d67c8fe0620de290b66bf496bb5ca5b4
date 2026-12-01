@@ -1,0 +1,55 @@
+apps/admin/app/api/workspaces/[id]/sandbox/route.test.ts
+  s_60ce2b5f713068::t_3e1954d4bf36bb 1-30
+apps/admin/app/api/workspaces/[id]/sandbox/route.ts
+  s_60ce2b5f713068::t_7264ad8d5325a5 1-22
+apps/admin/app/api/workspaces/[id]/teardown/route.test.ts
+  s_60ce2b5f713068::t_5887eb1fcb203d 8,14,48,66-73
+apps/admin/app/api/workspaces/[id]/teardown/route.ts
+  s_60ce2b5f713068::t_874ef36f3cb593 5,27,31,47-49
+apps/admin/components/detail-panel/index.tsx
+  s_60ce2b5f713068::t_e81ea14378e6fc 16,73-75
+apps/admin/components/detail-panel/sandbox-section.test.tsx
+  s_60ce2b5f713068::t_f859c8c60a9ca0 1-15
+apps/admin/components/detail-panel/sandbox-section.tsx
+  s_60ce2b5f713068::t_c2b03582275940 1-36
+apps/admin/lib/gandalf.ts
+  s_60ce2b5f713068::t_1b851adf136825 149-164
+apps/admin/lib/queries.ts
+  s_60ce2b5f713068::t_a52699ce2ed004 395-403
+docs/opensandbox-runner.md
+  s_60ce2b5f713068::t_28e40f1ea7c7ca 142-174
+gitops/environments/tools/kustomization.yaml
+  s_60ce2b5f713068::t_9453188c039ed0 22
+gitops/environments/tools/opensandbox-runner-secrets.yaml
+  s_60ce2b5f713068::t_0d84cf5b003684 1-43
+gitops/environments/tools/patches/deployment-backend.yaml
+  s_60ce2b5f713068::t_f0562890e94c39 42-65,67-72,77-86
+server/internal/handler/opensandbox_runner.go
+  s_60ce2b5f713068::t_e78b5dd99ccd81 44-46,58-59,70-72,124-136
+server/internal/handler/opensandbox_runner_test.go
+  s_60ce2b5f713068::t_f8e98073d8dac0 59-67,81-87
+server/internal/handler/workspace.go
+  s_60ce2b5f713068::t_34d1a9ac7227c0 1341-1351,1412-1422
+server/internal/handler/workspace_delete_manifest_test.go
+  s_60ce2b5f713068::t_1c8168ec494251 125
+server/internal/opensandboxrunner/config_test.go
+  s_60ce2b5f713068::t_42c40407396d7d 80-96
+server/internal/opensandboxrunner/controller.go
+  s_60ce2b5f713068::t_d5adb57c8f5f06 10,109-124,164-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "7937ffe6d67c8fe0620de290b66bf496bb5ca5b4",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
