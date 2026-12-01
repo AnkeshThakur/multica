@@ -1,0 +1,21 @@
+scripts/smoke-test-agentrunner.sh
+  s_d36205b9d95960::t_deea290e8d5010 18-21
+scripts/smoke-test-agentrunner.test.sh
+  s_d36205b9d95960::t_5a81151dca76c2 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "4f4850db3cc77607e17b4631f31409e53b859c76",
+  "prompts": {},
+  "sessions": {
+    "s_d36205b9d95960": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bb6-8a8e-7e92-9b02-abd8a2b6deee",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
