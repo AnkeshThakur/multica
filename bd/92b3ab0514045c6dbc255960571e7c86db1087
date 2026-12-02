@@ -1,0 +1,14 @@
+server/pkg/db/generated/models.go
+  h_bcae9e5506a814 1870-1900
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "bd92b3ab0514045c6dbc255960571e7c86db1087",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
