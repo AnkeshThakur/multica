@@ -1,0 +1,19 @@
+packages/ui/components/ui/calendar.test.tsx
+  s_60ce2b5f713068::t_d3950271f3d73d 29,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "20ed912be578ef5aa49b16a23dbca9ba240ba95f",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
