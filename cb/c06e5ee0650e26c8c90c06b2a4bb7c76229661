@@ -1,0 +1,21 @@
+.github/ci-paths.json
+  s_60ce2b5f713068::t_a3d0b92e028590 31
+apps/docs/turbo.json
+  s_60ce2b5f713068::t_de41a0127197a9 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "cbc06e5ee0650e26c8c90c06b2a4bb7c76229661",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
