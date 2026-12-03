@@ -1,0 +1,19 @@
+server/internal/opensandboxrunner/config_test.go
+  s_60ce2b5f713068::t_bdd9f7be665507 4,17-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "13af14da4c73e064094b669193a991c904b955e6",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
