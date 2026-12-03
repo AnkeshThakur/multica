@@ -1,0 +1,20 @@
+docs/opensandbox-fastsandbox-canary.md
+  h_bcae9e5506a814 63-67
+server/internal/opensandboxrunner/config_test.go
+  h_bcae9e5506a814 102-105
+server/internal/opensandboxrunner/controller.go
+  h_bcae9e5506a814 127-129
+server/internal/opensandboxrunner/discovery.go
+  h_bcae9e5506a814 195-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "cd0c3e4f94d0eb90b1eba21a46c3da2c55e58e5e",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

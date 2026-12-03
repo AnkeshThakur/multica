@@ -1,0 +1,19 @@
+gitops/environments/tools/patches/deployment-backend.yaml
+  s_60ce2b5f713068::t_e18d93885e207a 59-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "9ceca14742fa976bef8a6a88cbe40b43f9b9020d",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
