@@ -1,0 +1,23 @@
+docs/opensandbox-fastsandbox-canary.md
+  s_60ce2b5f713068::t_c3ba6b5acdb5bc 23,101-103
+docs/opensandbox-runner.md
+  s_60ce2b5f713068::t_7b18fedcaaa956 159-164
+server/internal/opensandboxrunner/config_test.go
+  s_60ce2b5f713068::t_d2078bf5f177ec 98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "c05e11e7c331e14d5b046a6c09dc83abe8b4cc27",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
