@@ -1,0 +1,29 @@
+docker/agentrunner-runtime/Dockerfile
+  s_455fb995d6b9f5::t_0a630fc799bcec 93-94
+docker/agentrunner-runtime/README.md
+  s_455fb995d6b9f5::t_0cb5fffe3c299f 155-156
+  s_455fb995d6b9f5::t_28986d0086f5b2 186
+  s_455fb995d6b9f5::t_e3f5b3b0b8ef59 239-245
+  s_455fb995d6b9f5::t_fe66aa0e7ec070 11-13
+  s_455fb995d6b9f5::t_d615cd350e0af5 176-179
+  s_455fb995d6b9f5::t_30741f74c81b25 370-396
+  s_455fb995d6b9f5::t_ca95273d94dc0d 130-154,157-175,180-185,187-199
+docker/agent-runtime-base/README.md
+  s_455fb995d6b9f5::t_7d2515bd3566b9 321-330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "53812905ae3e2456ed2f6baf963484f7bc09a572",
+  "prompts": {},
+  "sessions": {
+    "s_455fb995d6b9f5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f738ba3b-f392-4937-8ba4-07d2b9ff9bc2",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
