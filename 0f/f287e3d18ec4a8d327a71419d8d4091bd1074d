@@ -1,0 +1,365 @@
+.env.example
+  s_8ffc96624e2312::t_6f64f12aeedfe7 125-131,237-240
+.github/ci-paths.json
+  s_8ffc96624e2312::t_a54b1304b37b15 31
+Dockerfile.admin
+  s_8ffc96624e2312::t_e1d1c4b78c1057 17
+apps/admin/app/api/workspaces/[id]/teardown/route.test.ts
+  s_8ffc96624e2312::t_a33569b155a021 8,14,48,66-73
+apps/admin/app/api/workspaces/[id]/teardown/route.ts
+  s_8ffc96624e2312::t_258a8afff96af2 5,27,31,47-49
+apps/admin/lib/queries.ts
+  s_8ffc96624e2312::t_c53364fa59d9c6 395-403
+apps/docs/content/docs/channels.fr.mdx
+  s_8ffc96624e2312::t_9e7444c0af2426 48,85-91
+apps/docs/content/docs/channels.ja.mdx
+  s_8ffc96624e2312::t_2a885b3d3caec1 48,85-91
+apps/docs/content/docs/channels.ko.mdx
+  s_8ffc96624e2312::t_54863593062275 48,85-91
+apps/docs/content/docs/channels.mdx
+  s_8ffc96624e2312::t_aaa5087de699c2 48,85-91
+apps/docs/content/docs/channels.zh-Hant.mdx
+  s_8ffc96624e2312::t_d056f14227913a 48,85-91
+apps/docs/content/docs/channels.zh.mdx
+  s_8ffc96624e2312::t_7fb037a60fab83 48,85-91
+apps/docs/content/docs/slack-bot-integration.fr.mdx
+  s_8ffc96624e2312::t_d7404b77e47a9a 55,58,64,81,91-94,136-137,142-154,158-159,180,190-192
+apps/docs/content/docs/slack-bot-integration.ja.mdx
+  s_8ffc96624e2312::t_04371c8f42947b 55,58,64,81,91-94,136-137,142-154,158-159,180,190-192
+apps/docs/content/docs/slack-bot-integration.ko.mdx
+  s_8ffc96624e2312::t_b60a3408c6fd4a 55,58,64,81,91-94,136-137,142-154,158-159,180,190-192
+apps/docs/content/docs/slack-bot-integration.mdx
+  s_8ffc96624e2312::t_43ad0f76d1503d 55,58,64,81,91-94,136-137,142-154,158-159,172,184,194-196
+apps/docs/content/docs/slack-bot-integration.zh-Hant.mdx
+  s_8ffc96624e2312::t_7c648c0aa91854 55,58,64,81,91-94,136-137,142-154,158-159,180,190-192
+apps/docs/content/docs/slack-bot-integration.zh.mdx
+  s_8ffc96624e2312::t_89d5811c0cef00 55,58,64,81,91-94,136-137,142-154,158-159,180,190-192
+apps/docs/turbo.json
+  s_8ffc96624e2312::t_8f9eb94ab9bf01 16
+docs/agent-secret-encryption.md
+  s_8ffc96624e2312::t_d66b7a3ff74457 31
+docs/opensandbox-fastsandbox-canary.md
+  s_8ffc96624e2312::t_652a9a0cb2cd45 20-29,43-44,46,50-73,76,79-103,124-125,182,184
+docs/opensandbox-runner.md
+  s_8ffc96624e2312::t_7d69c8d51b9cb2 24,26-28,35,37-39,53,66,70,81-82,92-95,97,117-118,141-173
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  s_8ffc96624e2312::t_49babe41e241a2 25
+gitops/environments/development/agent-runtime-devserver/opensandbox-external-secret.yaml
+  s_8ffc96624e2312::t_193982eded5866 20
+gitops/environments/development/agent-runtime/kustomization.yaml
+  s_8ffc96624e2312::t_3df0b7dc989598 14
+gitops/environments/development/kustomization.yaml
+  s_8ffc96624e2312::t_17e43beb461bfe 44,47
+gitops/environments/development/opensandbox-runner-external-secret.yaml
+  s_8ffc96624e2312::t_b266baa27aa606 19,34-37
+gitops/environments/development/patches/deployment-backend.yaml
+  s_8ffc96624e2312::t_b3f44f87c55872 39-42,44,50
+gitops/environments/tools/kustomization.yaml
+  s_8ffc96624e2312::t_b65bbe9f92f6e6 22,50,52,54
+gitops/environments/tools/opensandbox-runner-secrets.yaml
+  s_8ffc96624e2312::t_954bfe92105eb3 1-25
+gitops/environments/tools/patches/deployment-backend.yaml
+  s_8ffc96624e2312::t_a326d5dfa1f610 42-83,85-87,92-96
+packages/core/api/client.test.ts
+  s_8ffc96624e2312::t_955f7fa46e924a 1882-1914
+packages/core/api/client.ts
+  s_8ffc96624e2312::t_fe98adc03454cb 338-343,6412-6415,6427,6431-6447,6457,6461-6463
+packages/core/api/schemas.ts
+  s_8ffc96624e2312::t_3ad935c263d2a4 62-64,1163,2462,4515-4565
+packages/core/api/slack-access.test.ts
+  s_8ffc96624e2312::t_e9738da0dc8128 1-116
+packages/core/runtimes/opensandbox.ts
+  s_8ffc96624e2312::t_4b281245601049 18
+packages/core/slack/index.ts
+  s_8ffc96624e2312::t_bdf0395c3564f9 2
+packages/core/slack/mutations.ts
+  s_8ffc96624e2312::t_956bb9d170a785 1-27
+packages/core/types/agent.ts
+  s_8ffc96624e2312::t_183cc6a9a9b861 272-273,298,305,307-308
+packages/core/types/chat.ts
+  s_8ffc96624e2312::t_f5aefe6a850b40 147-148
+packages/core/types/slack.ts
+  s_8ffc96624e2312::t_0364ee931ce7b9 16-17
+packages/views/agents/components/agent-channels-section.tsx
+  s_8ffc96624e2312::t_1525a35d9b2496 7-8,38,94-95,154,198,203,344-346
+packages/views/agents/components/slack-access-settings.tsx
+  s_8ffc96624e2312::t_7712cf302a94d9 1-56
+packages/views/chat/components/chat-message-list.test.tsx
+  s_8ffc96624e2312::t_b9313d4152c1c8 1031-1067
+packages/views/chat/components/chat-message-list.tsx
+  s_8ffc96624e2312::t_ebdabb90008149 588-589,618-623
+packages/views/common/date-only-picker.test.tsx
+  s_8ffc96624e2312::t_03f36527a827ce 18-20,23,25
+packages/views/issues/components/attribution-badge.test.tsx
+  s_8ffc96624e2312::t_4ec7d19246f192 38-63
+packages/views/issues/components/attribution-badge.tsx
+  s_8ffc96624e2312::t_08b2b412ba5ba0 70-72,100-103,153,196,219
+packages/views/locales/en/chat.json
+  s_8ffc96624e2312::t_2c016caf4570bb 68
+packages/views/locales/en/issues.json
+  s_8ffc96624e2312::t_af93ea90a53390 926
+packages/views/locales/en/settings.json
+  s_8ffc96624e2312::t_4edb23004850ac 2-8
+packages/views/locales/es/chat.json
+  s_8ffc96624e2312::t_221d46c5e0dcd1 68
+packages/views/locales/es/issues.json
+  s_8ffc96624e2312::t_f307e29a7f4e3e 908
+packages/views/locales/es/settings.json
+  s_8ffc96624e2312::t_504972a50b1684 2-8
+packages/views/locales/fr/chat.json
+  s_8ffc96624e2312::t_9b8bfa09812cc8 68
+packages/views/locales/fr/issues.json
+  s_8ffc96624e2312::t_c3f644bbbd586d 926
+packages/views/locales/fr/settings.json
+  s_8ffc96624e2312::t_d0892d8231a89b 2-8
+packages/views/locales/ja/chat.json
+  s_8ffc96624e2312::t_2eb53975ac43a1 65
+packages/views/locales/ja/issues.json
+  s_8ffc96624e2312::t_f0aeb6de5e7a49 891
+packages/views/locales/ja/settings.json
+  s_8ffc96624e2312::t_60c5d4bc73a33d 2-8
+packages/views/locales/ko/chat.json
+  s_8ffc96624e2312::t_1c84080aa35036 65
+packages/views/locales/ko/issues.json
+  s_8ffc96624e2312::t_58ffea4ccfe2d6 891
+packages/views/locales/ko/settings.json
+  s_8ffc96624e2312::t_df5a13108dd27a 2-8
+packages/views/locales/pt-BR/chat.json
+  s_8ffc96624e2312::t_d586293471dbec 68
+packages/views/locales/pt-BR/issues.json
+  s_8ffc96624e2312::t_f77cedcaf504d6 923
+packages/views/locales/pt-BR/settings.json
+  s_8ffc96624e2312::t_031e19251b394b 2-8
+packages/views/locales/ru/chat.json
+  s_8ffc96624e2312::t_c0226c16aeb639 74
+packages/views/locales/ru/issues.json
+  s_8ffc96624e2312::t_c291dcb8f10b43 993
+packages/views/locales/ru/settings.json
+  s_8ffc96624e2312::t_80dde1e567f7e7 2-8
+packages/views/locales/zh-Hans/chat.json
+  s_8ffc96624e2312::t_fb7985cf11f08e 65
+packages/views/locales/zh-Hans/issues.json
+  s_8ffc96624e2312::t_ea833dd2107656 891
+packages/views/locales/zh-Hans/settings.json
+  s_8ffc96624e2312::t_95106efde1240e 2-8
+packages/views/locales/zh-Hant/chat.json
+  s_8ffc96624e2312::t_30a50a8382cdab 65
+packages/views/locales/zh-Hant/issues.json
+  s_8ffc96624e2312::t_72aa629fe96712 891
+packages/views/locales/zh-Hant/settings.json
+  s_8ffc96624e2312::t_1b3f70e5d08ac1 2-8
+packages/views/runtimes/components/runtimes-page.test.tsx
+  s_8ffc96624e2312::t_fb9db8ec68a0f5 112,196,202-206
+packages/views/runtimes/components/runtimes-page.tsx
+  s_8ffc96624e2312::t_d3d4e8138605db 204
+packages/views/settings/components/messaging-channels.test.tsx
+  s_8ffc96624e2312::t_821fceff14b44b 3,5,8,16-17,60,152-267
+scripts/ci-scope.test.mjs
+  s_8ffc96624e2312::t_e09b2780f60071 20
+scripts/selfhost-config.test.sh
+  s_8ffc96624e2312::t_04f0d534b5be8b 164-175
+server/cmd/migrate/main.go
+  s_8ffc96624e2312::t_0805a515d91dbd 143-145
+server/cmd/server/opensandbox_access_integration_test.go
+  s_8ffc96624e2312::t_40d75571bacab8 1-66
+server/cmd/server/router.go
+  s_8ffc96624e2312::t_90f9a4e9d1016a 915-916,2015-2022,2163
+server/internal/analytics/events.go
+  s_8ffc96624e2312::t_f64a9f31d5012b 107-108,762-767
+server/internal/attribution/attribution.go
+  s_8ffc96624e2312::t_89d00c5f2ac499 45-47,91
+server/internal/daemon/chat_attribution_test.go
+  s_8ffc96624e2312::t_0cbb89ea597897 1-133
+server/internal/daemon/prompt.go
+  s_8ffc96624e2312::t_16fe8006a69d6c 891-897,948-976
+server/internal/daemon/types.go
+  s_8ffc96624e2312::t_de71e0b26c8ec6 79-85,117-187
+server/internal/datakey/datakey.go
+  s_8ffc96624e2312::t_ffd4f9c931b5b7 4
+server/internal/handler/agent.go
+  s_8ffc96624e2312::t_5cbeed3006ee04 401-408,566-610,685-687,731-734,746-768
+server/internal/handler/agent_access.go
+  s_8ffc96624e2312::t_68b2fee4729c98 12,84-88,234-235,255-257
+server/internal/handler/agent_access_requester_test.go
+  s_8ffc96624e2312::t_82a8f0bdfc452f 1-108
+server/internal/handler/channel_new_e2e_test.go
+  s_8ffc96624e2312::t_e113d266caef92 6,18,537,564-569,587,644-655,687,733
+server/internal/handler/channel_requester_test.go
+  s_8ffc96624e2312::t_72e64b893ddbe8 1-102
+server/internal/handler/chat.go
+  s_8ffc96624e2312::t_53b15fb0090466 2218-2219,2248-2260
+server/internal/handler/chat_wakeup.go
+  s_8ffc96624e2312::t_bf2699e18aa61a 155-162,184,202,324-337
+server/internal/handler/chat_wakeup_test.go
+  s_8ffc96624e2312::t_8fa5826e70d378 8,178-290
+server/internal/handler/comment.go
+  s_8ffc96624e2312::t_51ec0466dfd95f 4245
+server/internal/handler/cross_issue_originator_test.go
+  s_8ffc96624e2312::t_e0fad4a7dfa076 410-411
+server/internal/handler/daemon.go
+  s_8ffc96624e2312::t_f11085fa211729 2731-2741,2763-2771,2794-2802,2832-2836,3210-3245,4300,4366-4367,5680
+server/internal/handler/daemon_chat_attribution_test.go
+  s_8ffc96624e2312::t_70c4d2698dbf16 1-116
+server/internal/handler/handler_test.go
+  s_8ffc96624e2312::t_083c2a74213c50 3038-3059
+server/internal/handler/issue_wakeup.go
+  s_8ffc96624e2312::t_6b40c7fc625198 83,220,262,302,366,383
+server/internal/handler/issue_wakeup_test.go
+  s_8ffc96624e2312::t_730afc4e4f767c 267-281
+server/internal/handler/legacy_slack_access_test.go
+  s_8ffc96624e2312::t_7ec5c6a53da6a5 1-25
+server/internal/handler/opensandbox_runner.go
+  s_8ffc96624e2312::t_612077774c965b 14,23,30,58-63
+server/internal/handler/opensandbox_runner_test.go
+  s_8ffc96624e2312::t_667562a464c3c4 7,14,18-31,34-50,55,84-87,96-97,102-108
+server/internal/handler/slack.go
+  s_8ffc96624e2312::t_285703de1b20a3 22-32,38-48,78-80
+server/internal/handler/slack_access.go
+  s_8ffc96624e2312::t_b58e610b853fb8 1-67
+server/internal/handler/slack_access_test.go
+  s_8ffc96624e2312::t_592b3ad008029d 1-94
+server/internal/handler/slack_requester_claim_test.go
+  s_8ffc96624e2312::t_8e19a3731f9732 1-241
+server/internal/handler/slack_requester_cleanup_test.go
+  s_8ffc96624e2312::t_c23626a40058c0 1-35
+server/internal/handler/slack_test.go
+  s_8ffc96624e2312::t_d6250c64a44e73 4-8,10,12,14-16,57-146
+server/internal/handler/workspace.go
+  s_8ffc96624e2312::t_56e0c5e9482f80 1341-1351,1412-1422
+server/internal/handler/workspace_delete_manifest_test.go
+  s_8ffc96624e2312::t_dd61d2d0f5253b 51,127
+server/internal/integrations/channel/engine/channel_title_adapters_db_test.go
+  s_8ffc96624e2312::t_9fcddc65ad6985 74
+server/internal/integrations/channel/engine/requester_boundary_db_test.go
+  s_8ffc96624e2312::t_f1951d75b61b8d 1-73
+server/internal/integrations/channel/engine/requester_test.go
+  s_8ffc96624e2312::t_bde332f3f52d0f 1-54
+server/internal/integrations/channel/engine/resolvers.go
+  s_8ffc96624e2312::t_b9c5c5fbc6d707 38,54,72,104,106-108,129,154,261
+server/internal/integrations/channel/engine/router.go
+  s_8ffc96624e2312::t_c68f00f2ffaa2f 373,387-394,429-439,455,506-507,586
+server/internal/integrations/channel/engine/session.go
+  s_8ffc96624e2312::t_7410a56d420d2a 21,78,94-96,397,424,539,706-717,765,1390-1393
+server/internal/integrations/channel/engine/session_test.go
+  s_8ffc96624e2312::t_2b9170c2ab3faa 137-139
+server/internal/integrations/slack/admission.go
+  s_8ffc96624e2312::t_9c7eef153b122c 1-290
+server/internal/integrations/slack/admission_cache.go
+  s_8ffc96624e2312::t_c3e0c654b4d659 1-115
+server/internal/integrations/slack/admission_cache_test.go
+  s_8ffc96624e2312::t_8667724fcd1976 1-287
+server/internal/integrations/slack/admission_test.go
+  s_8ffc96624e2312::t_dc372d0d17e39e 1-650
+server/internal/integrations/slack/config.go
+  s_8ffc96624e2312::t_ff59b12271db89 40-46,92-97,110
+server/internal/integrations/slack/dispatch_revalidation.go
+  s_8ffc96624e2312::t_021de7b1a4177e 1-144
+server/internal/integrations/slack/dispatch_revalidation_test.go
+  s_8ffc96624e2312::t_2f1ff467c0a284 1-126
+server/internal/integrations/slack/identity_reuse_test.go
+  s_8ffc96624e2312::t_b0cd932d520dc8 10,47-50,89-91
+server/internal/integrations/slack/install.go
+  s_8ffc96624e2312::t_a0b7860961b401 55,221-223
+server/internal/integrations/slack/install_test.go
+  s_8ffc96624e2312::t_c49c69d934e6b4 105
+server/internal/integrations/slack/outbound.go
+  s_8ffc96624e2312::t_27fa50b9c9f8fc 58,68-70,79,154-158
+server/internal/integrations/slack/outbound_requester.go
+  s_8ffc96624e2312::t_a46cf806a9751a 1-46
+server/internal/integrations/slack/outbound_requester_test.go
+  s_8ffc96624e2312::t_59e6df30d327c5 1-98
+server/internal/integrations/slack/replier.go
+  s_8ffc96624e2312::t_ce8d28815c2694 115-122
+server/internal/integrations/slack/resolvers.go
+  s_8ffc96624e2312::t_06a86e8fc82674 32,35,188,192-195,198-213,269-272,367-369,389-390
+server/internal/integrations/slack/resolvers_test.go
+  s_8ffc96624e2312::t_f04264ce830779 96,114
+server/internal/integrations/slack/slash_command.go
+  s_8ffc96624e2312::t_9d11165edb6fec 15,17,42,65,68,79-80,92,135-144,195,198-199,232,234,274,277-278,302,345-349,351,353-354,356-372,374
+server/internal/integrations/slack/slash_command_test.go
+  s_8ffc96624e2312::t_dd747ada0772e3 44-55,76,79,81,87,89,126-128
+server/internal/integrations/slack/slash_control.go
+  s_8ffc96624e2312::t_6c7b14f32151de 42-43,78-79,122-123,165-166
+server/internal/opensandboxrunner/config.go
+  s_8ffc96624e2312::t_0bb5a3ef8752fc 17-32,36-49,83-84,89,93-114,118-119,124-140,160-164,216-218
+server/internal/opensandboxrunner/config_test.go
+  s_8ffc96624e2312::t_5995301b2cda3c 4,17-41,94-96,99,102-106,110-142
+server/internal/opensandboxrunner/controller.go
+  s_8ffc96624e2312::t_77b230cadd499c 111-118,120-132,134,138,141-142,145,157-162,242,339,350,366,482
+server/internal/opensandboxrunner/controller_db_test.go
+  s_8ffc96624e2312::t_ef7742a7fa649e 273-279,284,326
+server/internal/opensandboxrunner/discovery.go
+  s_8ffc96624e2312::t_aaad39d0e1c5d1 1-205
+server/internal/opensandboxrunner/discovery_test.go
+  s_8ffc96624e2312::t_8d99d330252207 1-132
+server/internal/opensandboxrunner/fast.go
+  s_8ffc96624e2312::t_a817b9bf676cb5 205,262,292,312
+server/internal/opensandboxrunner/fast_db_test.go
+  s_8ffc96624e2312::t_1a3b2763b30e69 15,42-43,104-107,110-111,243-266,375-386,389,401,406-437
+server/internal/service/channel_requester.go
+  s_8ffc96624e2312::t_97f89d3b14abe6 1-56
+server/internal/service/resolve_originator_test.go
+  s_8ffc96624e2312::t_39308a14167d4c 229-230,246,248,506,511-512
+server/internal/service/slack_requester_analytics_test.go
+  s_8ffc96624e2312::t_4903b927e89fa0 1-35
+server/internal/service/task.go
+  s_8ffc96624e2312::t_6301a792e94605 46-53,295-302,451-452,462-464,466-482,1201-1209,1812,1814,1816,1818,1838,2033-2034,2061-2065,2087,2097-2100,2228-2236,2297-2298,2300
+server/migrations/759_channel_requester.down.sql
+  s_8ffc96624e2312::t_efdf17673793d7 1-3
+server/migrations/759_channel_requester.up.sql
+  s_8ffc96624e2312::t_3f28ad45374dd3 1-12
+server/migrations/760_channel_requester_installation_user_idx.down.sql
+  s_8ffc96624e2312::t_8fb5c88027b1da 1
+server/migrations/760_channel_requester_installation_user_idx.up.sql
+  s_8ffc96624e2312::t_6a680ea2081269 1
+server/migrations/761_channel_requester_id_idx.down.sql
+  s_8ffc96624e2312::t_9d4e602f5dd224 1
+server/migrations/761_channel_requester_id_idx.up.sql
+  s_8ffc96624e2312::t_d5fa64a7cec30b 1
+server/migrations/762_chat_message_slack_sender_name.down.sql
+  s_8ffc96624e2312::t_008d5ed754f6f0 1
+server/migrations/762_chat_message_slack_sender_name.up.sql
+  s_8ffc96624e2312::t_086c0d3e5c3914 1
+server/migrations/764_verification_code_hash_and_lockout.up.sql
+  s_8ffc96624e2312::t_c58efdc3b87954 6
+server/migrations/766_agent_secret_sealed_columns.down.sql
+  s_8ffc96624e2312::t_cd9519b721aeb6 11
+server/migrations/767_data_encryption_key.down.sql
+  s_8ffc96624e2312::t_b1f9de4f09ea9d 10
+server/pkg/db/queries/agent.sql
+  s_8ffc96624e2312::t_6af268048a9b1b 626,657-658,938
+server/pkg/db/queries/channel.sql
+  s_8ffc96624e2312::t_17e1d446f9d4f1 257-266
+server/pkg/db/queries/channel_requester.sql
+  s_8ffc96624e2312::t_d8ab98f7c20e19 1-17
+server/pkg/db/queries/channel_requester_audit.sql
+  s_8ffc96624e2312::t_690d464dcf4ad2 1-6
+server/pkg/db/queries/channel_requester_boundary.sql
+  s_8ffc96624e2312::t_22b6fe52c458d2 1-6
+server/pkg/db/queries/chat.sql
+  s_8ffc96624e2312::t_a6df2fdff29a74 494,511-512,1162,1179-1180
+server/pkg/db/queries/data_encryption_key.sql
+  s_8ffc96624e2312::t_28d8eaf28e616f 1
+server/pkg/db/queries/slack_access.sql
+  s_8ffc96624e2312::t_e60ac15758d8b7 1-36
+server/pkg/db/queries/slack_installations.sql
+  s_8ffc96624e2312::t_9ed1e313cc4083 1-16
+server/pkg/db/queries/workspace_delete.sql
+  s_8ffc96624e2312::t_98e6eb88b1c812 507-509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "0ff287e3d18ec4a8d327a71419d8d4091bd1074d",
+  "prompts": {},
+  "sessions": {
+    "s_8ffc96624e2312": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ab5-d6da-7953-8fa0-36d1f573c06e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
