@@ -1,0 +1,33 @@
+docs/opensandbox-fastsandbox-canary.md
+  s_54c858701aed59::t_14a81b821af411 13-18,21,41-43,73-75,83
+docs/opensandbox-runner.md
+  s_54c858701aed59::t_7542cb60d0cbb1 31,46-53,66-67,163-166,174-179
+gitops/environments/development/opensandbox-runner-external-secret.yaml
+  s_54c858701aed59::t_11619a0e11f1e2 26-27
+server/internal/handler/opensandbox_runner_test.go
+  s_54c858701aed59::t_08b5a762d9e60f 5,48-59
+server/internal/opensandboxrunner/client.go
+  s_54c858701aed59::t_13b027d5baee67 46,101-103
+server/internal/opensandboxrunner/client_test.go
+  s_54c858701aed59::t_574d49fe811ac0 69-102
+server/internal/opensandboxrunner/config_test.go
+  s_54c858701aed59::t_725d3c4f6eec9e 143-155
+server/internal/opensandboxrunner/controller.go
+  s_54c858701aed59::t_d88b3d738e24e0 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "f7f3e526f04ff7b68c441ca245a6200530f86e93",
+  "prompts": {},
+  "sessions": {
+    "s_54c858701aed59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2548d-ca25-7e20-933b-4c70cabfa69c",
+        "model": "openai/gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
