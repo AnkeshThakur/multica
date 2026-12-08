@@ -1,0 +1,29 @@
+server/internal/daemon/daemon_test.go
+  s_a513dfcca3d0e0::t_c2ca1168b80bad 402-440
+server/internal/daemon/execenv/codex_shell_env.go
+  s_a513dfcca3d0e0::t_76510d0587584b 121-125
+  s_a513dfcca3d0e0::t_daad6050ac21cb 60,63-64
+  s_a513dfcca3d0e0::t_7dd9f296d4a973 61-62
+server/internal/daemon/execenv/codex_shell_env_test.go
+  s_a513dfcca3d0e0::t_8ab8884be197d9 93
+  s_a513dfcca3d0e0::t_f8d244faefcf7c 56-59
+docker/agentrunner-runtime/README.md
+  s_a513dfcca3d0e0::t_7669db16ee768d 260-266,268
+  s_a513dfcca3d0e0::t_7f59727c3aa1fc 267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "314bba268a12884b810f113b6cd78e9d642d7d51",
+  "prompts": {},
+  "sessions": {
+    "s_a513dfcca3d0e0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9a90f5e6-1e9b-427e-a24d-974c7dae934e",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}
