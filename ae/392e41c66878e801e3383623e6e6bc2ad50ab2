@@ -1,0 +1,20 @@
+docs/opensandbox-runner.md
+  h_bcae9e5506a814 40-45,49-54
+gitops/environments/development/kustomization.yaml
+  h_bcae9e5506a814 14
+gitops/environments/development/opensandbox-runner-external-secret.yaml
+  h_bcae9e5506a814 1-42
+gitops/environments/development/patches/deployment-backend.yaml
+  h_bcae9e5506a814 32-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "ae392e41c66878e801e3383623e6e6bc2ad50ab2",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

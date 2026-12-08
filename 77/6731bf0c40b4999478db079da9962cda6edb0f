@@ -1,0 +1,19 @@
+docs/opensandbox-runner.md
+  s_60ce2b5f713068::t_d3043b3f3191e8 145,152-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "776731bf0c40b4999478db079da9962cda6edb0f",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

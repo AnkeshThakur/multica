@@ -1,0 +1,32 @@
+docker/agentrunner-runtime/Dockerfile
+  s_f6f38230384a4b::t_2333ecd1e4a46f 19,24,28-30
+  s_f6f38230384a4b::t_cf91f709bcf62e 31-32
+docker/agentrunner-runtime/entrypoint.sh
+  s_f6f38230384a4b::t_a5c49b459686b1 11-21,28-31
+  s_f6f38230384a4b::t_2732aa5a17d5f4 22-24
+docker/agentrunner-runtime/gh-platform-bot-wrapper.sh
+  s_f6f38230384a4b::t_231faf52805721 1-29
+docker/agentrunner-runtime/git-credential-platform-bot.sh
+  s_f6f38230384a4b::t_6f7dba0a6f5298 1-83
+gitops/base/agent-runtime/deployment.yaml
+  s_f6f38230384a4b::t_b27f20abe39db9 33-40
+  s_f6f38230384a4b::t_5f047cfad3e712 41-47
+gitops/base/agent-runtime/external-secret.yaml
+  s_f6f38230384a4b::t_917307e82edeba 22-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.5",
+  "base_commit_sha": "1d41a99509af6409a836440e10bace25a0afaac2",
+  "prompts": {},
+  "sessions": {
+    "s_f6f38230384a4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afab849f-fe32-427b-8a8c-42a3ef5c6c29",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+docs/opensandbox-runner.md
+  s_60ce2b5f713068::t_468f4768762344 145-152,157
+gitops/environments/tools/patches/deployment-backend.yaml
+  s_60ce2b5f713068::t_307eb063b2b9bf 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "c268c874ff235ae96a823808ace3c96c9b94adb8",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

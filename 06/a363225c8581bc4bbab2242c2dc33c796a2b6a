@@ -1,0 +1,49 @@
+packages/core/api/client.ts
+  s_28acf2e8f0b52b::t_85251a90d197f4 9,2258-2285
+packages/core/package.json
+  s_28acf2e8f0b52b::t_4549945814758b 211-212
+packages/core/runtimes/opensandbox.ts
+  s_28acf2e8f0b52b::t_0055739a6b3c86 1-34
+packages/views/locales/en/runtimes.json
+  s_6af722d87e05dc::t_31c091b8f7fb02 2-17
+packages/views/locales/es/runtimes.json
+  s_6af722d87e05dc::t_a37f635ba48b9b 2-17
+packages/views/locales/fr/runtimes.json
+  s_6af722d87e05dc::t_ec42e161add578 2-17
+packages/views/locales/ja/runtimes.json
+  s_6af722d87e05dc::t_241fb6b0b39864 2-17
+packages/views/locales/ko/runtimes.json
+  s_6af722d87e05dc::t_d593ef141c6ae6 2-17
+packages/views/locales/ru/runtimes.json
+  s_6af722d87e05dc::t_3515a23937cd4f 2-17
+packages/views/locales/zh-Hans/runtimes.json
+  s_6af722d87e05dc::t_c0e46ea2bd30f7 2-17
+packages/views/locales/zh-Hant/runtimes.json
+  s_6af722d87e05dc::t_f8e7217fd7c7af 2-17
+packages/views/runtimes/components/runtimes-page.test.tsx
+  s_28acf2e8f0b52b::t_7fa05c47d7eefa 107,114,122-125,199-219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "06a363225c8581bc4bbab2242c2dc33c796a2b6a",
+  "prompts": {},
+  "sessions": {
+    "s_28acf2e8f0b52b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7c4c05a2-db42-4c93-9087-f53f43c79b17",
+        "model": "glm-5.3"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    },
+    "s_6af722d87e05dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e950-0930-7d80-867e-d0d77ccb4969",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

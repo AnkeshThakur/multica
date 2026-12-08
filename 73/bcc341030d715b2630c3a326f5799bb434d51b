@@ -1,0 +1,30 @@
+docker/agent-runtime-base/Dockerfile
+  s_ab56db43d40301::t_fe100a6d3188a6 108-113
+  s_ab56db43d40301::t_7153181fbc505d 203-221
+  s_ab56db43d40301::t_199e426fa2d464 321
+  s_ab56db43d40301::t_2bc4f523d89a93 269-273
+  s_ab56db43d40301::t_d27f86707938e2 310
+  s_ab56db43d40301::t_05370b5f1bbe0b 18
+docker/agent-runtime-base/docker-bake.hcl
+  s_ab56db43d40301::t_d121b9833f27d1 106-108
+  s_ab56db43d40301::t_522c4a7886d376 115
+  s_ab56db43d40301::t_b326fbbfca15dd 61-65
+docker/agentrunner-runtime/entrypoint.sh
+  s_ab56db43d40301::t_293e2af34ea2f1 192-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "73bcc341030d715b2630c3a326f5799bb434d51b",
+  "prompts": {},
+  "sessions": {
+    "s_ab56db43d40301": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d45de3ea-c89b-4d90-8c28-c66c0e9f7b23",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

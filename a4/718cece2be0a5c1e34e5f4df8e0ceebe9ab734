@@ -1,0 +1,19 @@
+scripts/selfhost-config.test.sh
+  s_60ce2b5f713068::t_d4a7774b7916dd 164-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "a4718cece2be0a5c1e34e5f4df8e0ceebe9ab734",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

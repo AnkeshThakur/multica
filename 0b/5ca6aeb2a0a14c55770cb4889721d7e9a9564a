@@ -1,0 +1,16 @@
+Dockerfile.admin
+  h_bcae9e5506a814 17
+gitops/environments/tools/kustomization.yaml
+  h_bcae9e5506a814 50,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "0b5ca6aeb2a0a14c55770cb4889721d7e9a9564a",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

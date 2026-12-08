@@ -1,0 +1,25 @@
+scripts/smoke-test-agentrunner.sh
+  s_9e09f45fa79f80::t_0e0340e59a50df 173-174
+  s_9e09f45fa79f80::t_e2a8d9a9c2ab2e 157-158
+  s_9e09f45fa79f80::t_414962b7abb496 67
+  s_9e09f45fa79f80::t_5ab42181dc405f 145-146
+  s_9e09f45fa79f80::t_0d1dae7a5e24b2 5-12
+docker/agentrunner-runtime/skill-templates/smoke/SKILL.md
+  s_9e09f45fa79f80::t_dcc9b29dcda211 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "efdf274ef9f56f220dd0b4df5ebf89656bf814f8",
+  "prompts": {},
+  "sessions": {
+    "s_9e09f45fa79f80": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b906ca21-6680-4bf6-8053-6d89b9dd2898",
+        "model": "claude-opus-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

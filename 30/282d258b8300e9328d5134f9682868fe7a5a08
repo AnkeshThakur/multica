@@ -1,0 +1,38 @@
+.github/ci-paths.json
+  s_455fb995d6b9f5::t_660004e1936cc0 167-168
+docker/agentrunner-runtime/toolchain-check.sh
+  s_455fb995d6b9f5::t_24c5b47953ddf0 90-91
+  s_455fb995d6b9f5::t_01f1deddbe9f20 60-61
+  s_455fb995d6b9f5::t_35f42b6492d33f 1-49,51-52,54-59,62-81,83-89,92-100
+  s_455fb995d6b9f5::t_d823e271178624 50,53
+  s_455fb995d6b9f5::t_e2e8942dec7707 82
+docker/agentrunner-runtime/toolchain-check.test.sh
+  s_455fb995d6b9f5::t_8a922f90037298 140-167
+  s_455fb995d6b9f5::t_979fe2fb7f9ed4 1-139,168-172
+docker/agentrunner-runtime/docker-bake.hcl
+  s_455fb995d6b9f5::t_eb50bf002fa6d9 27
+  s_455fb995d6b9f5::t_67eb460d1102c4 21-23,25-26
+scripts/ci-scope.test.mjs
+  s_455fb995d6b9f5::t_9da7950e31fd5b 51
+docker/agentrunner-runtime/Dockerfile
+  s_455fb995d6b9f5::t_30cf233a6112c0 152-155
+  s_455fb995d6b9f5::t_a98adeda37140e 172-178
+.github/workflows/ci.yml
+  s_455fb995d6b9f5::t_7e4e1fce390850 1213-1214,1216-1220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "30282d258b8300e9328d5134f9682868fe7a5a08",
+  "prompts": {},
+  "sessions": {
+    "s_455fb995d6b9f5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f738ba3b-f392-4937-8ba4-07d2b9ff9bc2",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "g2-enterprise-platform-bot[bot] <g2-enterprise-platform-bot[bot]@users.noreply.github.com>"
+    }
+  }
+}

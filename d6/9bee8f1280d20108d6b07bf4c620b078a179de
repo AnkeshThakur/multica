@@ -1,0 +1,25 @@
+packages/views/runtimes/components/runtimes-page.tsx
+  s_60ce2b5f713068::t_5c671d9efc5138 209
+server/internal/handler/opensandbox_runner.go
+  s_60ce2b5f713068::t_6719b9f7cf4bcd 14,23,30,55
+server/internal/opensandboxrunner/controller.go
+  s_60ce2b5f713068::t_fcc9ad2e419fa1 229,326,337,353,469
+server/internal/opensandboxrunner/fast.go
+  s_60ce2b5f713068::t_c1b5923c4fe5f1 205,262,292,312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "d69bee8f1280d20108d6b07bf4c620b078a179de",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

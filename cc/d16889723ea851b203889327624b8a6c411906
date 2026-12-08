@@ -1,0 +1,26 @@
+server/internal/daemon/repocache/cache_test.go
+  s_71c35f71c5e4ee::t_2fd07be88b7968 1293,1296,1306-1323
+  s_71c35f71c5e4ee::t_ea0e9eac743fd3 113-119
+server/cmd/multica/cmd_repo_test.go
+  s_71c35f71c5e4ee::t_ea0e9eac743fd3 193-199
+server/internal/daemon/repocache/cache.go
+  s_71c35f71c5e4ee::t_2fd07be88b7968 72-74
+CLI_AND_DAEMON.md
+  s_71c35f71c5e4ee::t_2fd07be88b7968 294-299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "ccd16889723ea851b203889327624b8a6c411906",
+  "prompts": {},
+  "sessions": {
+    "s_71c35f71c5e4ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f5fa-89b1-75d1-a462-42292f4f6d7c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

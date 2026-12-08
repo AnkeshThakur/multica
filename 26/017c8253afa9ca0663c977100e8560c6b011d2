@@ -1,0 +1,21 @@
+docker/agentrunner-codex-canary/template-development.json
+  s_29e8d398a2f304::t_c3792881cdf625 1-20
+docs/opensandbox-fastsandbox-canary.md
+  s_29e8d398a2f304::t_18061c0ebf8520 12-19,21,32,103,119-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "26017c8253afa9ca0663c977100e8560c6b011d2",
+  "prompts": {},
+  "sessions": {
+    "s_29e8d398a2f304": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211d5-ba6c-7272-ad73-635394da4ca0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

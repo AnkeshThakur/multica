@@ -1,0 +1,27 @@
+server/internal/handler/github.go
+  s_cddd2841d32a7a::t_90d2ccc81c3f5a 707-796
+server/internal/handler/github_test.go
+  s_cddd2841d32a7a::t_64c8f4d879d516 2342-2423
+server/internal/handler/skill_test.go
+  s_cddd2841d32a7a::t_64c8f4d879d516 1353-1386
+server/internal/handler/skill.go
+  s_cddd2841d32a7a::t_98fc5eae01b320 1842-1873,2066-2080
+gitops/base/deployment-backend.yaml
+  s_cddd2841d32a7a::t_90d2ccc81c3f5a 65-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "5712633d72ef750347099f81d9a1cc8dba4e9f33",
+  "prompts": {},
+  "sessions": {
+    "s_cddd2841d32a7a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f0f0-5f7d-7e11-a1bd-1308e3aaa3ff",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

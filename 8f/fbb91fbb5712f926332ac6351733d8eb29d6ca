@@ -1,0 +1,23 @@
+gitops/environments/development/patches/deployment-web.yaml
+  s_97822ed4c6d0c3::t_741d4f6cd77b76 1-13
+gitops/environments/development/kustomization.yaml
+  s_97822ed4c6d0c3::t_741d4f6cd77b76 29,41,44
+Dockerfile.web
+  s_97822ed4c6d0c3::t_690bc66f1fc8d9 58-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "8ffbb91fbb5712f926332ac6351733d8eb29d6ca",
+  "prompts": {},
+  "sessions": {
+    "s_97822ed4c6d0c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8357ada5-c348-4a98-9df4-5274e9165d56",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}

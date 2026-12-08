@@ -1,0 +1,19 @@
+gitops/environments/development/agent-runtime-devserver/opensandbox-external-secret.yaml
+  s_60ce2b5f713068::t_0393f04512e890 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "66a927fcfdee967865084eff2ff9a813c02c252f",
+  "prompts": {},
+  "sessions": {
+    "s_60ce2b5f713068": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23188-f90b-7362-b763-ae13c2e9d840",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
