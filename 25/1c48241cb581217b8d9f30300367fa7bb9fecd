@@ -1,0 +1,14 @@
+docker/agentrunner-codex/Dockerfile
+  h_bcae9e5506a814 22-24,29-30,43-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "251c48241cb581217b8d9f30300367fa7bb9fecd",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
