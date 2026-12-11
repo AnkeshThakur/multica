@@ -1,0 +1,14 @@
+gitops/environments/development/agent-runtime-devserver/kustomization.yaml
+  h_bcae9e5506a814 55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "ed8c97d1cc4b21b15b4b5cf84a452616d96fd898",
+  "prompts": {},
+  "humans": {
+    "h_bcae9e5506a814": {
+      "author": "AnkeshThakur <athakur@g2.com>"
+    }
+  }
+}
